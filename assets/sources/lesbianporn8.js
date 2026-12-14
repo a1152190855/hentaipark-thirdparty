@@ -16,7 +16,7 @@
 const CONFIG = {
   "key": "lesbianporn8",
   "name": "LesbianPorn8",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "category": "adult",
   "color": "#455A64",
   "language": "en",
@@ -208,6 +208,7 @@ function hasNext(html, page) {
 }
 
 // 详情页的播放地址写在 video_url / video_alt_url / video_alt_url2 变量里。
+// 部分站点改版后只把地址放进 JSON-LD 的 contentUrl，作为补充来源。
 function mediaOf(html) {
   const out = [], seen = new Set();
   const patterns = [
@@ -227,7 +228,15 @@ function mediaOf(html) {
   // 清晰度文字与地址一一对应，取同名的 video_url_text / video_alt_url_text。
   const labels = [...html.matchAll(/video(?:_alt)?_url(?:\d*)_text\s*:\s*['"]([^'"]+)['"]/g)]
     .map(match => match[1]);
-  return out.map((raw, index) => ({raw, label: labels[index] || ''}));
+  const rows = out.map((raw, index) => ({raw, label: labels[index] || ''}));
+  for (const match of html.matchAll(/"contentUrl"\s*:\s*"([^"]+)"/g)) {
+    const raw = match[1].replace(/\\\//g, '/');
+    if (!raw || seen.has(raw)) continue;
+    seen.add(raw);
+    // 文件名里的 720p / 1080p 用作清晰度标签。
+    rows.push({raw, label: /\d{3,4}p/i.exec(raw)?.[0] || ''});
+  }
+  return rows;
 }
 
 Park.register({

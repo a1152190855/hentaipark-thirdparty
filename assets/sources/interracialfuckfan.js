@@ -13,7 +13,7 @@
 const CONFIG = {
   "key": "interracialfuckfan",
   "name": "InterracialFuckFan",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "category": "gallery",
   "color": "#546E7A",
   "language": "en",
@@ -98,6 +98,8 @@ const PER_PAGE = CONFIG.perPage || 20;
 // 只取渲染作品卡片需要的字段，去掉 author/categories/tags 等无关数据。
 const FIELDS = 'id,title,link,date,excerpt,content';
 const pageOf = value => Math.max(1, Math.floor(Number(value) || 1));
+// 部分站点的 WAF 要求图片请求也带 Accept，缺了会返回 403。
+const PAGE_HEADERS = {Referer: BASE + '/', Accept: 'image/avif,image/webp,image/*,*/*;q=0.8'};
 
 function idOf(value) {
   const id = String(value == null ? '' : value);
@@ -131,6 +133,8 @@ function imagesOf(post) {
   const ATTRS = ['src', 'data-src', 'data-lazy-src', 'data-original', 'srcset', 'data-srcset'];
   for (const match of content.matchAll(/<img\b[^>]*>/gi)) {
     const tag = match[0];
+    // 插入视频播放器时常用一张 splash 占位图，尺寸和真实内容图完全不同，跳过。
+    if (/\bclass="[^"]*\b(?:fp-splash|video-splash|splash-image)\b/i.test(tag)) continue;
     let candidate = '';
     for (const attr of ATTRS) {
       const found = new RegExp('\\b' + attr + '="([^"]+)"', 'i').exec(tag);
@@ -186,7 +190,8 @@ Park.register({
   description: CONFIG.description,
   domains: CONFIG.domains,
   network: {mode: 'native', vpnHint: true},
-  imageHeaders: {Referer: BASE + '/'},
+  // 部分站点的 WAF 要求图片请求也带 Accept，缺了会返回 403。
+  imageHeaders: PAGE_HEADERS,
   idPattern: '^(\\d{1,12})$',
   defaultFeed: 'latest',
   feeds: [{key: 'latest', label: '最新'}],
@@ -194,7 +199,12 @@ Park.register({
   browseLayout: 'grid',
 
   async api(path, params) {
-    const data = await this.http.json(API + path, {params, timeout: 20000});
+    // 运行时只补 Accept-Encoding，不补 Accept；个别站点的 WAF 缺这个头直接返回 403。
+    const data = await this.http.json(API + path, {
+      params,
+      timeout: 20000,
+      headers: {Accept: 'application/json'},
+    });
     if (!Array.isArray(data)) throw Park.error('PARSE', '站点返回的数据无效');
     return data;
   },
@@ -228,12 +238,13 @@ Park.register({
   },
   async detail(value) {
     const id = idOf(value);
-    const post = await this.http.json(API + '/posts/' + id, {timeout: 30000});
+    const post = await this.http.json(API + '/posts/' + id, {
+      timeout: 30000,
+      headers: {Accept: 'application/json'},
+    });
     if (!post || String(post.id) !== id) throw Park.error('NOT_FOUND', '作品编号无效');
     const row = itemOf(post);
     if (!row) throw Park.error('UNSUPPORTED', '此作品没有可读的图片');
-    // 首图可能 404，挑第一张真正可访问的作为封面。
-    row.cover = await this.firstUsable(imagesOf(post));
     const tags = [];
     for (const term of post._embedded?.['wp:term'] || []) {
       for (const entry of term || []) {
@@ -252,25 +263,14 @@ Park.register({
   async chapter(value, chapterId) {
     if (chapterId && chapterId !== '_') throw Park.error('NOT_FOUND', '作品编号无效');
     const id = idOf(value);
-    const post = await this.http.json(API + '/posts/' + id, {timeout: 30000});
+    const post = await this.http.json(API + '/posts/' + id, {
+      timeout: 30000,
+      headers: {Accept: 'application/json'},
+    });
     if (!post || String(post.id) !== id) throw Park.error('NOT_FOUND', '作品编号无效');
     const images = imagesOf(post);
     if (!images.length) throw Park.error('UNSUPPORTED', '此作品没有可读的图片');
-    return {pages: images.map(url => ({url, headers: {Referer: BASE + '/'}}))};
-  },
-  // 原站可能有图片文件缺失，封面挑第一张真正可访问的。
-  async firstUsable(images) {
-    for (const url of images.slice(0, 5)) {
-      try {
-        const response = await this.http.get(url, {
-          timeout: 15000,
-          headers: {Referer: BASE + '/'},
-          allowStatus: [200, 206],
-        });
-        if (response.ok) return url;
-      } catch (_) { /* 换下一张 */ }
-    }
-    return images[0];
+    return {pages: images.map(url => ({url, headers: PAGE_HEADERS}))};
   },
 });
 })();

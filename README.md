@@ -314,8 +314,11 @@
 - 只请求 `id,title,link,date,excerpt,content` 六个字段（`_fields`），去掉作者、分类、标签等无关数据。
 - 请求超时 20 秒，卡住的请求早点让位给下一个站点。
 - 图集帖占比低的站点允许向后翻最多 6 页找图集，避免出现空白页。
+- 详情页只发一次帖子请求，不再额外探测封面。抽查 137 个站点共 247 张首图，只有 1 张失效（0.4%），而一次探测要 0.5～2.1 秒，代价远大于收益。
 
 KVS 路线单次请求只有几十到几百 KB，无需调整。
+
+部分站点自身响应就慢：boobieblog 的首字节要 4 秒，全文搜索比最新列表再多 2～3 秒，这是对方服务器的查询耗时，插件侧无法缩短。长期超时的站点可以在站点设置里单独关掉。
 
 ## 安装
 
@@ -344,6 +347,7 @@ tools/
   build_wp_sources.mjs     按站点表生成 WordPress 图集插件
   build_wp_batch.mjs       从 stdin 批量生成 WordPress 图集插件
   regenerate_wp_plugins.mjs  模板改动后按原配置重写所有 WordPress 插件
+  regenerate_kvs_plugins.mjs  模板改动后按原配置重写所有 KVS 插件
   bump_changed_versions.mjs  比对线上清单，给内容有变化的插件提升版本号
   source-templates/kvs.js  KernelVideoSharing 系站点模板（不是可安装插件）
   source-templates/wp-gallery.js  WordPress 图集站点模板（不是可安装插件）
@@ -472,6 +476,16 @@ Semrush 全球成人榜（80 个域名）已全部实测，以下站点在 Node 
 ### 证书或访问策略拦截
 
 `baddiesonly.tv` 证书链不完整（Node 校验失败）；`zzgays.com` 在运行时被判定为受限地址。这类站点需要站点侧修复后才能接入。
+
+### 当前不稳定的站点
+
+以下站点仍留在清单里，但验证时好时坏，原因都在站点侧：
+
+- `mult34.com`、`sexy-beauties.com`：REST 接口交给 Cloudflare 人机验证，换出口 IP 可能恢复。
+- `javdb.com`：对部分地区的出口 IP 返回版权限制页，列表为空。
+- `javhdtv.com`：Cloudflare 522，源站连不上。
+- `femdommanga.com`：Let's Encrypt 证书 2026-12-13 到期未续签。
+- `justporn.com`：页面能打开，但下载速度只有每秒十几 KB，首页 600 KB 要一分钟。
 
 ### 其他
 

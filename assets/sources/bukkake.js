@@ -16,7 +16,7 @@
 const CONFIG = {
   "key": "bukkake",
   "name": "Bukkake",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "category": "adult",
   "color": "#455A64",
   "language": "en",
@@ -162,7 +162,8 @@ function cardOf(link) {
   const img = link.querySelector('img') || scope.querySelector('img');
   // 封面优先级：懒加载属性 > img src > picture/srcset。
   // 少数站点的 srcset 指向尺寸不一致的变体，只在没有 img src 时兜底使用。
-  const direct = img?.getAttribute('data-original') || img?.getAttribute('data-webp') || img?.getAttribute('src');
+  const direct = img?.getAttribute('data-original') || img?.getAttribute('data-webp')
+    || img?.getAttribute('data-src') || img?.getAttribute('data-lazy-src') || img?.getAttribute('src');
   const source = link.querySelector('picture source[srcset]') || scope.querySelector('picture source[srcset]');
   const srcset = String(source?.getAttribute('srcset') || '');
   // srcset 可能是 "url1 320w, url2 640w"，取最后一个（通常最大）。
@@ -207,6 +208,7 @@ function hasNext(html, page) {
 }
 
 // 详情页的播放地址写在 video_url / video_alt_url / video_alt_url2 变量里。
+// 部分站点改版后只把地址放进 JSON-LD 的 contentUrl，作为补充来源。
 function mediaOf(html) {
   const out = [], seen = new Set();
   const patterns = [
@@ -226,7 +228,15 @@ function mediaOf(html) {
   // 清晰度文字与地址一一对应，取同名的 video_url_text / video_alt_url_text。
   const labels = [...html.matchAll(/video(?:_alt)?_url(?:\d*)_text\s*:\s*['"]([^'"]+)['"]/g)]
     .map(match => match[1]);
-  return out.map((raw, index) => ({raw, label: labels[index] || ''}));
+  const rows = out.map((raw, index) => ({raw, label: labels[index] || ''}));
+  for (const match of html.matchAll(/"contentUrl"\s*:\s*"([^"]+)"/g)) {
+    const raw = match[1].replace(/\\\//g, '/');
+    if (!raw || seen.has(raw)) continue;
+    seen.add(raw);
+    // 文件名里的 720p / 1080p 用作清晰度标签。
+    rows.push({raw, label: /\d{3,4}p/i.exec(raw)?.[0] || ''});
+  }
+  return rows;
 }
 
 Park.register({
@@ -332,7 +342,8 @@ Park.register({
       if (url.pathname !== path) continue;
       const scope = link.closest('.th, .item, .video-item, article') || link;
       const img = link.querySelector('img') || scope.querySelector('img');
-      const direct = img?.getAttribute('data-original') || img?.getAttribute('data-webp') || img?.getAttribute('src');
+      const direct = img?.getAttribute('data-original') || img?.getAttribute('data-webp')
+        || img?.getAttribute('data-src') || img?.getAttribute('data-lazy-src') || img?.getAttribute('src');
       const source = link.querySelector('picture source[srcset]') || scope.querySelector('picture source[srcset]');
       const srcset = String(source?.getAttribute('srcset') || '');
       const srcsetUrl = srcset ? srcset.split(',').map(p => p.trim().split(/\s+/)[0]).filter(Boolean).pop() : '';
