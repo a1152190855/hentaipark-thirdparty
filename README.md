@@ -2,288 +2,328 @@
 
 给 [HentaiPark（twobirdsfly/Hentai-Park）](https://github.com/twobirdsfly/Hentai-Park) 用的第三方站点插件仓库。插件按官方插件协议编写，安装方式和官方源一样：在应用里粘贴一个 HTTPS 地址。
 
-- 官方源内置 101 个站点，本仓库提供另外 246 个，key 零重合，安装后与官方站点并存。
+- 官方源内置 101 个站点，本仓库提供另外 247 个，key 零重合，安装后与官方站点并存。
 - 安装地址：`https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/sources/index.json`
 
 ## 支持的站点
 
-共 244 个站点，按官方分类归组。全部通过真实请求验证：列表、第二页、搜索、详情、封面解码、章节图片或视频媒体。
+共 247 个站点，按官方分类归组。全部通过真实请求验证：列表、第二页、搜索、详情、封面解码、章节图片或视频媒体。
 
-### 成人视频（adult，96 个）
+## 站点测评
 
-| key | 站点 | 能力 |
-| --- | --- | --- |
-| `1boyz` | 1Boyz | 最新、搜索、MP4 |
-| `3movs` | 3Movs | 最新、搜索、MP4 |
-| `ahme` | AhMe | 最新、搜索、MP4 |
-| `allmatureporn` | AllMaturePorn | 最新、搜索、MP4 |
-| `analegg` | AnalEgg | 最新、搜索、MP4 |
-| `arabxn` | Arabxn | 最新、搜索、MP4 |
-| `asianporn` | Asianporn | 最新、搜索、MP4 |
-| `bemyhole` | BeMyHole | 最新、搜索、MP4 |
-| `bigassporn` | Bigassporn | 最新、搜索、MP4 |
-| `bigtitstokyo` | BigTitsTokyo | 最新、搜索、MP4 |
-| `bitchwithdick` | Bitchwithdick | 最新、搜索、MP4 |
-| `blackporn24` | Blackporn24 | 最新、搜索、MP4 |
-| `blowjobspro` | Blowjobs.pro | 最新、搜索、MP4 |
-| `bootyexpo` | Bootyexpo | 最新、搜索、MP4 |
-| `bukkake` | Bukkake | 最新、搜索、MP4 |
-| `camstank` | Camstank | 最新、搜索、MP4 |
-| `celebsroulette` | Celebsroulette | 最新、搜索、MP4 |
-| `cockspy` | CockSpy | 最新、搜索、MP4 |
-| `cosfuck` | Cosfuck | 最新、搜索、MP4 |
-| `darkway` | DarkWay | 最新、搜索、MP4 |
-| `diaper` | Diaper | 最新、搜索、MP4 |
-| `ebony8` | Ebony8 | 最新、搜索、MP4 |
-| `eropornx` | Eropornx | 最新、搜索、MP4 |
-| `faapy` | Faapy | 最新、搜索、MP4 |
-| `fapgoat` | FapGoat | 最新、搜索、MP4 |
-| `faplex` | Faplex | 最新、搜索、MP4 |
-| `femdomvc` | FemdomVC | 最新、搜索、MP4 |
-| `freeporn8` | FreePorn8 | 最新、搜索、MP4 |
-| `gayhub` | GayHub | 最新、搜索、MP4 |
-| `gayvids` | Gayvids | 最新、搜索、MP4 |
-| `gayxo` | Gayxo | 最新、搜索、MP4 |
-| `giantess` | Giantess | 最新、搜索、MP4 |
-| `hardcoreville` | Hardcoreville | 最新、搜索、MP4 |
-| `hardsexvids` | HardSexVids | 最新、搜索、MP4 |
-| `hentaimoon` | HentaiMoon | 最新、搜索、MP4 |
-| `hornyfap` | Hornyfap | 最新、搜索、MP4 |
-| `hornysharks` | HornySharks | 最新、搜索、MP4 |
-| `hypnosis` | Hypnosis | 最新、搜索、MP4 |
-| `japanwhores` | JapanWhores | 最新、搜索、MP4 |
-| `javbangers` | JavBangers | 最新、搜索、MP4 |
-| `javsiri` | Javsiri | 最新、搜索、MP4 |
-| `justporn` | JustPorn | 最新、搜索、MP4 |
-| `kissjavcom` | Kissjav | 最新、搜索、MP4 |
-| `lesbian8` | Lesbian8 | 最新、搜索、MP4 |
-| `lesbianporn8` | LesbianPorn8 | 最新、搜索、MP4 |
-| `lipovonche` | Lipovonche | 最新、搜索、MP4 |
-| `milfporn8` | MilfPorn8 | 最新、搜索、MP4 |
-| `milkgay` | MilkGay | 最新、搜索、MP4 |
-| `modporn` | Modporn | 最新、搜索、MP4 |
-| `momslust` | Momslust | 最新、搜索、MP4 |
-| `myporntape` | Myporntape | 最新、搜索、MP4 |
-| `mzansipornvideos` | Mzansipornvideos | 最新、搜索、MP4 |
-| `notfans` | Notfans | 最新、搜索、MP4 |
-| `nudecelebgifs` | Nudecelebgifs | 最新、搜索、MP4 |
-| `pervertslut` | Pervertslut | 最新、搜索、MP4 |
-| `porn2all` | Porn2All | 最新、搜索、MP4 |
-| `porn4fans` | Porn4Fans | 最新、搜索、MP4 |
-| `pornbado` | Pornbado | 最新、搜索、MP4 |
-| `pornbrits` | PornBrits | 最新、搜索、MP4 |
-| `porneff` | Porneff | 最新、搜索、MP4 |
-| `pornekip` | PornEkip | 最新、搜索、MP4 |
-| `pornhat` | PornHat | 最新/热门/趋势、搜索、HLS 多清晰度 |
-| `porno24` | Porno24 | 最新、搜索、MP4 |
-| `pornxpert` | Pornxpert | 最新、搜索、MP4 |
-| `preggo` | Preggo | 最新、搜索、MP4 |
-| `punishbang` | PunishBang | 最新、搜索、MP4 |
-| `realdeepfakes` | Realdeepfakes | 最新、搜索、MP4 |
-| `rudeguyz` | RudeGuyz | 最新、搜索、MP4 |
-| `ruleporn` | RulePorn | 最新、搜索、MP4 |
-| `sexnyk` | Sexnyk | 最新、搜索、MP4 |
-| `shareanynudes` | ShareAnyNudes | 最新、搜索、MP4 |
-| `shemale6` | Shemale6 | 最新、搜索、MP4 |
-| `spanked` | Spanked | 最新、搜索、MP4 |
-| `stouteschatten` | StouteSchatten | 最新、搜索、MP4 |
-| `sunporno` | SunPorno | 最新、搜索、MP4 |
-| `taboopornto` | TabooPorn | 最新、搜索、MP4 |
-| `teenager365` | Teenager365 | 最新、搜索、MP4 |
-| `teenporn24` | TeenPorn24 | 最新、搜索、MP4 |
-| `thematureporn` | Thematureporn | 最新、搜索、MP4 |
-| `thepornarea` | ThePornArea | 最新、搜索、MP4 |
-| `theyarehuge` | TheyAreHuge | 最新、搜索、MP4 |
-| `tokyomotion` | Tokyo Motion | 最新、搜索、双清晰度 MP4 |
-| `tickle` | Tickle | 最新、搜索、MP4 |
-| `trash` | Trash | 最新、搜索、MP4 |
-| `watchporn` | WatchPorn | 最新、搜索、MP4 |
-| `whoreshub` | Whoreshub | 最新、搜索、MP4 |
-| `xbondage` | Xbondage | 最新、搜索、MP4 |
-| `xfights` | Xfights | 最新、搜索、MP4 |
-| `xozilla` | Xozilla | 最新、搜索、MP4 |
-| `xshemaletv` | xShemale | 最新、搜索、MP4 |
-| `xstream` | Xstream | 最新、搜索、MP4 |
-| `xxbrits` | XXBrits | 最新、搜索、MP4 |
-| `xxthots` | Xxthots | 最新、搜索、MP4 |
-| `yespornvip` | Yesporn | 最新、搜索、MP4 |
-| `yesvids` | Yesvids | 最新、搜索、MP4 |
-| `yourporndump` | Yourporndump | 最新、搜索、MP4 |
+247 个站点全部在同一出口下实测：当前代理节点是美国 Linode（弗利蒙特），没有切换过其他地区。每站请求一次首页，记录完整耗时（TLS 握手 + 首字节 + 传输），不重试。换出口后绝对数值会变，站点之间的相对快慢基本稳定。
+
+**怎么读这张表**
+
+- **内容**：站点提供什么，一句话概括。
+- **国家/地区**：内容归属，不是服务器所在地。大部分站点服务器在美国，但内容归属是另一回事。
+- **流量排名**：来自 Majestic 百万域名榜的全球排名，可当作站点实际曝光量的代理指标。「—」表示不在百万名以内，属于小众站。
+- **打开耗时**：这次实测的单次完整耗时。美国出口下链路本身约 0.9～2 秒，剩下是站点自己的处理时间；超过 9 秒的多是站点服务器慢或图片托管在外站，不是插件的问题。
+- **推荐**：以实测速度为主，有流量排名的加分。S 是又快又有量的，A 是主力可用，B 一般，C 偏慢，D 是本次很慢或打不开的。
+
+**等级分布**：S 16 个、A 142 个、B 45 个、C 32 个、D 12 个。
+
+**内容归属分布**：欧美 199 个、日本/亚洲 20 个、巴西/葡语 18 个、非洲 4 个、东南亚 3 个、阿拉伯 2 个、中国 1 个。
+
+**按需求选站**
+
+- 日本 / 亚洲：`javfree`、`javdb`、`tokyomotion`、`kissjav`、`japanwhores`、`bigtitstokyo`。
+- 二次元 / 本子：`multporn`、`hentaiera`、`e621`、`hentai4free`、`azporncomics`。
+- 中文内容：`acgyxjvip`（Galgame 网盘下载）、`javhdtv`（中文字幕 AV）。
+- 欧美主流：`3movs`、`xozilla`、`pornhat`、`bemyhole`、`sunporno`。
+- 图集写真：`nudostar`、`eroticbeauties`、`cosfuck`、`40somethingxxx`。
+- 男同：`gayhub`、`gayvids`、`duckgay`、`gaybf`。
+- 跨性别：`bemyhole`、`bitchwithdick`、`xshemaletv`、`shemale6`。
+- 巴西 / 葡语：`adultovip`、`telaerotica`、`famosasnuas`、`papoquente`。
+
+**关于「哪个国家的网络更快」**
+
+这次只测了美国出口，所以只能给美国出口下的结论：服务器在美国的 201 个站点多数 2～4 秒打开，是当前节点最顺的。日本、新加坡、荷兰、巴西那几个站的服务器在本地，理论上用对应地区出口会更快，但没有实测，这里不下结论。要判定每个站点的最优出口，得按地区分别测，目前没有做。
+
+下面的表按分类分组，组内按 key 字母序排列，和清单里的顺序一致。
+
+### 成人视频（adult，98 个）
+
+| key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `1boyz` | 1Boyz | 男同成人视频 | 欧美 | 2455 ms | — | A | 最新、搜索、MP4 |
+| `3movs` | 3Movs | 欧美色情明星视频 | 欧美 | 6120 ms | #217,605 | C | 最新、搜索、MP4 |
+| `ahme` | AhMe | 综合成人视频站 | 欧美 | 5476 ms | #499,734 | B | 最新、搜索、MP4 |
+| `allmatureporn` | AllMaturePorn | 熟女与 MILF 视频 | 欧美 | 3441 ms | — | A | 最新、搜索、MP4 |
+| `analegg` | AnalEgg | 肛交主题成人视频 | 欧美 | 4874 ms | — | B | 最新、搜索、MP4 |
+| `arabxn` | Arabxn | 阿拉伯语成人视频 | 阿拉伯 | 3290 ms | — | A | 最新、搜索、MP4 |
+| `asianporn` | Asianporn | 亚洲成人视频 | 亚洲 | 2891 ms | — | A | 最新、搜索、MP4 |
+| `bemyhole` | BeMyHole | 跨性别与黑人成人视频 | 欧美 | 3660 ms | #405,421 | S | 最新、搜索、MP4 |
+| `bigassporn` | Bigassporn | 丰臀主题成人视频 | 欧美 | 3644 ms | — | A | 最新、搜索、MP4 |
+| `bigtitstokyo` | BigTitsTokyo | 日本巨乳视频 | 日本 | 3733 ms | #978,946 | A | 最新、搜索、MP4 |
+| `bitchwithdick` | Bitchwithdick | 跨性别成人视频 | 欧美 | 5344 ms | — | B | 最新、搜索、MP4 |
+| `blackporn24` | Blackporn24 | 黑人成人视频 | 欧美 | 3999 ms | — | A | 最新、搜索、MP4 |
+| `blowjobspro` | Blowjobs.pro | 口交主题成人视频 | 欧美 | 3330 ms | #881,413 | A | 最新、搜索、MP4 |
+| `bootyexpo` | Bootyexpo | 丰臀成人视频 | 欧美 | 5468 ms | — | B | 最新、搜索、MP4 |
+| `bukkake` | Bukkake | 颜射主题成人视频 | 欧美 | 4136 ms | — | A | 最新、搜索、MP4 |
+| `camstank` | Camstank | 直播摄像头成人视频 | 欧美 | 6402 ms | — | C | 最新、搜索、MP4 |
+| `celebsroulette` | Celebsroulette | 名人裸戏视频 | 欧美 | 2723 ms | #671,208 | S | 最新、搜索、MP4 |
+| `cockspy` | CockSpy | 偷拍男性视频 | 欧美 | 2752 ms | — | A | 最新、搜索、MP4 |
+| `cosfuck` | Cosfuck | Cosplay 成人视频 | 欧美 | 3765 ms | — | A | 最新、搜索、MP4 |
+| `darkway` | DarkWay | 恶搞与成人视频合集 | 欧美 | 2680 ms | — | A | 最新、搜索、MP4 |
+| `diaper` | Diaper | 尿布恋物视频 | 欧美 | 4055 ms | — | A | 最新、搜索、MP4 |
+| `ebony8` | Ebony8 | 黑人成人视频 | 欧美 | 6088 ms | — | C | 最新、搜索、MP4 |
+| `eropornx` | Eropornx | 综合成人视频 | 欧美 | 5955 ms | — | B | 最新、搜索、MP4 |
+| `faapy` | Faapy | 高清成人视频 | 欧美 | 4041 ms | — | A | 最新、搜索、MP4 |
+| `fapgoat` | FapGoat | 高清成人视频与明星 | 欧美 | 3135 ms | — | A | 最新、搜索、MP4 |
+| `faplex` | Faplex | 恋物成人视频 | 欧美 | 4874 ms | — | B | 最新、搜索、MP4 |
+| `faptap` | Faptap | 互动成人视频与脚本 | 欧美 | 1028 ms | — | A | 最新、搜索、MP4 + HLS |
+| `femdomvc` | FemdomVC | 女性主导成人视频 | 欧美 | 2743 ms | #827,741 | S | 最新、搜索、MP4 |
+| `freeporn8` | FreePorn8 | 综合成人视频 | 欧美 | 6683 ms | — | C | 最新、搜索、MP4 |
+| `gayhub` | GayHub | 男同成人视频 | 欧美 | 5530 ms | — | B | 最新、搜索、MP4 |
+| `gayvids` | Gayvids | 男同成人视频 | 欧美 | 6591 ms | — | C | 最新、搜索、MP4 |
+| `gayxo` | Gayxo | 男同成人视频 | 欧美 | 5379 ms | — | B | 最新、搜索、MP4 |
+| `giantess` | Giantess | 女巨人恋物视频 | 欧美 | 3818 ms | — | A | 最新、搜索、MP4 |
+| `hardcoreville` | Hardcoreville | 硬核成人视频 | 欧美 | 9282 ms | — | D | 最新、搜索、MP4 |
+| `hardsexvids` | HardSexVids | 欧美硬核成人视频 | 欧美 | 3002 ms | — | A | 最新、搜索、MP4 |
+| `hentaimoon` | HentaiMoon | 成人动漫视频 | 日本 | 4841 ms | #661,618 | B | 最新、搜索、MP4 |
+| `hornyfap` | Hornyfap | 裸体内容合集 | 欧美 | 4465 ms | — | A | 最新、搜索、MP4 |
+| `hornysharks` | HornySharks | OnlyFans 泄露视频 | 欧美 | 5598 ms | — | B | 最新、搜索、MP4 |
+| `hypnosis` | Hypnosis | 催眠题材成人视频 | 欧美 | 4445 ms | — | A | 最新、搜索、MP4 |
+| `japanwhores` | JapanWhores | 日本成人视频 | 日本 | 3899 ms | #499,495 | S | 最新、搜索、MP4 |
+| `javbangers` | JavBangers | 日本 JAV 视频 | 日本 | 4071 ms | #807,292 | A | 最新、搜索、MP4 |
+| `javsiri` | Javsiri | 日本 JAV 视频 | 日本 | 3500 ms | — | A | 最新、搜索、MP4 |
+| `justporn` | JustPorn | 综合成人视频 | 欧美 | 8533 ms | #631,529 | C | 最新、搜索、MP4 |
+| `kissjavcom` | Kissjav | 韩日成人视频 | 韩国/日本 | 2626 ms | #580,666 | S | 最新、搜索、MP4 |
+| `lesbian8` | Lesbian8 | 女同成人视频 | 欧美 | 5650 ms | — | B | 最新、搜索、MP4 |
+| `lesbianporn8` | LesbianPorn8 | 女同成人视频 | 欧美 | 4517 ms | — | B | 最新、搜索、MP4 |
+| `lipovonche` | Lipovonche | 偷拍成人视频 | 欧美 | 3524 ms | — | A | 最新、搜索、MP4 |
+| `milfporn8` | MilfPorn8 | MILF 成人视频 | 欧美 | 3299 ms | — | A | 最新、搜索、MP4 |
+| `milkgay` | MilkGay | 男同素人视频 | 欧美 | 3155 ms | — | A | 最新、搜索、MP4 |
+| `modporn` | Modporn | 综合成人视频 | 欧美 | 2630 ms | #875,105 | S | 最新、搜索、MP4 |
+| `momslust` | Momslust | 熟女与 MILF 视频 | 欧美 | 7704 ms | — | C | 最新、搜索、MP4 |
+| `myporntape` | Myporntape | 素人自拍视频 | 欧美 | 2915 ms | — | A | 最新、搜索、MP4 |
+| `mzansipornvideos` | Mzansipornvideos | 南非黑人成人视频 | 南非 | 3888 ms | — | A | 最新、搜索、MP4 |
+| `notfans` | Notfans | OnlyFans 泄露视频 | 欧美 | 3459 ms | — | A | 最新、搜索、MP4 |
+| `nudecelebgifs` | Nudecelebgifs | 名人裸戏 GIF | 欧美 | 3453 ms | — | A | 最新、搜索、MP4 |
+| `pervertslut` | Pervertslut | 综合成人视频 | 欧美 | 5109 ms | — | B | 最新、搜索、MP4 |
+| `pmvhaven` | PMVHaven | PMV 音乐剪辑视频 | 欧美 | 3287 ms | #743,366 | A | 最新、搜索、MP4 |
+| `porn2all` | Porn2All | 综合成人视频 | 欧美 | 3473 ms | #908,789 | A | 最新、搜索、MP4 |
+| `porn4fans` | Porn4Fans | OnlyFans 视频 | 欧美 | 9191 ms | #844,235 | D | 最新、搜索、MP4 |
+| `pornbado` | Pornbado | 非洲成人视频 | 非洲 | 4142 ms | — | A | 最新、搜索、MP4 |
+| `pornbrits` | PornBrits | 英国成人视频 | 英国 | 3562 ms | — | A | 最新、搜索、MP4 |
+| `porneff` | Porneff | 高清成人视频 | 欧美 | 4987 ms | — | B | 最新、搜索、MP4 |
+| `pornekip` | PornEkip | 素人与创作者视频 | 欧美 | 5916 ms | — | B | 最新、搜索、MP4 |
+| `pornhat` | PornHat | 高清成人视频 | 欧美 | 4586 ms | #299,120 | B | 最新/热门/趋势、搜索、HLS 多清晰度 |
+| `porno24` | Porno24 | 德国素人成人视频 | 德国 | 4249 ms | — | A | 最新、搜索、MP4 |
+| `pornxpert` | Pornxpert | 高清成人视频 | 欧美 | 4413 ms | — | A | 最新、搜索、MP4 |
+| `preggo` | Preggo | 孕妇成人视频 | 欧美 | 5108 ms | — | B | 最新、搜索、MP4 |
+| `punishbang` | PunishBang | BDSM 惩罚主题视频 | 欧美 | 3924 ms | #592,678 | A | 最新、搜索、MP4 |
+| `realdeepfakes` | Realdeepfakes | Deepfake 成人视频 | 欧美 | 25004 ms | — | D | 最新、搜索、MP4 |
+| `rudeguyz` | RudeGuyz | 男同成人视频 | 欧美 | 2986 ms | — | A | 最新、搜索、MP4 |
+| `ruleporn` | RulePorn | 综合成人视频 | 欧美 | 3907 ms | #728,828 | A | 最新、搜索、MP4 |
+| `sexnyk` | Sexnyk | 阿拉伯语成人视频 | 阿拉伯 | 5148 ms | — | B | 最新、搜索、MP4 |
+| `shareanynudes` | ShareAnyNudes | 裸体内容合集 | 欧美 | 3412 ms | #761,963 | A | 最新、搜索、MP4 |
+| `shemale6` | Shemale6 | 跨性别 OnlyFans 视频 | 欧美 | 4194 ms | — | A | 最新、搜索、MP4 |
+| `spanked` | Spanked | 打屁股恋物视频 | 欧美 | 4194 ms | — | A | 最新、搜索、MP4 |
+| `stouteschatten` | StouteSchatten | 荷兰成人视频 | 荷兰 | 2935 ms | — | A | 最新、搜索、MP4 |
+| `sunporno` | SunPorno | 综合成人视频 | 巴西 | 2841 ms | #161,372 | S | 最新、搜索、MP4 |
+| `taboopornto` | TabooPorn | 禁忌题材成人视频 | 欧美 | 3301 ms | — | A | 最新、搜索、MP4 |
+| `teenager365` | Teenager365 | 少女成人视频 | 欧美 | 3641 ms | #844,255 | A | 最新、搜索、MP4 |
+| `teenporn24` | TeenPorn24 | 少女成人视频 | 欧美 | 5189 ms | — | B | 最新、搜索、MP4 |
+| `thematureporn` | Thematureporn | 熟女成人视频 | 欧美 | 3412 ms | — | A | 最新、搜索、MP4 |
+| `thepornarea` | ThePornArea | 摄像头成人视频 | 欧美 | 4652 ms | #925,539 | B | 最新、搜索、MP4 |
+| `theyarehuge` | TheyAreHuge | 欧美巨乳视频 | 欧美 | 4603 ms | #223,144 | B | 最新、搜索、MP4 |
+| `tickle` | Tickle | 挠痒恋物视频 | 欧美 | 6312 ms | — | C | 最新、搜索、MP4 |
+| `tokyomotion` | Tokyo Motion | 日本素人视频 | 日本 | 2981 ms | #336,161 | S | 最新、搜索、双清晰度 MP4 |
+| `trash` | Trash | 排泄恋物视频 | 欧美 | 4746 ms | — | B | 最新、搜索、MP4 |
+| `watchporn` | WatchPorn | MILF 与家庭题材视频 | 欧美 | 5381 ms | #986,690 | B | 最新、搜索、MP4 |
+| `whoreshub` | Whoreshub | 高清成人视频 | 欧美 | 5222 ms | #522,272 | B | 最新、搜索、MP4 |
+| `xbondage` | Xbondage | 捆绑恋物视频 | 欧美 | 4417 ms | — | A | 最新、搜索、MP4 |
+| `xfights` | Xfights | 摔跤与性爱视频 | 欧美 | 3903 ms | — | A | 最新、搜索、MP4 |
+| `xozilla` | Xozilla | 高清成人视频 | 欧美 | 4743 ms | #430,935 | B | 最新、搜索、MP4 |
+| `xshemaletv` | xShemale | 跨性别成人视频 | 欧美 | 3943 ms | — | A | 最新、搜索、MP4 |
+| `xstream` | Xstream | OnlyFans 与素人视频 | 欧美 | 4237 ms | — | A | 最新、搜索、MP4 |
+| `xxbrits` | XXBrits | 英国成人视频 | 英国 | 4320 ms | #463,334 | S | 最新、搜索、MP4 |
+| `xxthots` | Xxthots | OnlyFans 泄露视频 | 欧美 | 3684 ms | — | A | 最新、搜索、MP4 |
+| `yespornvip` | Yesporn | 综合成人视频 | 欧美 | 3480 ms | #606,052 | A | 最新、搜索、MP4 |
+| `yesvids` | Yesvids | 综合成人视频 | 欧美 | 4159 ms | — | A | 最新、搜索、MP4 |
+| `yourporndump` | Yourporndump | 素人自拍视频 | 欧美 | 7157 ms | — | C | 最新、搜索、MP4 |
 
 ### 三次元图集（gallery，123 个）
 
-| key | 站点 | 能力 |
-| --- | --- | --- |
-| `2busty` | 2Busty | 最新、搜索、整套原图 |
-| `30galleries` | 30Galleries | 最新、搜索、整套原图 |
-| `40somethingxxx` | 40Somethingxxx | 最新、搜索、整套原图 |
-| `adultgamescollector` | Adultgamescollector | 最新、搜索、整套原图 |
-| `adultgamesportal` | Adultgamesportal | 最新、搜索、整套原图 |
-| `adultovip` | Adulto VIP | 最新、搜索、整套原图 |
-| `adultvisor` | Adultvisor | 最新、搜索、整套原图 |
-| `aigenerationporn` | Aigenerationporn | 最新、搜索、整套原图 |
-| `aipornratings` | Aipornratings | 最新、搜索、整套原图 |
-| `allnudecelebs` | AllNudeCelebs | 最新、搜索、整套原图 |
-| `anesidoralove` | AnesidoraLove | 最新、搜索、整套原图 |
-| `asiansexiestgirls` | AsianSexiestGirls | 最新、搜索、整套原图 |
-| `avbaron` | AVBaron | 最新、搜索、整套原图 |
-| `bananasfamosas` | BananasFamosas | 最新、搜索、整套原图 |
-| `bangingreviews` | Bangingreviews | 最新、搜索、整套原图 |
-| `bdsmmonster` | Bdsmmonster | 最新、搜索、整套原图 |
-| `bestpaidpornsites` | Bestpaidpornsites | 最新、搜索、整套原图 |
-| `bestpornreviews` | Bestpornreviews | 最新、搜索、整套原图 |
-| `blogbigboobscelebrity` | Blog | 最新、搜索、整套原图 |
-| `bodgirls` | BodGirls | 最新、搜索、整套原图 |
-| `boobieblog` | Boobieblog | 最新、搜索、整套原图 |
-| `brutalgayvideo` | BrutalGayVideo | 最新、搜索、整套原图 |
-| `brutaljav` | BrutalJav | 最新、搜索、整套原图 |
-| `bugilonly` | Bugilonly | 最新、搜索、整套原图 |
-| `celebjihad` | Celebjihad | 最新、搜索、整套原图 |
-| `celebritymovieblog` | Celebritymovieblog | 最新、搜索、整套原图 |
-| `coroascaseiras` | CoroasCaseiras | 最新、搜索、整套原图 |
-| `cuebicbiz` | Cuebic | 最新、搜索、整套原图 |
-| `cupidescorts` | Cupidescorts | 最新、搜索、整套原图 |
-| `dickhardon` | DickHardOn | 最新、搜索、整套原图 |
-| `directbigboobs` | DirectBigBoobs | 最新、搜索、整套原图 |
-| `discountonporn` | Discountonporn | 最新、搜索、整套原图 |
-| `divasamsterdam` | Divasamsterdam | 最新、搜索、整套原图 |
-| `duckgay` | Duckgay | 最新、搜索、整套原图 |
-| `dynastyseries` | DynastySeries | 最新、搜索、整套原图 |
-| `ebonysexygirls` | EbonySexyGirls | 最新、搜索、整套原图 |
-| `edbaron` | EdBaron | 最新、搜索、整套原图 |
-| `epicpornpics` | Epicpornpics | 最新、搜索、整套原图 |
-| `eroticbeauties` | EroticBeauties | 最新、搜索、整套原图 |
-| `eroticcomagazine` | Eroticcomagazine | 最新、搜索、整套原图 |
-| `eurosexygirls` | EuroSexyGirls | 最新、搜索、整套原图 |
-| `exoticethiopia` | Exoticethiopia | 最新、搜索、整套原图 |
-| `exoticmalawi` | Exoticmalawi | 最新、搜索、整套原图 |
-| `fadadosexo` | Fadadosexo | 最新、搜索、整套原图 |
-| `famosasnuas` | FamosasNuAS | 最新、搜索、整套原图 |
-| `fapdungeon` | Fapdungeon | 最新、搜索、整套原图 |
-| `fapelloleaks` | Fapelloleaks | 最新、搜索、整套原图 |
-| `findvrporn` | Findvrporn | 最新、搜索、整套原图 |
-| `gaybf` | Gaybf | 最新、搜索、整套原图 |
-| `gaybodyblog` | Gaybodyblog | 最新、搜索、整套原图 |
-| `gaymalecelebs` | GayMaleCelebs | 最新、搜索、整套原图 |
-| `gayteenlove` | Gayteenlove | 最新、搜索、整套原图 |
-| `gioitinhtre` | Gioitinhtre | 最新、搜索、整套原图 |
-| `girlsescortamsterdam` | Girlsescortamsterdam | 最新、搜索、整套原图 |
-| `goddessporn` | GoddessPorn | 最新、搜索、整套原图 |
-| `hotcartoon` | HotCartoon | 最新、搜索、整套原图 |
-| `interracialfuckfan` | InterracialFuckFan | 最新、搜索、整套原图 |
-| `jackandjilladult` | Jackandjilladult | 最新、搜索、整套原图 |
-| `javfree` | JavFree | 最新、搜索、整套原图 |
-| `javplatform` | Javplatform | 最新、搜索、整套原图 |
-| `javprice` | Javprice | 最新、搜索、整套原图 |
-| `kanonitv` | KanonITV | 最新、搜索、整套原图 |
-| `latinsexygirls` | LatinSexyGirls | 最新、搜索、整套原图 |
-| `mencelebrities` | MenCelebrities | 最新、搜索、整套原图 |
-| `meusexogay` | Meusexogay | 最新、搜索、整套原图 |
-| `minhamulher` | MinhaMulher | 最新、搜索、整套原图 |
-| `mistressadvisor` | Mistressadvisor | 最新、搜索、整套原图 |
-| `mradultaffiliate` | Mradultaffiliate | 最新、搜索、整套原图 |
-| `mult34` | Mult34 | 最新、搜索、整套原图 |
-| `munichescorts` | MunichEscorts | 最新、搜索、整套原图 |
-| `mybigtitsbabes` | Mybigtitsbabes | 最新、搜索、整套原图 |
-| `myhotcomix` | Myhotcomix | 最新、搜索、整套原图 |
-| `mypornadviser` | Mypornadviser | 最新、搜索、整套原图 |
-| `nakedgfs` | NakedGfs | 最新、搜索、整套原图 |
-| `nastiestpornstars` | NastiestPornstars | 最新、搜索、整套原图 |
-| `naturalsfan` | 21NaturalsFan | 最新、搜索、整套原图 |
-| `nnteens` | NNTeens | 最新、搜索、整套原图 |
-| `nsfwchatbots` | Nsfwchatbots | 最新、搜索、整套原图 |
-| `nubilefilms` | Nubilefilms | 最新、搜索、整套原图 |
-| `nuddess` | Nuddess | 最新、搜索、整套原图 |
-| `nudeamateurgirls` | Nudeamateurgirls | 最新、搜索、整套原图 |
-| `nudegirlsalert` | NudeGirlsAlert | 最新、搜索、整套原图 |
-| `nudehotbabes` | NudeHotBabes | 最新、搜索、整套原图 |
-| `nudostar` | NudoStar | 最新、搜索、整套原图 |
-| `onlyteasefan` | OnlyTeaseFan | 最新、搜索、整套原图 |
-| `pandalovesporn` | PandaLovesPorn | 最新、搜索、整套原图 |
-| `papoquente` | Papoquente | 最新、搜索、整套原图 |
-| `passionhdfan` | PassionHDFan | 最新、搜索、整套原图 |
-| `popwrecked` | Popwrecked | 最新、搜索、整套原图 |
-| `pornfoolery` | Pornfoolery | 最新、搜索、整套原图 |
-| `pornstargold` | PornStarGold | 最新、搜索、整套原图 |
-| `quadrinhoseroticos` | Quadrinhoseroticos | 最新、搜索、整套原图 |
-| `reachporn` | ReachPorn | 最新、搜索、整套原图 |
-| `realsexdollpuppen` | Realsexdollpuppen | 最新、搜索、整套原图 |
-| `rummp` | Rummp | 最新、搜索、整套原图 |
-| `russiasexygirls` | Russiasexygirls | 最新、搜索、整套原图 |
-| `scandalplanet` | Scandalplanet | 最新、搜索、整套原图 |
-| `seemybf` | SeeMyBF | 最新、搜索、整套原图 |
-| `sexfiles` | SexFiles | 最新、搜索、整套原图 |
-| `sexualai` | Sexualai | 最新、搜索、整套原图 |
-| `sexybeauties` | SexyBeauties | 最新、搜索、整套原图 |
-| `sexymalena` | Sexymalena | 最新、搜索、整套原图 |
-| `sukabugil` | Sukabugil | 最新、搜索、整套原图 |
-| `tabloidnation` | Tabloidnation | 最新、搜索、整套原图 |
-| `telaerotica` | Telaerotica | 最新、搜索、整套原图 |
-| `tesudas` | Tesudas | 最新、搜索、整套原图 |
-| `thebestfetishsites` | Thebestfetishsites | 最新、搜索、整套原图 |
-| `thenipslip` | Thenipslip | 最新、搜索、整套原图 |
-| `theporncouch` | Theporncouch | 最新、搜索、整套原图 |
-| `thepornguy` | ThePornGuy | 最新、搜索、整套原图 |
-| `thepornlist` | ThePornList | 最新、搜索、整套原图 |
-| `tiedfeetguy` | Tiedfeetguy | 最新、搜索、整套原图 |
-| `tokimekis` | TokimekiS | 最新、搜索、整套原图 |
-| `topaigirlfriend` | Topaigirlfriend | 最新、搜索、整套原图 |
-| `usasexygirls` | USASexyGirls | 最新、搜索、整套原图 |
-| `virtualpornfan` | VirtualPornFan | 最新、搜索、整套原图 |
-| `voyeurhub` | Voyeurhub | 最新、搜索、整套原图 |
-| `watchdudes` | WatchDudes | 最新、搜索、整套原图 |
-| `wifefuckpics` | Wifefuckpics | 最新、搜索、整套原图 |
-| `wowgirlsfan` | WowGirlsFan | 最新、搜索、整套原图 |
-| `xartfan` | Xartfan | 最新、搜索、整套原图 |
-| `xnudes` | XNudes | 最新、搜索、整套原图 |
-| `xxxbios` | XXXBios | 最新、搜索、整套原图 |
+| key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `2busty` | 2Busty | 巨乳写真与图片站 | 欧美 | 6040 ms | — | C | 最新、搜索、整套原图 |
+| `30galleries` | 30Galleries | 每日更新裸体写真图集 | 欧美 | 3077 ms | — | A | 最新、搜索、整套原图 |
+| `40somethingxxx` | 40Somethingxxx | 成熟女性写真图集 | 欧美 | 3773 ms | — | A | 最新、搜索、整套原图 |
+| `adultgamescollector` | Adultgamescollector | 成人游戏收集目录 | 欧美 | 4531 ms | — | B | 最新、搜索、整套原图 |
+| `adultgamesportal` | Adultgamesportal | 成人游戏门户 | 欧美 | 3851 ms | — | A | 最新、搜索、整套原图 |
+| `adultovip` | Adulto VIP | 成人图集与视频站 | 巴西 | 3377 ms | — | A | 最新、搜索、整套原图 |
+| `adultvisor` | Adultvisor | 成人游戏、直播与视频目录 | 欧美 | 2907 ms | — | A | 最新、搜索、整套原图 |
+| `aigenerationporn` | Aigenerationporn | AI 成人工具评测与目录 | 欧美 | 3918 ms | — | A | 最新、搜索、整套原图 |
+| `aipornratings` | Aipornratings | AI 成人应用评测 | 欧美 | 3769 ms | — | A | 最新、搜索、整套原图 |
+| `allnudecelebs` | AllNudeCelebs | 名人裸照与性爱视频 | 欧美 | 3293 ms | — | A | 最新、搜索、整套原图 |
+| `anesidoralove` | AnesidoraLove | 成人用品商店 | 欧美 | 7195 ms | — | C | 最新、搜索、整套原图 |
+| `asiansexiestgirls` | AsianSexiestGirls | 亚洲女性写真图集 | 亚洲 | 3267 ms | — | A | 最新、搜索、整套原图 |
+| `avbaron` | AVBaron | 日本 AV 资讯与企划介绍 | 日本 | 5301 ms | — | B | 最新、搜索、整套原图 |
+| `bananasfamosas` | BananasFamosas | 巴西名人裸照 | 巴西 | 3297 ms | — | A | 最新、搜索、整套原图 |
+| `bangingreviews` | Bangingreviews | 成人站点评测与排行 | 欧美 | 5389 ms | — | B | 最新、搜索、整套原图 |
+| `bdsmmonster` | Bdsmmonster | 男同 BDSM 视频 | 欧美 | 4145 ms | — | A | 最新、搜索、整套原图 |
+| `bestpaidpornsites` | Bestpaidpornsites | 付费成人站排行 | 欧美 | 3667 ms | — | A | 最新、搜索、整套原图 |
+| `bestpornreviews` | Bestpornreviews | 成人站点评测 | 欧美 | 3055 ms | — | A | 最新、搜索、整套原图 |
+| `blogbigboobscelebrity` | Blog | 巨乳名人博客图集 | 欧美 | 3792 ms | — | A | 最新、搜索、整套原图 |
+| `bodgirls` | BodGirls | 欧美写真图集 | 欧美 | 3526 ms | — | A | 最新、搜索、整套原图 |
+| `boobieblog` | Boobieblog | 巨乳主题博客 | 欧美 | 10319 ms | #493,696 | D | 最新、搜索、整套原图 |
+| `brutalgayvideo` | BrutalGayVideo | 男同 BDSM 视频 | 欧美 | 4038 ms | — | A | 最新、搜索、整套原图 |
+| `brutaljav` | BrutalJav | 日本 JAV 粗暴题材 | 日本 | 3278 ms | — | A | 最新、搜索、整套原图 |
+| `bugilonly` | Bugilonly | 印尼裸照图集 | 印尼 | 3471 ms | — | A | 最新、搜索、整套原图 |
+| `celebjihad` | Celebjihad | 名人裸照 | 欧美 | 3850 ms | #263,452 | S | 最新、搜索、整套原图 |
+| `celebritymovieblog` | Celebritymovieblog | 名人裸戏视频与图片 | 欧美 | 2750 ms | — | A | 最新、搜索、整套原图 |
+| `coroascaseiras` | CoroasCaseiras | 巴西熟女自拍图集 | 巴西 | 3993 ms | — | A | 最新、搜索、整套原图 |
+| `cuebicbiz` | Cuebic | 日本美少女裸照图集 | 日本 | 4009 ms | — | A | 最新、搜索、整套原图 |
+| `cupidescorts` | Cupidescorts | 英国伴游目录 | 英国 | 8798 ms | #647,964 | C | 最新、搜索、整套原图 |
+| `dickhardon` | DickHardOn | 男同裸照图集 | 欧美 | 8318 ms | — | C | 最新、搜索、整套原图 |
+| `directbigboobs` | DirectBigBoobs | 巨乳图片合集 | 欧美 | 4363 ms | — | A | 最新、搜索、整套原图 |
+| `discountonporn` | Discountonporn | 成人站优惠与排行 | 欧美 | 8562 ms | — | C | 最新、搜索、整套原图 |
+| `divasamsterdam` | Divasamsterdam | 阿姆斯特丹伴游 | 荷兰 | 6092 ms | #737,721 | C | 最新、搜索、整套原图 |
+| `duckgay` | Duckgay | 男同站点评测与目录 | 欧美 | 3336 ms | — | A | 最新、搜索、整套原图 |
+| `dynastyseries` | DynastySeries | 成人模特写真 | 欧美 | 2929 ms | — | A | 最新、搜索、整套原图 |
+| `ebonysexygirls` | EbonySexyGirls | 黑人性感女性图集 | 欧美 | 2987 ms | — | A | 最新、搜索、整套原图 |
+| `edbaron` | EdBaron | 日本少女写真图集 | 日本 | 5475 ms | — | B | 最新、搜索、整套原图 |
+| `epicpornpics` | Epicpornpics | 成人图片与图集 | 欧美 | 3370 ms | — | A | 最新、搜索、整套原图 |
+| `eroticbeauties` | EroticBeauties | 情色美女写真与 GIF | 欧美 | 3143 ms | — | A | 最新、搜索、整套原图 |
+| `eroticcomagazine` | Eroticcomagazine | 情色摄影杂志 | 欧美 | 2993 ms | — | A | 最新、搜索、整套原图 |
+| `eurosexygirls` | EuroSexyGirls | 欧洲女性写真图集 | 欧洲 | 3997 ms | — | A | 最新、搜索、整套原图 |
+| `exoticethiopia` | Exoticethiopia | 埃塞俄比亚伴游 | 埃塞俄比亚 | 6966 ms | #571,090 | C | 最新、搜索、整套原图 |
+| `exoticmalawi` | Exoticmalawi | 马拉维伴游 | 马拉维 | 6618 ms | — | C | 最新、搜索、整套原图 |
+| `fadadosexo` | Fadadosexo | 巴西成人图集 | 巴西 | 7022 ms | — | C | 最新、搜索、整套原图 |
+| `famosasnuas` | FamosasNuAS | 巴西名人裸照 | 巴西 | 4518 ms | — | B | 最新、搜索、整套原图 |
+| `fapdungeon` | Fapdungeon | 成人图集站 | 欧美 | 3520 ms | — | A | 最新、搜索、整套原图 |
+| `fapelloleaks` | Fapelloleaks | 成人泄露图集 | 欧美 | 2679 ms | — | A | 最新、搜索、整套原图 |
+| `findvrporn` | Findvrporn | VR 成人站评测与排行 | 欧美 | 5134 ms | — | B | 最新、搜索、整套原图 |
+| `gaybf` | Gaybf | 男同素人视频与图片 | 欧美 | 3649 ms | — | A | 最新、搜索、整套原图 |
+| `gaybodyblog` | Gaybodyblog | 男模裸照与男同视频 | 欧美 | 2928 ms | — | A | 最新、搜索、整套原图 |
+| `gaymalecelebs` | GayMaleCelebs | 男性名人裸照 | 欧美 | 3511 ms | — | A | 最新、搜索、整套原图 |
+| `gayteenlove` | Gayteenlove | 男同视频与图片 | 欧美 | 6619 ms | — | C | 最新、搜索、整套原图 |
+| `gioitinhtre` | Gioitinhtre | 越南情色图片与图集 | 越南 | 4553 ms | — | B | 最新、搜索、整套原图 |
+| `girlsescortamsterdam` | Girlsescortamsterdam | 阿姆斯特丹伴游 | 荷兰 | 4675 ms | #627,187 | D | 最新、搜索、整套原图 |
+| `goddessporn` | GoddessPorn | 女神题材成人内容 | 欧美 | 3619 ms | — | A | 最新、搜索、整套原图 |
+| `hotcartoon` | HotCartoon | 卡通成人视频 | 欧美 | 7421 ms | — | C | 最新、搜索、整套原图 |
+| `interracialfuckfan` | InterracialFuckFan | 跨种族成人视频 | 欧美 | 3553 ms | — | A | 最新、搜索、整套原图 |
+| `jackandjilladult` | Jackandjilladult | 成人用品商店 | 欧美 | 4201 ms | #814,993 | A | 最新、搜索、整套原图 |
+| `javfree` | JavFree | 日本 JAV 高清视频 | 日本 | 2526 ms | — | A | 最新、搜索、整套原图 |
+| `javplatform` | Javplatform | 日本 JAV 特殊题材 | 日本 | 3148 ms | — | A | 最新、搜索、整套原图 |
+| `javprice` | Javprice | 日本 JAV 猎奇题材 | 日本 | 3114 ms | — | A | 最新、搜索、整套原图 |
+| `kanonitv` | KanonITV | 名人照片站 | 欧美 | 7864 ms | — | C | 最新、搜索、整套原图 |
+| `latinsexygirls` | LatinSexyGirls | 拉美女性写真图集 | 拉美 | 3478 ms | — | A | 最新、搜索、整套原图 |
+| `mencelebrities` | MenCelebrities | 男性名人裸照与视频 | 欧美 | 3564 ms | — | A | 最新、搜索、整套原图 |
+| `meusexogay` | Meusexogay | 巴西男同名人裸照 | 巴西 | 4600 ms | — | B | 最新、搜索、整套原图 |
+| `minhamulher` | MinhaMulher | 巴西人妻自拍视频 | 巴西 | 6190 ms | — | C | 最新、搜索、整套原图 |
+| `mistressadvisor` | Mistressadvisor | 意大利女支配者目录 | 意大利 | 7474 ms | — | C | 最新、搜索、整套原图 |
+| `mradultaffiliate` | Mradultaffiliate | 成人联盟营销教程 | 欧美 | 2871 ms | — | A | 最新、搜索、整套原图 |
+| `mult34` | Mult34 | 3D 成人漫画与图集 | 欧美 | 1924 ms | #499,666 | S | 最新、搜索、整套原图 |
+| `munichescorts` | MunichEscorts | 慕尼黑伴游 | 德国 | 5875 ms | — | B | 最新、搜索、整套原图 |
+| `mybigtitsbabes` | Mybigtitsbabes | 巨乳美女图集 | 欧美 | 3468 ms | #607,198 | A | 最新、搜索、整套原图 |
+| `myhotcomix` | Myhotcomix | 成人漫画与情色动漫 | 欧美 | 3804 ms | — | A | 最新、搜索、整套原图 |
+| `mypornadviser` | Mypornadviser | 付费成人站评测 | 欧美 | 3405 ms | #687,743 | A | 最新、搜索、整套原图 |
+| `nakedgfs` | NakedGfs | 素人女友裸照 | 欧美 | 6660 ms | — | C | 最新、搜索、整套原图 |
+| `nastiestpornstars` | NastiestPornstars | 色情明星写真与视频 | 欧美 | 4828 ms | — | B | 最新、搜索、整套原图 |
+| `naturalsfan` | 21NaturalsFan | 21 Naturals 系列视频与图片 | 欧美 | 3677 ms | — | A | 最新、搜索、整套原图 |
+| `nnteens` | NNTeens | 少女写真图集 | 欧美 | 3147 ms | — | A | 最新、搜索、整套原图 |
+| `nsfwchatbots` | Nsfwchatbots | NSFW AI 聊天目录 | 欧美 | 3710 ms | — | A | 最新、搜索、整套原图 |
+| `nubilefilms` | Nubilefilms | Nubile Films 系列视频 | 欧美 | 3692 ms | — | A | 最新、搜索、整套原图 |
+| `nuddess` | Nuddess | 裸体女神图集 | 欧美 | 3704 ms | #953,562 | A | 最新、搜索、整套原图 |
+| `nudeamateurgirls` | Nudeamateurgirls | 素人裸照 | 欧美 | 5869 ms | — | B | 最新、搜索、整套原图 |
+| `nudegirlsalert` | NudeGirlsAlert | 裸体女性图集 | 欧美 | 3123 ms | — | A | 最新、搜索、整套原图 |
+| `nudehotbabes` | NudeHotBabes | 辣妹裸照图集 | 欧美 | 3055 ms | — | A | 最新、搜索、整套原图 |
+| `nudostar` | NudoStar | 泄露裸照与视频 | 欧美 | 2658 ms | #510,650 | S | 最新、搜索、整套原图 |
+| `onlyteasefan` | OnlyTeaseFan | OnlyTease 系列图集 | 欧美 | 7157 ms | — | C | 最新、搜索、整套原图 |
+| `pandalovesporn` | PandaLovesPorn | 成人站排行与评测 | 欧美 | 6520 ms | — | C | 最新、搜索、整套原图 |
+| `papoquente` | Papoquente | 巴西成人视频站 | 巴西 | 5772 ms | — | B | 最新、搜索、整套原图 |
+| `passionhdfan` | PassionHDFan | Passion-HD 系列视频 | 欧美 | 3643 ms | — | A | 最新、搜索、整套原图 |
+| `popwrecked` | Popwrecked | 名人偷拍与走光图集 | 欧美 | 3157 ms | — | A | 最新、搜索、整套原图 |
+| `pornfoolery` | Pornfoolery | 成人搞笑内容 | 欧美 | 2751 ms | — | A | 最新、搜索、整套原图 |
+| `pornstargold` | PornStarGold | 色情明星图集与视频 | 欧美 | 3500 ms | — | A | 最新、搜索、整套原图 |
+| `quadrinhoseroticos` | Quadrinhoseroticos | 巴西成人漫画 | 巴西 | 6170 ms | — | C | 最新、搜索、整套原图 |
+| `reachporn` | ReachPorn | 成人站排行与评测 | 欧美 | 4189 ms | #979,175 | A | 最新、搜索、整套原图 |
+| `realsexdollpuppen` | Realsexdollpuppen | 德国实体娃娃商店 | 德国 | 11194 ms | — | D | 最新、搜索、整套原图 |
+| `rummp` | Rummp | 成人图片与视频 | 欧美 | 3361 ms | — | A | 最新、搜索、整套原图 |
+| `russiasexygirls` | Russiasexygirls | 俄罗斯女性写真图集 | 俄罗斯 | 4711 ms | #913,102 | B | 最新、搜索、整套原图 |
+| `scandalplanet` | Scandalplanet | 名人丑闻与裸照 | 欧美 | 3502 ms | #522,312 | A | 最新、搜索、整套原图 |
+| `seemybf` | SeeMyBF | 男同素人图片与视频 | 欧美 | 3170 ms | — | A | 最新、搜索、整套原图 |
+| `sexfiles` | SexFiles | 独舞脱衣图集 | 欧美 | 6381 ms | — | C | 最新、搜索、整套原图 |
+| `sexualai` | Sexualai | NSFW AI 聊天目录 | 欧美 | 2763 ms | — | A | 最新、搜索、整套原图 |
+| `sexybeauties` | SexyBeauties | 名人模特写真 | 欧美 | 2797 ms | — | A | 最新、搜索、整套原图 |
+| `sexymalena` | Sexymalena | 实体娃娃商店 | 欧美 | 7366 ms | — | C | 最新、搜索、整套原图 |
+| `sukabugil` | Sukabugil | 印尼裸照图集 | 印尼 | 3549 ms | — | A | 最新、搜索、整套原图 |
+| `tabloidnation` | Tabloidnation | 小报娱乐新闻 | 欧美 | 3114 ms | — | A | 最新、搜索、整套原图 |
+| `telaerotica` | Telaerotica | 巴西成人门户 | 巴西 | 3816 ms | — | A | 最新、搜索、整套原图 |
+| `tesudas` | Tesudas | 巴西裸体女性图集 | 巴西 | 5926 ms | — | B | 最新、搜索、整套原图 |
+| `thebestfetishsites` | Thebestfetishsites | 恋物成人站排行 | 欧美 | 11057 ms | #115,029 | D | 最新、搜索、整套原图 |
+| `thenipslip` | Thenipslip | 名人走光图集 | 欧美 | 9015 ms | #501,796 | D | 最新、搜索、整套原图 |
+| `theporncouch` | Theporncouch | 成人站排行与评测 | 欧美 | 13651 ms | — | D | 最新、搜索、整套原图 |
+| `thepornguy` | ThePornGuy | 成人站排行与评测 | 欧美 | 12340 ms | #349,579 | D | 最新、搜索、整套原图 |
+| `thepornlist` | ThePornList | 成人站排行与评测 | 欧美 | 10591 ms | #162,511 | D | 最新、搜索、整套原图 |
+| `tiedfeetguy` | Tiedfeetguy | 恋足与捆绑视频 | 欧美 | 4154 ms | — | A | 最新、搜索、整套原图 |
+| `tokimekis` | TokimekiS | 日本偶像写真与情色图集 | 日本 | 4275 ms | — | A | 最新、搜索、整套原图 |
+| `topaigirlfriend` | Topaigirlfriend | AI 女友应用评测 | 欧美 | 2870 ms | — | A | 最新、搜索、整套原图 |
+| `usasexygirls` | USASexyGirls | 美国女性写真图集 | 美国 | 3739 ms | — | A | 最新、搜索、整套原图 |
+| `virtualpornfan` | VirtualPornFan | VR 成人博客 | 欧美 | 7057 ms | — | C | 最新、搜索、整套原图 |
+| `voyeurhub` | Voyeurhub | 偷拍与走光视频 | 欧美 | 4758 ms | — | B | 最新、搜索、整套原图 |
+| `watchdudes` | WatchDudes | 素人男性裸照 | 欧美 | 7251 ms | — | C | 最新、搜索、整套原图 |
+| `wifefuckpics` | Wifefuckpics | 人妻图集 | 欧美 | 7044 ms | — | C | 最新、搜索、整套原图 |
+| `wowgirlsfan` | WowGirlsFan | Wow Girls 系列图集 | 欧美 | 3432 ms | — | A | 最新、搜索、整套原图 |
+| `xartfan` | Xartfan | X-Art 系列图集与视频 | 欧美 | 3838 ms | — | A | 最新、搜索、整套原图 |
+| `xnudes` | XNudes | 巴西裸照图集 | 巴西 | 5723 ms | — | B | 最新、搜索、整套原图 |
+| `xxxbios` | XXXBios | 色情明星资料与排行 | 欧美 | 3921 ms | #939,830 | A | 最新、搜索、整套原图 |
 
 ### 本子 / 漫画（doujin，15 个）
 
-| key | 站点 | 能力 |
-| --- | --- | --- |
-| `aihentai` | Aihentai | 最新、搜索、整套原图 |
-| `azporncomics` | Azporncomics | 最新、搜索、整套原图 |
-| `comixsites` | ComixSites | 最新、搜索、整套原图 |
-| `femdommanga` | FemdomManga | 最新、搜索、整套原图 |
-| `fsicomics` | Fsicomics | 最新、搜索、整套原图 |
-| `hentai4free` | Hentai4Free | 最新、搜索、整套原图 |
-| `hentaiera` | HentaiEra | 4 个分类、搜索、整套原图阅读 |
-| `hentaihousext` | HentaiHouseXT | 最新、搜索、整套原图 |
-| `hentaii` | Hentaii | 最新、搜索、整套原图 |
-| `hentaipornobr` | Hentaipornobr | 最新、搜索、整套原图 |
-| `hentairead` | Hentairead | 最新、搜索、整套原图 |
-| `multporn` | Multporn | 最近更新、搜索、整套原图阅读 |
-| `quadrinhosdesexo` | QuadrinhosDeSexo | 最新、搜索、整套原图 |
-| `reycomix` | ReyComix | 最新、搜索、整套原图 |
-| `tophentaicomics` | TopHentaiComics | 最新、搜索、整套原图 |
+| key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `aihentai` | Aihentai | AI 成人动漫与工具目录 | 欧美 | 3751 ms | — | A | 最新、搜索、整套原图 |
+| `azporncomics` | Azporncomics | 成人漫画与卡通色情 | 欧美 | 4973 ms | — | B | 最新、搜索、整套原图 |
+| `comixsites` | ComixSites | 成人漫画目录 | 欧美 | 2932 ms | — | A | 最新、搜索、整套原图 |
+| `femdommanga` | FemdomManga | 女性主导成人漫画 | 欧美 | 4197 ms | — | A | 最新、搜索、整套原图 |
+| `fsicomics` | Fsicomics | 3D 成人漫画与欧美色情漫画 | 欧美 | 3954 ms | — | A | 最新、搜索、整套原图 |
+| `hentai4free` | Hentai4Free | 免费成人漫画与同人志 | 欧美 | 4581 ms | — | B | 最新、搜索、整套原图 |
+| `hentaiera` | HentaiEra | 成人漫画与同人志 | 欧美 | 2746 ms | #850,612 | S | 4 个分类、搜索、整套原图阅读 |
+| `hentaihousext` | HentaiHouseXT | 成人漫画与同人志 | 巴西 | 3513 ms | — | A | 最新、搜索、整套原图 |
+| `hentaii` | Hentaii | 成人漫画与动画 | 巴西 | 3817 ms | — | A | 最新、搜索、整套原图 |
+| `hentaipornobr` | Hentaipornobr | 巴西成人漫画 | 巴西 | 4748 ms | — | B | 最新、搜索、整套原图 |
+| `hentairead` | Hentairead | 意大利语成人漫画 | 意大利 | 3950 ms | — | A | 最新、搜索、整套原图 |
+| `multporn` | Multporn | 成人漫画、同人志与视频 | 欧美 | 2998 ms | #412,172 | S | 最近更新、搜索、整套原图阅读 |
+| `quadrinhosdesexo` | QuadrinhosDeSexo | 巴西成人漫画 | 巴西 | 5643 ms | — | B | 最新、搜索、整套原图 |
+| `reycomix` | ReyComix | 西班牙语成人漫画 | 西班牙语 | 3148 ms | — | A | 最新、搜索、整套原图 |
+| `tophentaicomics` | TopHentaiComics | 成人漫画合集 | 欧美 | 3809 ms | — | A | 最新、搜索、整套原图 |
 
 ### JAV（jav，3 个）
 
-| key | 站点 | 能力 |
-| --- | --- | --- |
-| `javdb` | JavDB | 最新/有码/欧美、搜索、番号样本图集 |
-| `javhdtv` | javhd高清影院 | 最新、搜索、HLS 中文字幕 |
-| `kissjav` | KissJAV | 最新、搜索、MP4 |
+| key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `javdb` | JavDB | 日本 JAV 数据库与样本图集 | 日本 | 3501 ms | #838,776 | A | 最新/有码/欧美、搜索、番号样本图集 |
+| `javhdtv` | javhd高清影院 | 中文字幕日本 AV 在线站 | 日本 | 4188 ms | — | A | 最新、搜索、HLS 中文字幕 |
+| `kissjav` | KissJAV | 韩日成人视频 | 韩国/日本 | 3225 ms | #580,666 | A | 最新、搜索、MP4 |
 
 ### 录播（recording，5 个）
 
-| key | 站点 | 能力 |
-| --- | --- | --- |
-| `camstreams` | CamStreams | 最新、热门、搜索、多清晰度 MP4 |
-| `camwhores` | CamWhores | 最新、搜索、MP4 |
-| `cloudbate` | CloudBate | 最新、搜索、MP4 |
-| `gay4cam` | Gay4Cam | 最新、搜索、MP4 |
-| `xhomealone` | XHomeAlone | 最新、搜索、MP4 |
+| key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `camstreams` | CamStreams | 摄像头录播视频 | 欧美 | 2807 ms | #690,709 | S | 最新、热门、搜索、多清晰度 MP4 |
+| `camwhores` | CamWhores | 摄像头录播视频 | 欧美 | 23534 ms | #437,155 | D | 最新、搜索、MP4 |
+| `cloudbate` | CloudBate | Chaturbate 录播 | 欧美 | 3573 ms | — | A | 最新、搜索、MP4 |
+| `gay4cam` | Gay4Cam | 男同摄像头录播 | 欧美 | 2483 ms | — | A | 最新、搜索、MP4 |
+| `xhomealone` | XHomeAlone | 摄像头录播视频 | 欧美 | 3258 ms | — | A | 最新、搜索、MP4 |
 
 ### 二次元图集（illustration，2 个）
 
-| key | 站点 | 能力 |
-| --- | --- | --- |
-| `bigtitsaiporn` | BigTitsAIPorn | 最新、搜索、整套原图 |
-| `e621` | e621 | 官方 API、标签语法、分级筛选、标签联想 |
+| key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `bigtitsaiporn` | BigTitsAIPorn | AI 生成巨乳图集 | 欧美 | 3684 ms | — | A | 最新、搜索、整套原图 |
+| `e621` | e621 | 兽向插画与动图 | 欧美 | 2383 ms | #82,474 | S | 官方 API、标签语法、分级筛选、标签联想 |
 
-这些站点的 key 与官方 101 个站点完全不重合，安装后与官方站点并存，不会覆盖任何官方条目。
+### 游戏（game，1 个）
+
+| key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `acgyxjvip` | ACG游戏姬 | 中文 Galgame 与同人游戏下载 | 中国 | 1907 ms | — | A | 最新、搜索、评论、网盘渠道（百度网盘、UC网盘） |
+
 
 ### 站点来源
 

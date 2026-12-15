@@ -3,24 +3,1174 @@
   "apiVersion": 2,
   "sources": [
     {
+      "key": "1boyz",
+      "name": "1Boyz",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "1boyz.js",
+      "description": "男同成人视频（欧美内容）"
+    },
+    {
+      "key": "3movs",
+      "name": "3Movs",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "3movs.js",
+      "description": "欧美色情明星视频（欧美内容）"
+    },
+    {
+      "key": "ahme",
+      "name": "AhMe",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "ahme.js",
+      "description": "综合成人视频站（欧美内容）"
+    },
+    {
+      "key": "allmatureporn",
+      "name": "AllMaturePorn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "allmatureporn.js",
+      "description": "熟女与 MILF 视频（欧美内容）"
+    },
+    {
+      "key": "analegg",
+      "name": "AnalEgg",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "analegg.js",
+      "description": "肛交主题成人视频（欧美内容）"
+    },
+    {
+      "key": "arabxn",
+      "name": "Arabxn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "arabxn.js",
+      "description": "阿拉伯语成人视频（阿拉伯内容）"
+    },
+    {
+      "key": "asianporn",
+      "name": "Asianporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "asianporn.js",
+      "description": "亚洲成人视频（亚洲内容）"
+    },
+    {
+      "key": "bemyhole",
+      "name": "BeMyHole",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "bemyhole.js",
+      "description": "跨性别与黑人成人视频（欧美内容）"
+    },
+    {
+      "key": "bigassporn",
+      "name": "Bigassporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "bigassporn.js",
+      "description": "丰臀主题成人视频（欧美内容）"
+    },
+    {
+      "key": "bigtitstokyo",
+      "name": "BigTitsTokyo",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "bigtitstokyo.js",
+      "description": "日本巨乳视频（日本内容）"
+    },
+    {
+      "key": "bitchwithdick",
+      "name": "Bitchwithdick",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "bitchwithdick.js",
+      "description": "跨性别成人视频（欧美内容）"
+    },
+    {
+      "key": "blackporn24",
+      "name": "Blackporn24",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "blackporn24.js",
+      "description": "黑人成人视频（欧美内容）"
+    },
+    {
+      "key": "blowjobspro",
+      "name": "Blowjobs.pro",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "blowjobspro.js",
+      "description": "口交主题成人视频（欧美内容）"
+    },
+    {
+      "key": "bootyexpo",
+      "name": "Bootyexpo",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "bootyexpo.js",
+      "description": "丰臀成人视频（欧美内容）"
+    },
+    {
+      "key": "bukkake",
+      "name": "Bukkake",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "bukkake.js",
+      "description": "颜射主题成人视频（欧美内容）"
+    },
+    {
+      "key": "camstank",
+      "name": "Camstank",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "camstank.js",
+      "description": "直播摄像头成人视频（欧美内容）"
+    },
+    {
+      "key": "celebsroulette",
+      "name": "Celebsroulette",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "celebsroulette.js",
+      "description": "名人裸戏视频（欧美内容）"
+    },
+    {
+      "key": "cockspy",
+      "name": "CockSpy",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "cockspy.js",
+      "description": "偷拍男性视频（欧美内容）"
+    },
+    {
+      "key": "cosfuck",
+      "name": "Cosfuck",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "cosfuck.js",
+      "description": "Cosplay 成人视频（欧美内容）"
+    },
+    {
+      "key": "darkway",
+      "name": "DarkWay",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "darkway.js",
+      "description": "恶搞与成人视频合集（欧美内容）"
+    },
+    {
+      "key": "diaper",
+      "name": "Diaper",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "diaper.js",
+      "description": "尿布恋物视频（欧美内容）"
+    },
+    {
+      "key": "ebony8",
+      "name": "Ebony8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "ebony8.js",
+      "description": "黑人成人视频（欧美内容）"
+    },
+    {
+      "key": "eropornx",
+      "name": "Eropornx",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "eropornx.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "faapy",
+      "name": "Faapy",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "faapy.js",
+      "description": "高清成人视频（欧美内容）"
+    },
+    {
+      "key": "fapgoat",
+      "name": "FapGoat",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "fapgoat.js",
+      "description": "高清成人视频与明星（欧美内容）"
+    },
+    {
+      "key": "faplex",
+      "name": "Faplex",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "faplex.js",
+      "description": "恋物成人视频（欧美内容）"
+    },
+    {
+      "key": "faptap",
+      "name": "Faptap",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "faptap.js",
+      "description": "互动成人视频与脚本（欧美内容）"
+    },
+    {
+      "key": "femdomvc",
+      "name": "FemdomVC",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "femdomvc.js",
+      "description": "女性主导成人视频（欧美内容）"
+    },
+    {
+      "key": "freeporn8",
+      "name": "FreePorn8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "freeporn8.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "gayhub",
+      "name": "GayHub",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "gayhub.js",
+      "description": "男同成人视频（欧美内容）"
+    },
+    {
+      "key": "gayvids",
+      "name": "Gayvids",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "gayvids.js",
+      "description": "男同成人视频（欧美内容）"
+    },
+    {
+      "key": "gayxo",
+      "name": "Gayxo",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "gayxo.js",
+      "description": "男同成人视频（欧美内容）"
+    },
+    {
+      "key": "giantess",
+      "name": "Giantess",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "giantess.js",
+      "description": "女巨人恋物视频（欧美内容）"
+    },
+    {
+      "key": "hardcoreville",
+      "name": "Hardcoreville",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "hardcoreville.js",
+      "description": "硬核成人视频（欧美内容）"
+    },
+    {
+      "key": "hardsexvids",
+      "name": "HardSexVids",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "hardsexvids.js",
+      "description": "欧美硬核成人视频（欧美内容）"
+    },
+    {
+      "key": "hentaimoon",
+      "name": "HentaiMoon",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "hentaimoon.js",
+      "description": "成人动漫视频（日本内容）"
+    },
+    {
+      "key": "hornyfap",
+      "name": "Hornyfap",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "hornyfap.js",
+      "description": "裸体内容合集（欧美内容）"
+    },
+    {
+      "key": "hornysharks",
+      "name": "HornySharks",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "hornysharks.js",
+      "description": "OnlyFans 泄露视频（欧美内容）"
+    },
+    {
+      "key": "hypnosis",
+      "name": "Hypnosis",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "hypnosis.js",
+      "description": "催眠题材成人视频（欧美内容）"
+    },
+    {
+      "key": "japanwhores",
+      "name": "JapanWhores",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "japanwhores.js",
+      "description": "日本成人视频（日本内容）"
+    },
+    {
+      "key": "javbangers",
+      "name": "JavBangers",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "javbangers.js",
+      "description": "日本 JAV 视频（日本内容）"
+    },
+    {
+      "key": "javsiri",
+      "name": "Javsiri",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "javsiri.js",
+      "description": "日本 JAV 视频（日本内容）"
+    },
+    {
+      "key": "justporn",
+      "name": "JustPorn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "justporn.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "kissjavcom",
+      "name": "Kissjav",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "kissjavcom.js",
+      "description": "韩日成人视频（韩国/日本内容）"
+    },
+    {
+      "key": "lesbian8",
+      "name": "Lesbian8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "lesbian8.js",
+      "description": "女同成人视频（欧美内容）"
+    },
+    {
+      "key": "lesbianporn8",
+      "name": "LesbianPorn8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "lesbianporn8.js",
+      "description": "女同成人视频（欧美内容）"
+    },
+    {
+      "key": "lipovonche",
+      "name": "Lipovonche",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "lipovonche.js",
+      "description": "偷拍成人视频（欧美内容）"
+    },
+    {
+      "key": "milfporn8",
+      "name": "MilfPorn8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "milfporn8.js",
+      "description": "MILF 成人视频（欧美内容）"
+    },
+    {
+      "key": "milkgay",
+      "name": "MilkGay",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "milkgay.js",
+      "description": "男同素人视频（欧美内容）"
+    },
+    {
+      "key": "modporn",
+      "name": "Modporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "modporn.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "momslust",
+      "name": "Momslust",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "momslust.js",
+      "description": "熟女与 MILF 视频（欧美内容）"
+    },
+    {
+      "key": "myporntape",
+      "name": "Myporntape",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "myporntape.js",
+      "description": "素人自拍视频（欧美内容）"
+    },
+    {
+      "key": "mzansipornvideos",
+      "name": "Mzansipornvideos",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "mzansipornvideos.js",
+      "description": "南非黑人成人视频（南非内容）"
+    },
+    {
+      "key": "notfans",
+      "name": "Notfans",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "notfans.js",
+      "description": "OnlyFans 泄露视频（欧美内容）"
+    },
+    {
+      "key": "nudecelebgifs",
+      "name": "Nudecelebgifs",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "nudecelebgifs.js",
+      "description": "名人裸戏 GIF（欧美内容）"
+    },
+    {
+      "key": "pervertslut",
+      "name": "Pervertslut",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pervertslut.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "pmvhaven",
+      "name": "PMVHaven",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pmvhaven.js",
+      "description": "PMV 音乐剪辑视频（欧美内容）"
+    },
+    {
+      "key": "porn2all",
+      "name": "Porn2All",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "porn2all.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "porn4fans",
+      "name": "Porn4Fans",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "porn4fans.js",
+      "description": "OnlyFans 视频（欧美内容）"
+    },
+    {
+      "key": "pornbado",
+      "name": "Pornbado",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pornbado.js",
+      "description": "非洲成人视频（非洲内容）"
+    },
+    {
+      "key": "pornbrits",
+      "name": "PornBrits",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pornbrits.js",
+      "description": "英国成人视频（英国内容）"
+    },
+    {
+      "key": "porneff",
+      "name": "Porneff",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "porneff.js",
+      "description": "高清成人视频（欧美内容）"
+    },
+    {
+      "key": "pornekip",
+      "name": "PornEkip",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pornekip.js",
+      "description": "素人与创作者视频（欧美内容）"
+    },
+    {
+      "key": "pornhat",
+      "name": "PornHat",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pornhat.js",
+      "description": "高清成人视频（欧美内容）"
+    },
+    {
+      "key": "porno24",
+      "name": "Porno24",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "porno24.js",
+      "description": "德国素人成人视频（德国内容）"
+    },
+    {
+      "key": "pornxpert",
+      "name": "Pornxpert",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pornxpert.js",
+      "description": "高清成人视频（欧美内容）"
+    },
+    {
+      "key": "preggo",
+      "name": "Preggo",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "preggo.js",
+      "description": "孕妇成人视频（欧美内容）"
+    },
+    {
+      "key": "punishbang",
+      "name": "PunishBang",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "punishbang.js",
+      "description": "BDSM 惩罚主题视频（欧美内容）"
+    },
+    {
+      "key": "realdeepfakes",
+      "name": "Realdeepfakes",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "realdeepfakes.js",
+      "description": "Deepfake 成人视频（欧美内容）"
+    },
+    {
+      "key": "rudeguyz",
+      "name": "RudeGuyz",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "rudeguyz.js",
+      "description": "男同成人视频（欧美内容）"
+    },
+    {
+      "key": "ruleporn",
+      "name": "RulePorn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "ruleporn.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "sexnyk",
+      "name": "Sexnyk",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "sexnyk.js",
+      "description": "阿拉伯语成人视频（阿拉伯内容）"
+    },
+    {
+      "key": "shareanynudes",
+      "name": "ShareAnyNudes",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "shareanynudes.js",
+      "description": "裸体内容合集（欧美内容）"
+    },
+    {
+      "key": "shemale6",
+      "name": "Shemale6",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "shemale6.js",
+      "description": "跨性别 OnlyFans 视频（欧美内容）"
+    },
+    {
+      "key": "spanked",
+      "name": "Spanked",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "spanked.js",
+      "description": "打屁股恋物视频（欧美内容）"
+    },
+    {
+      "key": "stouteschatten",
+      "name": "StouteSchatten",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "stouteschatten.js",
+      "description": "荷兰成人视频（荷兰内容）"
+    },
+    {
+      "key": "sunporno",
+      "name": "SunPorno",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "sunporno.js",
+      "description": "综合成人视频（巴西内容）"
+    },
+    {
+      "key": "taboopornto",
+      "name": "TabooPorn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "taboopornto.js",
+      "description": "禁忌题材成人视频（欧美内容）"
+    },
+    {
+      "key": "teenager365",
+      "name": "Teenager365",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "teenager365.js",
+      "description": "少女成人视频（欧美内容）"
+    },
+    {
+      "key": "teenporn24",
+      "name": "TeenPorn24",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "teenporn24.js",
+      "description": "少女成人视频（欧美内容）"
+    },
+    {
+      "key": "thematureporn",
+      "name": "Thematureporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "thematureporn.js",
+      "description": "熟女成人视频（欧美内容）"
+    },
+    {
+      "key": "thepornarea",
+      "name": "ThePornArea",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "thepornarea.js",
+      "description": "摄像头成人视频（欧美内容）"
+    },
+    {
+      "key": "theyarehuge",
+      "name": "TheyAreHuge",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "theyarehuge.js",
+      "description": "欧美巨乳视频（欧美内容）"
+    },
+    {
+      "key": "tickle",
+      "name": "Tickle",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "tickle.js",
+      "description": "挠痒恋物视频（欧美内容）"
+    },
+    {
+      "key": "tokyomotion",
+      "name": "Tokyo Motion",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "tokyomotion.js",
+      "description": "日本素人视频（日本内容）"
+    },
+    {
+      "key": "trash",
+      "name": "Trash",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "trash.js",
+      "description": "排泄恋物视频（欧美内容）"
+    },
+    {
+      "key": "watchporn",
+      "name": "WatchPorn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "watchporn.js",
+      "description": "MILF 与家庭题材视频（欧美内容）"
+    },
+    {
+      "key": "whoreshub",
+      "name": "Whoreshub",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "whoreshub.js",
+      "description": "高清成人视频（欧美内容）"
+    },
+    {
+      "key": "xbondage",
+      "name": "Xbondage",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xbondage.js",
+      "description": "捆绑恋物视频（欧美内容）"
+    },
+    {
+      "key": "xfights",
+      "name": "Xfights",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xfights.js",
+      "description": "摔跤与性爱视频（欧美内容）"
+    },
+    {
+      "key": "xozilla",
+      "name": "Xozilla",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xozilla.js",
+      "description": "高清成人视频（欧美内容）"
+    },
+    {
+      "key": "xshemaletv",
+      "name": "xShemale",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xshemaletv.js",
+      "description": "跨性别成人视频（欧美内容）"
+    },
+    {
+      "key": "xstream",
+      "name": "Xstream",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xstream.js",
+      "description": "OnlyFans 与素人视频（欧美内容）"
+    },
+    {
+      "key": "xxbrits",
+      "name": "XXBrits",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xxbrits.js",
+      "description": "英国成人视频（英国内容）"
+    },
+    {
+      "key": "xxthots",
+      "name": "Xxthots",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xxthots.js",
+      "description": "OnlyFans 泄露视频（欧美内容）"
+    },
+    {
+      "key": "yespornvip",
+      "name": "Yesporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "yespornvip.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "yesvids",
+      "name": "Yesvids",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "yesvids.js",
+      "description": "综合成人视频（欧美内容）"
+    },
+    {
+      "key": "yourporndump",
+      "name": "Yourporndump",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "yourporndump.js",
+      "description": "素人自拍视频（欧美内容）"
+    },
+    {
+      "key": "2busty",
+      "name": "2Busty",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "2busty.js",
+      "description": "巨乳写真与图片站（欧美内容）"
+    },
+    {
+      "key": "30galleries",
+      "name": "30Galleries",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "30galleries.js",
+      "description": "每日更新裸体写真图集（欧美内容）"
+    },
+    {
+      "key": "40somethingxxx",
+      "name": "40Somethingxxx",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "40somethingxxx.js",
+      "description": "成熟女性写真图集（欧美内容）"
+    },
+    {
+      "key": "adultgamescollector",
+      "name": "Adultgamescollector",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "adultgamescollector.js",
+      "description": "成人游戏收集目录（欧美内容）"
+    },
+    {
+      "key": "adultgamesportal",
+      "name": "Adultgamesportal",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "adultgamesportal.js",
+      "description": "成人游戏门户（欧美内容）"
+    },
+    {
       "key": "adultovip",
       "name": "Adulto VIP",
       "category": "gallery",
       "type": "comic",
       "file": "adultovip.js",
-      "description": "巴西成人图集，走官方 REST 接口",
-      "version": "0.0.3",
+      "description": "成人图集与视频站（巴西内容）",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6"
     },
     {
-      "key": "bemyhole",
-      "name": "BeMyHole",
-      "version": "0.0.3",
+      "key": "adultvisor",
+      "name": "Adultvisor",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "bemyhole.js",
-      "description": "欧美成人视频，支持最新与搜索"
+      "type": "comic",
+      "category": "gallery",
+      "file": "adultvisor.js",
+      "description": "成人游戏、直播与视频目录（欧美内容）"
+    },
+    {
+      "key": "aigenerationporn",
+      "name": "Aigenerationporn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "aigenerationporn.js",
+      "description": "AI 成人工具评测与目录（欧美内容）"
+    },
+    {
+      "key": "aipornratings",
+      "name": "Aipornratings",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "aipornratings.js",
+      "description": "AI 成人应用评测（欧美内容）"
+    },
+    {
+      "key": "allnudecelebs",
+      "name": "AllNudeCelebs",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "allnudecelebs.js",
+      "description": "名人裸照与性爱视频（欧美内容）"
+    },
+    {
+      "key": "anesidoralove",
+      "name": "AnesidoraLove",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "anesidoralove.js",
+      "description": "成人用品商店（欧美内容）"
+    },
+    {
+      "key": "asiansexiestgirls",
+      "name": "AsianSexiestGirls",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "asiansexiestgirls.js",
+      "description": "亚洲女性写真图集（亚洲内容）"
+    },
+    {
+      "key": "avbaron",
+      "name": "AVBaron",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "avbaron.js",
+      "description": "日本 AV 资讯与企划介绍（日本内容）"
+    },
+    {
+      "key": "bananasfamosas",
+      "name": "BananasFamosas",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "bananasfamosas.js",
+      "description": "巴西名人裸照（巴西内容）"
+    },
+    {
+      "key": "bangingreviews",
+      "name": "Bangingreviews",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "bangingreviews.js",
+      "description": "成人站点评测与排行（欧美内容）"
+    },
+    {
+      "key": "bdsmmonster",
+      "name": "Bdsmmonster",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "bdsmmonster.js",
+      "description": "男同 BDSM 视频（欧美内容）"
+    },
+    {
+      "key": "bestpaidpornsites",
+      "name": "Bestpaidpornsites",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "bestpaidpornsites.js",
+      "description": "付费成人站排行（欧美内容）"
+    },
+    {
+      "key": "bestpornreviews",
+      "name": "Bestpornreviews",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "bestpornreviews.js",
+      "description": "成人站点评测（欧美内容）"
+    },
+    {
+      "key": "blogbigboobscelebrity",
+      "name": "Blog",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "blogbigboobscelebrity.js",
+      "description": "巨乳名人博客图集（欧美内容）"
     },
     {
       "key": "bodgirls",
@@ -28,99 +1178,639 @@
       "category": "gallery",
       "type": "comic",
       "file": "bodgirls.js",
-      "description": "欧美写真图集，走官方 REST 接口",
-      "version": "0.0.3",
+      "description": "欧美写真图集（欧美内容）",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6"
     },
     {
-      "key": "camstreams",
-      "name": "CamStreams",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "recording",
-      "file": "camstreams.js",
-      "description": "欧美录播视频，支持最新、热门与搜索"
-    },
-    {
-      "key": "cloudbate",
-      "name": "CloudBate",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "recording",
-      "file": "cloudbate.js",
-      "description": "直播录播视频，支持最新与搜索"
-    },
-    {
-      "key": "e621",
-      "name": "e621",
-      "version": "0.0.1",
+      "key": "boobieblog",
+      "name": "Boobieblog",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
-      "category": "illustration",
-      "file": "e621.js",
-      "description": "兽向插画与动图，官方 API，支持标签与分级筛选"
+      "category": "gallery",
+      "file": "boobieblog.js",
+      "description": "巨乳主题博客（欧美内容）"
     },
     {
-      "key": "femdomvc",
-      "name": "FemdomVC",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "femdomvc.js",
-      "description": "女性主导题材成人视频，支持最新与搜索"
-    },
-    {
-      "key": "hardsexvids",
-      "name": "HardSexVids",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "hardsexvids.js",
-      "description": "欧美成人视频，支持最新与搜索"
-    },
-    {
-      "key": "hentai4free",
-      "name": "Hentai4Free",
-      "category": "doujin",
-      "type": "comic",
-      "file": "hentai4free.js",
-      "description": "英文本子图集，走官方 REST 接口",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6"
-    },
-    {
-      "key": "hentaiera",
-      "name": "HentaiEra",
-      "version": "0.0.1",
+      "key": "brutalgayvideo",
+      "name": "BrutalGayVideo",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
-      "category": "doujin",
-      "file": "hentaiera.js",
-      "description": "英文本子与同人志图集，支持分类、搜索与整套原图阅读"
+      "category": "gallery",
+      "file": "brutalgayvideo.js",
+      "description": "男同 BDSM 视频（欧美内容）"
     },
     {
-      "key": "kissjav",
-      "name": "KissJAV",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "jav",
-      "file": "kissjav.js",
-      "description": "韩国与日本成人视频，支持最新与搜索"
-    },
-    {
-      "key": "multporn",
-      "name": "Multporn",
-      "version": "0.0.1",
+      "key": "brutaljav",
+      "name": "BrutalJav",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
-      "category": "doujin",
-      "file": "multporn.js",
-      "description": "欧美与同人漫画，支持分类、搜索与整套原图阅读"
+      "category": "gallery",
+      "file": "brutaljav.js",
+      "description": "日本 JAV 粗暴题材（日本内容）"
+    },
+    {
+      "key": "bugilonly",
+      "name": "Bugilonly",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "bugilonly.js",
+      "description": "印尼裸照图集（印尼内容）"
+    },
+    {
+      "key": "celebjihad",
+      "name": "Celebjihad",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "celebjihad.js",
+      "description": "名人裸照（欧美内容）"
+    },
+    {
+      "key": "celebritymovieblog",
+      "name": "Celebritymovieblog",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "celebritymovieblog.js",
+      "description": "名人裸戏视频与图片（欧美内容）"
+    },
+    {
+      "key": "coroascaseiras",
+      "name": "CoroasCaseiras",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "coroascaseiras.js",
+      "description": "巴西熟女自拍图集（巴西内容）"
+    },
+    {
+      "key": "cuebicbiz",
+      "name": "Cuebic",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "cuebicbiz.js",
+      "description": "日本美少女裸照图集（日本内容）"
+    },
+    {
+      "key": "cupidescorts",
+      "name": "Cupidescorts",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "cupidescorts.js",
+      "description": "英国伴游目录（英国内容）"
+    },
+    {
+      "key": "dickhardon",
+      "name": "DickHardOn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "dickhardon.js",
+      "description": "男同裸照图集（欧美内容）"
+    },
+    {
+      "key": "directbigboobs",
+      "name": "DirectBigBoobs",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "directbigboobs.js",
+      "description": "巨乳图片合集（欧美内容）"
+    },
+    {
+      "key": "discountonporn",
+      "name": "Discountonporn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "discountonporn.js",
+      "description": "成人站优惠与排行（欧美内容）"
+    },
+    {
+      "key": "divasamsterdam",
+      "name": "Divasamsterdam",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "divasamsterdam.js",
+      "description": "阿姆斯特丹伴游（荷兰内容）"
+    },
+    {
+      "key": "duckgay",
+      "name": "Duckgay",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "duckgay.js",
+      "description": "男同站点评测与目录（欧美内容）"
+    },
+    {
+      "key": "dynastyseries",
+      "name": "DynastySeries",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "dynastyseries.js",
+      "description": "成人模特写真（欧美内容）"
+    },
+    {
+      "key": "ebonysexygirls",
+      "name": "EbonySexyGirls",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "ebonysexygirls.js",
+      "description": "黑人性感女性图集（欧美内容）"
+    },
+    {
+      "key": "edbaron",
+      "name": "EdBaron",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "edbaron.js",
+      "description": "日本少女写真图集（日本内容）"
+    },
+    {
+      "key": "epicpornpics",
+      "name": "Epicpornpics",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "epicpornpics.js",
+      "description": "成人图片与图集（欧美内容）"
+    },
+    {
+      "key": "eroticbeauties",
+      "name": "EroticBeauties",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "eroticbeauties.js",
+      "description": "情色美女写真与 GIF（欧美内容）"
+    },
+    {
+      "key": "eroticcomagazine",
+      "name": "Eroticcomagazine",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "eroticcomagazine.js",
+      "description": "情色摄影杂志（欧美内容）"
+    },
+    {
+      "key": "eurosexygirls",
+      "name": "EuroSexyGirls",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "eurosexygirls.js",
+      "description": "欧洲女性写真图集（欧洲内容）"
+    },
+    {
+      "key": "exoticethiopia",
+      "name": "Exoticethiopia",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "exoticethiopia.js",
+      "description": "埃塞俄比亚伴游（埃塞俄比亚内容）"
+    },
+    {
+      "key": "exoticmalawi",
+      "name": "Exoticmalawi",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "exoticmalawi.js",
+      "description": "马拉维伴游（马拉维内容）"
+    },
+    {
+      "key": "fadadosexo",
+      "name": "Fadadosexo",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "fadadosexo.js",
+      "description": "巴西成人图集（巴西内容）"
+    },
+    {
+      "key": "famosasnuas",
+      "name": "FamosasNuAS",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "famosasnuas.js",
+      "description": "巴西名人裸照（巴西内容）"
+    },
+    {
+      "key": "fapdungeon",
+      "name": "Fapdungeon",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "fapdungeon.js",
+      "description": "成人图集站（欧美内容）"
+    },
+    {
+      "key": "fapelloleaks",
+      "name": "Fapelloleaks",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "fapelloleaks.js",
+      "description": "成人泄露图集（欧美内容）"
+    },
+    {
+      "key": "findvrporn",
+      "name": "Findvrporn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "findvrporn.js",
+      "description": "VR 成人站评测与排行（欧美内容）"
+    },
+    {
+      "key": "gaybf",
+      "name": "Gaybf",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "gaybf.js",
+      "description": "男同素人视频与图片（欧美内容）"
+    },
+    {
+      "key": "gaybodyblog",
+      "name": "Gaybodyblog",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "gaybodyblog.js",
+      "description": "男模裸照与男同视频（欧美内容）"
+    },
+    {
+      "key": "gaymalecelebs",
+      "name": "GayMaleCelebs",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "gaymalecelebs.js",
+      "description": "男性名人裸照（欧美内容）"
+    },
+    {
+      "key": "gayteenlove",
+      "name": "Gayteenlove",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "gayteenlove.js",
+      "description": "男同视频与图片（欧美内容）"
+    },
+    {
+      "key": "gioitinhtre",
+      "name": "Gioitinhtre",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "gioitinhtre.js",
+      "description": "越南情色图片与图集（越南内容）"
+    },
+    {
+      "key": "girlsescortamsterdam",
+      "name": "Girlsescortamsterdam",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "girlsescortamsterdam.js",
+      "description": "阿姆斯特丹伴游（荷兰内容）"
+    },
+    {
+      "key": "goddessporn",
+      "name": "GoddessPorn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "goddessporn.js",
+      "description": "女神题材成人内容（欧美内容）"
+    },
+    {
+      "key": "hotcartoon",
+      "name": "HotCartoon",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "hotcartoon.js",
+      "description": "卡通成人视频（欧美内容）"
+    },
+    {
+      "key": "interracialfuckfan",
+      "name": "InterracialFuckFan",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "interracialfuckfan.js",
+      "description": "跨种族成人视频（欧美内容）"
+    },
+    {
+      "key": "jackandjilladult",
+      "name": "Jackandjilladult",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "jackandjilladult.js",
+      "description": "成人用品商店（欧美内容）"
+    },
+    {
+      "key": "javfree",
+      "name": "JavFree",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "javfree.js",
+      "description": "日本 JAV 高清视频（日本内容）"
+    },
+    {
+      "key": "javplatform",
+      "name": "Javplatform",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "javplatform.js",
+      "description": "日本 JAV 特殊题材（日本内容）"
+    },
+    {
+      "key": "javprice",
+      "name": "Javprice",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "javprice.js",
+      "description": "日本 JAV 猎奇题材（日本内容）"
+    },
+    {
+      "key": "kanonitv",
+      "name": "KanonITV",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "kanonitv.js",
+      "description": "名人照片站（欧美内容）"
+    },
+    {
+      "key": "latinsexygirls",
+      "name": "LatinSexyGirls",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "latinsexygirls.js",
+      "description": "拉美女性写真图集（拉美内容）"
+    },
+    {
+      "key": "mencelebrities",
+      "name": "MenCelebrities",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "mencelebrities.js",
+      "description": "男性名人裸照与视频（欧美内容）"
+    },
+    {
+      "key": "meusexogay",
+      "name": "Meusexogay",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "meusexogay.js",
+      "description": "巴西男同名人裸照（巴西内容）"
+    },
+    {
+      "key": "minhamulher",
+      "name": "MinhaMulher",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "minhamulher.js",
+      "description": "巴西人妻自拍视频（巴西内容）"
+    },
+    {
+      "key": "mistressadvisor",
+      "name": "Mistressadvisor",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "mistressadvisor.js",
+      "description": "意大利女支配者目录（意大利内容）"
+    },
+    {
+      "key": "mradultaffiliate",
+      "name": "Mradultaffiliate",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "mradultaffiliate.js",
+      "description": "成人联盟营销教程（欧美内容）"
+    },
+    {
+      "key": "mult34",
+      "name": "Mult34",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "mult34.js",
+      "description": "3D 成人漫画与图集（欧美内容）"
+    },
+    {
+      "key": "munichescorts",
+      "name": "MunichEscorts",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "munichescorts.js",
+      "description": "慕尼黑伴游（德国内容）"
+    },
+    {
+      "key": "mybigtitsbabes",
+      "name": "Mybigtitsbabes",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "mybigtitsbabes.js",
+      "description": "巨乳美女图集（欧美内容）"
+    },
+    {
+      "key": "myhotcomix",
+      "name": "Myhotcomix",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "myhotcomix.js",
+      "description": "成人漫画与情色动漫（欧美内容）"
+    },
+    {
+      "key": "mypornadviser",
+      "name": "Mypornadviser",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "mypornadviser.js",
+      "description": "付费成人站评测（欧美内容）"
+    },
+    {
+      "key": "nakedgfs",
+      "name": "NakedGfs",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nakedgfs.js",
+      "description": "素人女友裸照（欧美内容）"
+    },
+    {
+      "key": "nastiestpornstars",
+      "name": "NastiestPornstars",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nastiestpornstars.js",
+      "description": "色情明星写真与视频（欧美内容）"
+    },
+    {
+      "key": "naturalsfan",
+      "name": "21NaturalsFan",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "naturalsfan.js",
+      "description": "21 Naturals 系列视频与图片（欧美内容）"
+    },
+    {
+      "key": "nnteens",
+      "name": "NNTeens",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nnteens.js",
+      "description": "少女写真图集（欧美内容）"
+    },
+    {
+      "key": "nsfwchatbots",
+      "name": "Nsfwchatbots",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nsfwchatbots.js",
+      "description": "NSFW AI 聊天目录（欧美内容）"
+    },
+    {
+      "key": "nubilefilms",
+      "name": "Nubilefilms",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nubilefilms.js",
+      "description": "Nubile Films 系列视频（欧美内容）"
+    },
+    {
+      "key": "nuddess",
+      "name": "Nuddess",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nuddess.js",
+      "description": "裸体女神图集（欧美内容）"
+    },
+    {
+      "key": "nudeamateurgirls",
+      "name": "Nudeamateurgirls",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nudeamateurgirls.js",
+      "description": "素人裸照（欧美内容）"
+    },
+    {
+      "key": "nudegirlsalert",
+      "name": "NudeGirlsAlert",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nudegirlsalert.js",
+      "description": "裸体女性图集（欧美内容）"
+    },
+    {
+      "key": "nudehotbabes",
+      "name": "NudeHotBabes",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nudehotbabes.js",
+      "description": "辣妹裸照图集（欧美内容）"
     },
     {
       "key": "nudostar",
@@ -128,29 +1818,89 @@
       "category": "gallery",
       "type": "comic",
       "file": "nudostar.js",
-      "description": "欧美图集与写真，走官方 REST 接口",
-      "version": "0.0.3",
+      "description": "泄露裸照与视频（欧美内容）",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6"
     },
     {
-      "key": "pornhat",
-      "name": "PornHat",
-      "version": "0.0.1",
+      "key": "onlyteasefan",
+      "name": "OnlyTeaseFan",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "pornhat.js",
-      "description": "综合成人视频目录，支持分类、搜索与 HLS 播放"
+      "type": "comic",
+      "category": "gallery",
+      "file": "onlyteasefan.js",
+      "description": "OnlyTease 系列图集（欧美内容）"
     },
     {
-      "key": "punishbang",
-      "name": "PunishBang",
-      "version": "0.0.3",
+      "key": "pandalovesporn",
+      "name": "PandaLovesPorn",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "punishbang.js",
-      "description": "成人视频，支持最新与搜索"
+      "type": "comic",
+      "category": "gallery",
+      "file": "pandalovesporn.js",
+      "description": "成人站排行与评测（欧美内容）"
+    },
+    {
+      "key": "papoquente",
+      "name": "Papoquente",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "papoquente.js",
+      "description": "巴西成人视频站（巴西内容）"
+    },
+    {
+      "key": "passionhdfan",
+      "name": "PassionHDFan",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "passionhdfan.js",
+      "description": "Passion-HD 系列视频（欧美内容）"
+    },
+    {
+      "key": "popwrecked",
+      "name": "Popwrecked",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "popwrecked.js",
+      "description": "名人偷拍与走光图集（欧美内容）"
+    },
+    {
+      "key": "pornfoolery",
+      "name": "Pornfoolery",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "pornfoolery.js",
+      "description": "成人搞笑内容（欧美内容）"
+    },
+    {
+      "key": "pornstargold",
+      "name": "PornStarGold",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "pornstargold.js",
+      "description": "色情明星图集与视频（欧美内容）"
+    },
+    {
+      "key": "quadrinhoseroticos",
+      "name": "Quadrinhoseroticos",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "quadrinhoseroticos.js",
+      "description": "巴西成人漫画（巴西内容）"
     },
     {
       "key": "reachporn",
@@ -158,39 +1908,179 @@
       "category": "gallery",
       "type": "comic",
       "file": "reachporn.js",
-      "description": "欧美图集与评测，走官方 REST 接口",
-      "version": "0.0.3",
+      "description": "成人站排行与评测（欧美内容）",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6"
     },
     {
-      "key": "ruleporn",
-      "name": "RulePorn",
-      "version": "0.0.3",
+      "key": "realsexdollpuppen",
+      "name": "Realsexdollpuppen",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "ruleporn.js",
-      "description": "同人题材成人视频，支持最新与搜索"
+      "type": "comic",
+      "category": "gallery",
+      "file": "realsexdollpuppen.js",
+      "description": "德国实体娃娃商店（德国内容）"
     },
     {
-      "key": "shemale6",
-      "name": "Shemale6",
-      "version": "0.0.3",
+      "key": "rummp",
+      "name": "Rummp",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "shemale6.js",
-      "description": "跨性别成人视频，支持最新与搜索"
+      "type": "comic",
+      "category": "gallery",
+      "file": "rummp.js",
+      "description": "成人图片与视频（欧美内容）"
     },
     {
-      "key": "sunporno",
-      "name": "SunPorno",
-      "version": "0.0.3",
+      "key": "russiasexygirls",
+      "name": "Russiasexygirls",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "sunporno.js",
-      "description": "综合成人视频，支持最新与搜索"
+      "type": "comic",
+      "category": "gallery",
+      "file": "russiasexygirls.js",
+      "description": "俄罗斯女性写真图集（俄罗斯内容）"
+    },
+    {
+      "key": "scandalplanet",
+      "name": "Scandalplanet",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "scandalplanet.js",
+      "description": "名人丑闻与裸照（欧美内容）"
+    },
+    {
+      "key": "seemybf",
+      "name": "SeeMyBF",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "seemybf.js",
+      "description": "男同素人图片与视频（欧美内容）"
+    },
+    {
+      "key": "sexfiles",
+      "name": "SexFiles",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "sexfiles.js",
+      "description": "独舞脱衣图集（欧美内容）"
+    },
+    {
+      "key": "sexualai",
+      "name": "Sexualai",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "sexualai.js",
+      "description": "NSFW AI 聊天目录（欧美内容）"
+    },
+    {
+      "key": "sexybeauties",
+      "name": "SexyBeauties",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "sexybeauties.js",
+      "description": "名人模特写真（欧美内容）"
+    },
+    {
+      "key": "sexymalena",
+      "name": "Sexymalena",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "sexymalena.js",
+      "description": "实体娃娃商店（欧美内容）"
+    },
+    {
+      "key": "sukabugil",
+      "name": "Sukabugil",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "sukabugil.js",
+      "description": "印尼裸照图集（印尼内容）"
+    },
+    {
+      "key": "tabloidnation",
+      "name": "Tabloidnation",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "tabloidnation.js",
+      "description": "小报娱乐新闻（欧美内容）"
+    },
+    {
+      "key": "telaerotica",
+      "name": "Telaerotica",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "telaerotica.js",
+      "description": "巴西成人门户（巴西内容）"
+    },
+    {
+      "key": "tesudas",
+      "name": "Tesudas",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "tesudas.js",
+      "description": "巴西裸体女性图集（巴西内容）"
+    },
+    {
+      "key": "thebestfetishsites",
+      "name": "Thebestfetishsites",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "thebestfetishsites.js",
+      "description": "恋物成人站排行（欧美内容）"
+    },
+    {
+      "key": "thenipslip",
+      "name": "Thenipslip",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "thenipslip.js",
+      "description": "名人走光图集（欧美内容）"
+    },
+    {
+      "key": "theporncouch",
+      "name": "Theporncouch",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "theporncouch.js",
+      "description": "成人站排行与评测（欧美内容）"
+    },
+    {
+      "key": "thepornguy",
+      "name": "ThePornGuy",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "thepornguy.js",
+      "description": "成人站排行与评测（欧美内容）"
     },
     {
       "key": "thepornlist",
@@ -198,2249 +2088,389 @@
       "category": "gallery",
       "type": "comic",
       "file": "thepornlist.js",
-      "description": "欧美图集与站点评测，走官方 REST 接口",
-      "version": "0.0.3",
+      "description": "成人站排行与评测（欧美内容）",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6"
-    },
-    {
-      "key": "theyarehuge",
-      "name": "TheyAreHuge",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "theyarehuge.js",
-      "description": "欧美巨乳视频，支持最新、热门与搜索"
-    },
-    {
-      "key": "watchporn",
-      "name": "WatchPorn",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "watchporn.js",
-      "description": "综合成人视频，支持最新与搜索"
-    },
-    {
-      "key": "xhomealone",
-      "name": "XHomeAlone",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "recording",
-      "file": "xhomealone.js",
-      "description": "直播录播视频，支持最新与搜索"
-    },
-    {
-      "key": "xxbrits",
-      "name": "XXBrits",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "xxbrits.js",
-      "description": "英国成人视频，支持首页与搜索"
-    },
-    {
-      "key": "30galleries",
-      "name": "30Galleries",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "30galleries.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "3movs",
-      "name": "3Movs",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "3movs.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "40somethingxxx",
-      "name": "40Somethingxxx",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "40somethingxxx.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "adultgamescollector",
-      "name": "Adultgamescollector",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "adultgamescollector.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "adultgamesportal",
-      "name": "Adultgamesportal",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "adultgamesportal.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "adultvisor",
-      "name": "Adultvisor",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "adultvisor.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "ahme",
-      "name": "AhMe",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "ahme.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "aigenerationporn",
-      "name": "Aigenerationporn",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "aigenerationporn.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "aihentai",
-      "name": "Aihentai",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "aihentai.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "aipornratings",
-      "name": "Aipornratings",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "aipornratings.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "allnudecelebs",
-      "name": "AllNudeCelebs",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "allnudecelebs.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "arabxn",
-      "name": "Arabxn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "arabxn.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "asianporn",
-      "name": "Asianporn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "asianporn.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "azporncomics",
-      "name": "Azporncomics",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "azporncomics.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bangingreviews",
-      "name": "Bangingreviews",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "bangingreviews.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bdsmmonster",
-      "name": "Bdsmmonster",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "bdsmmonster.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bestpaidpornsites",
-      "name": "Bestpaidpornsites",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "bestpaidpornsites.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bestpornreviews",
-      "name": "Bestpornreviews",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "bestpornreviews.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bigassporn",
-      "name": "Bigassporn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "bigassporn.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "bitchwithdick",
-      "name": "Bitchwithdick",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "bitchwithdick.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "blackporn24",
-      "name": "Blackporn24",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "blackporn24.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "blogbigboobscelebrity",
-      "name": "Blog",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "blogbigboobscelebrity.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "boobieblog",
-      "name": "Boobieblog",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "boobieblog.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bootyexpo",
-      "name": "Bootyexpo",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "bootyexpo.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "brutalgayvideo",
-      "name": "BrutalGayVideo",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "brutalgayvideo.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bugilonly",
-      "name": "Bugilonly",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "bugilonly.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bukkake",
-      "name": "Bukkake",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "bukkake.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "camstank",
-      "name": "Camstank",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "camstank.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "celebjihad",
-      "name": "Celebjihad",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "celebjihad.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "celebritymovieblog",
-      "name": "Celebritymovieblog",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "celebritymovieblog.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "celebsroulette",
-      "name": "Celebsroulette",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "celebsroulette.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "cosfuck",
-      "name": "Cosfuck",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "cosfuck.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "cuebicbiz",
-      "name": "Cuebic",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "cuebicbiz.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "cupidescorts",
-      "name": "Cupidescorts",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "cupidescorts.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "diaper",
-      "name": "Diaper",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "diaper.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "discountonporn",
-      "name": "Discountonporn",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "discountonporn.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "divasamsterdam",
-      "name": "Divasamsterdam",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "divasamsterdam.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "duckgay",
-      "name": "Duckgay",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "duckgay.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "ebony8",
-      "name": "Ebony8",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "ebony8.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "epicpornpics",
-      "name": "Epicpornpics",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "epicpornpics.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "eropornx",
-      "name": "Eropornx",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "eropornx.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "eroticbeauties",
-      "name": "EroticBeauties",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "eroticbeauties.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "eroticcomagazine",
-      "name": "Eroticcomagazine",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "eroticcomagazine.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "exoticethiopia",
-      "name": "Exoticethiopia",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "exoticethiopia.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "exoticmalawi",
-      "name": "Exoticmalawi",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "exoticmalawi.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "faapy",
-      "name": "Faapy",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "faapy.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "fadadosexo",
-      "name": "Fadadosexo",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "fadadosexo.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "fapdungeon",
-      "name": "Fapdungeon",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "fapdungeon.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "fapelloleaks",
-      "name": "Fapelloleaks",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "fapelloleaks.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "faplex",
-      "name": "Faplex",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "faplex.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "femdommanga",
-      "name": "FemdomManga",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "femdommanga.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "findvrporn",
-      "name": "Findvrporn",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "findvrporn.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "fsicomics",
-      "name": "Fsicomics",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "fsicomics.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "gaybf",
-      "name": "Gaybf",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "gaybf.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "gaybodyblog",
-      "name": "Gaybodyblog",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "gaybodyblog.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "gaymalecelebs",
-      "name": "GayMaleCelebs",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "gaymalecelebs.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "gayteenlove",
-      "name": "Gayteenlove",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "gayteenlove.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "gayvids",
-      "name": "Gayvids",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "gayvids.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "gayxo",
-      "name": "Gayxo",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "gayxo.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "giantess",
-      "name": "Giantess",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "giantess.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "gioitinhtre",
-      "name": "Gioitinhtre",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "gioitinhtre.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "girlsescortamsterdam",
-      "name": "Girlsescortamsterdam",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "girlsescortamsterdam.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "goddessporn",
-      "name": "GoddessPorn",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "goddessporn.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "hardcoreville",
-      "name": "Hardcoreville",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "hardcoreville.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "hentaipornobr",
-      "name": "Hentaipornobr",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "hentaipornobr.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "hentairead",
-      "name": "Hentairead",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "hentairead.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "hornyfap",
-      "name": "Hornyfap",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "hornyfap.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "hotcartoon",
-      "name": "HotCartoon",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "hotcartoon.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "hypnosis",
-      "name": "Hypnosis",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "hypnosis.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "jackandjilladult",
-      "name": "Jackandjilladult",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "jackandjilladult.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "japanwhores",
-      "name": "JapanWhores",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "japanwhores.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "javplatform",
-      "name": "Javplatform",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "javplatform.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "javprice",
-      "name": "Javprice",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "javprice.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "javsiri",
-      "name": "Javsiri",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "javsiri.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "kissjavcom",
-      "name": "Kissjav",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "kissjavcom.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "lesbian8",
-      "name": "Lesbian8",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "lesbian8.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "lipovonche",
-      "name": "Lipovonche",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "lipovonche.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "mencelebrities",
-      "name": "MenCelebrities",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "mencelebrities.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "meusexogay",
-      "name": "Meusexogay",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "meusexogay.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "mistressadvisor",
-      "name": "Mistressadvisor",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "mistressadvisor.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "modporn",
-      "name": "Modporn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "modporn.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "momslust",
-      "name": "Momslust",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "momslust.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "mradultaffiliate",
-      "name": "Mradultaffiliate",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "mradultaffiliate.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "mult34",
-      "name": "Mult34",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "mult34.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "munichescorts",
-      "name": "MunichEscorts",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "munichescorts.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "mybigtitsbabes",
-      "name": "Mybigtitsbabes",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "mybigtitsbabes.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "myhotcomix",
-      "name": "Myhotcomix",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "myhotcomix.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "mypornadviser",
-      "name": "Mypornadviser",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "mypornadviser.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "myporntape",
-      "name": "Myporntape",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "myporntape.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "mzansipornvideos",
-      "name": "Mzansipornvideos",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "mzansipornvideos.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "nakedgfs",
-      "name": "NakedGfs",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "nakedgfs.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "notfans",
-      "name": "Notfans",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "notfans.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "nsfwchatbots",
-      "name": "Nsfwchatbots",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "nsfwchatbots.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "nubilefilms",
-      "name": "Nubilefilms",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "nubilefilms.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "nuddess",
-      "name": "Nuddess",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "nuddess.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "nudeamateurgirls",
-      "name": "Nudeamateurgirls",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "nudeamateurgirls.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "nudecelebgifs",
-      "name": "Nudecelebgifs",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "nudecelebgifs.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "papoquente",
-      "name": "Papoquente",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "papoquente.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "pervertslut",
-      "name": "Pervertslut",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "pervertslut.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "popwrecked",
-      "name": "Popwrecked",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "popwrecked.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "porn2all",
-      "name": "Porn2All",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "porn2all.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "porn4fans",
-      "name": "Porn4Fans",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "porn4fans.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "pornbado",
-      "name": "Pornbado",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "pornbado.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "porneff",
-      "name": "Porneff",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "porneff.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "pornfoolery",
-      "name": "Pornfoolery",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "pornfoolery.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "pornxpert",
-      "name": "Pornxpert",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "pornxpert.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "preggo",
-      "name": "Preggo",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "preggo.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "quadrinhoseroticos",
-      "name": "Quadrinhoseroticos",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "quadrinhoseroticos.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "realdeepfakes",
-      "name": "Realdeepfakes",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "realdeepfakes.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "realsexdollpuppen",
-      "name": "Realsexdollpuppen",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "realsexdollpuppen.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "rummp",
-      "name": "Rummp",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "rummp.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "russiasexygirls",
-      "name": "Russiasexygirls",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "russiasexygirls.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "scandalplanet",
-      "name": "Scandalplanet",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "scandalplanet.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "sexnyk",
-      "name": "Sexnyk",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "sexnyk.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "sexualai",
-      "name": "Sexualai",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "sexualai.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "sexymalena",
-      "name": "Sexymalena",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "sexymalena.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "spanked",
-      "name": "Spanked",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "spanked.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "sukabugil",
-      "name": "Sukabugil",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "sukabugil.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "tabloidnation",
-      "name": "Tabloidnation",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "tabloidnation.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "teenager365",
-      "name": "Teenager365",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "teenager365.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "telaerotica",
-      "name": "Telaerotica",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "telaerotica.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "tesudas",
-      "name": "Tesudas",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "tesudas.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "thebestfetishsites",
-      "name": "Thebestfetishsites",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "thebestfetishsites.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "thematureporn",
-      "name": "Thematureporn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "thematureporn.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "thenipslip",
-      "name": "Thenipslip",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "thenipslip.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "theporncouch",
-      "name": "Theporncouch",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "theporncouch.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "tickle",
-      "name": "Tickle",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "tickle.js",
-      "description": "成人视频，支持最新与搜索"
     },
     {
       "key": "tiedfeetguy",
       "name": "Tiedfeetguy",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
       "file": "tiedfeetguy.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "topaigirlfriend",
-      "name": "Topaigirlfriend",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "topaigirlfriend.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "trash",
-      "name": "Trash",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "trash.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "voyeurhub",
-      "name": "Voyeurhub",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "voyeurhub.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "whoreshub",
-      "name": "Whoreshub",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "whoreshub.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "wifefuckpics",
-      "name": "Wifefuckpics",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "wifefuckpics.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "xartfan",
-      "name": "Xartfan",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "xartfan.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "xbondage",
-      "name": "Xbondage",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "xbondage.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "xfights",
-      "name": "Xfights",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "xfights.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "xozilla",
-      "name": "Xozilla",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "xozilla.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "xstream",
-      "name": "Xstream",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "xstream.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "xxthots",
-      "name": "Xxthots",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "xxthots.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "yespornvip",
-      "name": "Yesporn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "yespornvip.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "yesvids",
-      "name": "Yesvids",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "yesvids.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "yourporndump",
-      "name": "Yourporndump",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "yourporndump.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "allmatureporn",
-      "name": "AllMaturePorn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "allmatureporn.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "analegg",
-      "name": "AnalEgg",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "analegg.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "blowjobspro",
-      "name": "Blowjobs.pro",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "blowjobspro.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "javbangers",
-      "name": "JavBangers",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "javbangers.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "lesbianporn8",
-      "name": "LesbianPorn8",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "lesbianporn8.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "milfporn8",
-      "name": "MilfPorn8",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "milfporn8.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "pornbrits",
-      "name": "PornBrits",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "pornbrits.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "pornekip",
-      "name": "PornEkip",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "pornekip.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "shareanynudes",
-      "name": "ShareAnyNudes",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "shareanynudes.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "teenporn24",
-      "name": "TeenPorn24",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "teenporn24.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "xshemaletv",
-      "name": "xShemale",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "xshemaletv.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "nudegirlsalert",
-      "name": "NudeGirlsAlert",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "nudegirlsalert.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "1boyz",
-      "name": "1Boyz",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "1boyz.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "bigtitstokyo",
-      "name": "BigTitsTokyo",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "bigtitstokyo.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "camwhores",
-      "name": "CamWhores",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "recording",
-      "file": "camwhores.js",
-      "description": "录播，支持最新与搜索"
-    },
-    {
-      "key": "cockspy",
-      "name": "CockSpy",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "cockspy.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "darkway",
-      "name": "DarkWay",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "darkway.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "fapgoat",
-      "name": "FapGoat",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "fapgoat.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "freeporn8",
-      "name": "FreePorn8",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "freeporn8.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "gay4cam",
-      "name": "Gay4Cam",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "recording",
-      "file": "gay4cam.js",
-      "description": "录播，支持最新与搜索"
-    },
-    {
-      "key": "gayhub",
-      "name": "GayHub",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "gayhub.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "hentaimoon",
-      "name": "HentaiMoon",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "hentaimoon.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "hornysharks",
-      "name": "HornySharks",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "hornysharks.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "justporn",
-      "name": "JustPorn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "justporn.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "milkgay",
-      "name": "MilkGay",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "milkgay.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "porno24",
-      "name": "Porno24",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "porno24.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "rudeguyz",
-      "name": "RudeGuyz",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "rudeguyz.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "stouteschatten",
-      "name": "StouteSchatten",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "stouteschatten.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "taboopornto",
-      "name": "TabooPorn",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "taboopornto.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "thepornarea",
-      "name": "ThePornArea",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "thepornarea.js",
-      "description": "成人视频，支持最新与搜索"
-    },
-    {
-      "key": "pornstargold",
-      "name": "PornStarGold",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "pornstargold.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "thepornguy",
-      "name": "ThePornGuy",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "thepornguy.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "comixsites",
-      "name": "ComixSites",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "comixsites.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "hentaii",
-      "name": "Hentaii",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "hentaii.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "passionhdfan",
-      "name": "PassionHDFan",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "passionhdfan.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "xxxbios",
-      "name": "XXXBios",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "xxxbios.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "interracialfuckfan",
-      "name": "InterracialFuckFan",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "interracialfuckfan.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "hentaihousext",
-      "name": "HentaiHouseXT",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "hentaihousext.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bananasfamosas",
-      "name": "BananasFamosas",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "bananasfamosas.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "nastiestpornstars",
-      "name": "NastiestPornstars",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "nastiestpornstars.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "usasexygirls",
-      "name": "USASexyGirls",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "usasexygirls.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "avbaron",
-      "name": "AVBaron",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "avbaron.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "reycomix",
-      "name": "ReyComix",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "reycomix.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "dickhardon",
-      "name": "DickHardOn",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "dickhardon.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "quadrinhosdesexo",
-      "name": "QuadrinhosDeSexo",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "quadrinhosdesexo.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "javfree",
-      "name": "JavFree",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "javfree.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "tophentaicomics",
-      "name": "TopHentaiComics",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "tophentaicomics.js",
-      "description": "本子图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "eurosexygirls",
-      "name": "EuroSexyGirls",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "eurosexygirls.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "directbigboobs",
-      "name": "DirectBigBoobs",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "directbigboobs.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "nnteens",
-      "name": "NNTeens",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "nnteens.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "latinsexygirls",
-      "name": "LatinSexyGirls",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "latinsexygirls.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "seemybf",
-      "name": "SeeMyBF",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "seemybf.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "ebonysexygirls",
-      "name": "EbonySexyGirls",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "ebonysexygirls.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "description": "恋足与捆绑视频（欧美内容）"
     },
     {
       "key": "tokimekis",
       "name": "TokimekiS",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
       "file": "tokimekis.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "description": "日本偶像写真与情色图集（日本内容）"
     },
     {
-      "key": "asiansexiestgirls",
-      "name": "AsianSexiestGirls",
-      "version": "0.0.3",
+      "key": "topaigirlfriend",
+      "name": "Topaigirlfriend",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
-      "file": "asiansexiestgirls.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "file": "topaigirlfriend.js",
+      "description": "AI 女友应用评测（欧美内容）"
     },
     {
-      "key": "coroascaseiras",
-      "name": "CoroasCaseiras",
-      "version": "0.0.3",
+      "key": "usasexygirls",
+      "name": "USASexyGirls",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
-      "file": "coroascaseiras.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "onlyteasefan",
-      "name": "OnlyTeaseFan",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "onlyteasefan.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "file": "usasexygirls.js",
+      "description": "美国女性写真图集（美国内容）"
     },
     {
       "key": "virtualpornfan",
       "name": "VirtualPornFan",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
       "file": "virtualpornfan.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "description": "VR 成人博客（欧美内容）"
     },
     {
-      "key": "edbaron",
-      "name": "EdBaron",
-      "version": "0.0.3",
+      "key": "voyeurhub",
+      "name": "Voyeurhub",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
-      "file": "edbaron.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "bigtitsaiporn",
-      "name": "BigTitsAIPorn",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "illustration",
-      "file": "bigtitsaiporn.js",
-      "description": "二次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "wowgirlsfan",
-      "name": "WowGirlsFan",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "wowgirlsfan.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "naturalsfan",
-      "name": "21NaturalsFan",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "naturalsfan.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "dynastyseries",
-      "name": "DynastySeries",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "dynastyseries.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
-    },
-    {
-      "key": "sexfiles",
-      "name": "SexFiles",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "sexfiles.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "file": "voyeurhub.js",
+      "description": "偷拍与走光视频（欧美内容）"
     },
     {
       "key": "watchdudes",
       "name": "WatchDudes",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
       "file": "watchdudes.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "description": "素人男性裸照（欧美内容）"
     },
     {
-      "key": "minhamulher",
-      "name": "MinhaMulher",
-      "version": "0.0.3",
+      "key": "wifefuckpics",
+      "name": "Wifefuckpics",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
-      "file": "minhamulher.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "file": "wifefuckpics.js",
+      "description": "人妻图集（欧美内容）"
     },
     {
-      "key": "nudehotbabes",
-      "name": "NudeHotBabes",
-      "version": "0.0.3",
+      "key": "wowgirlsfan",
+      "name": "WowGirlsFan",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
-      "file": "nudehotbabes.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "file": "wowgirlsfan.js",
+      "description": "Wow Girls 系列图集（欧美内容）"
     },
     {
-      "key": "pandalovesporn",
-      "name": "PandaLovesPorn",
-      "version": "0.0.3",
+      "key": "xartfan",
+      "name": "Xartfan",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
-      "file": "pandalovesporn.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "file": "xartfan.js",
+      "description": "X-Art 系列图集与视频（欧美内容）"
     },
     {
       "key": "xnudes",
       "name": "XNudes",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
       "file": "xnudes.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "description": "巴西裸照图集（巴西内容）"
     },
     {
-      "key": "2busty",
-      "name": "2Busty",
-      "version": "0.0.3",
+      "key": "xxxbios",
+      "name": "XXXBios",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
-      "file": "2busty.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "file": "xxxbios.js",
+      "description": "色情明星资料与排行（欧美内容）"
     },
     {
-      "key": "anesidoralove",
-      "name": "AnesidoraLove",
-      "version": "0.0.3",
+      "key": "aihentai",
+      "name": "Aihentai",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
-      "category": "gallery",
-      "file": "anesidoralove.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "category": "doujin",
+      "file": "aihentai.js",
+      "description": "AI 成人动漫与工具目录（欧美内容）"
     },
     {
-      "key": "sexybeauties",
-      "name": "SexyBeauties",
-      "version": "0.0.3",
+      "key": "azporncomics",
+      "name": "Azporncomics",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
-      "category": "gallery",
-      "file": "sexybeauties.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "category": "doujin",
+      "file": "azporncomics.js",
+      "description": "成人漫画与卡通色情（欧美内容）"
     },
     {
-      "key": "brutaljav",
-      "name": "BrutalJav",
-      "version": "0.0.3",
+      "key": "comixsites",
+      "name": "ComixSites",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
-      "category": "gallery",
-      "file": "brutaljav.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "category": "doujin",
+      "file": "comixsites.js",
+      "description": "成人漫画目录（欧美内容）"
     },
     {
-      "key": "famosasnuas",
-      "name": "FamosasNuAS",
-      "version": "0.0.3",
+      "key": "femdommanga",
+      "name": "FemdomManga",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
-      "category": "gallery",
-      "file": "famosasnuas.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "category": "doujin",
+      "file": "femdommanga.js",
+      "description": "女性主导成人漫画（欧美内容）"
     },
     {
-      "key": "kanonitv",
-      "name": "KanonITV",
-      "version": "0.0.3",
+      "key": "fsicomics",
+      "name": "Fsicomics",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "comic",
-      "category": "gallery",
-      "file": "kanonitv.js",
-      "description": "三次元图集，走官方 REST 接口，支持搜索"
+      "category": "doujin",
+      "file": "fsicomics.js",
+      "description": "3D 成人漫画与欧美色情漫画（欧美内容）"
+    },
+    {
+      "key": "hentai4free",
+      "name": "Hentai4Free",
+      "category": "doujin",
+      "type": "comic",
+      "file": "hentai4free.js",
+      "description": "免费成人漫画与同人志（欧美内容）",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "hentaiera",
+      "name": "HentaiEra",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaiera.js",
+      "description": "成人漫画与同人志（欧美内容）"
+    },
+    {
+      "key": "hentaihousext",
+      "name": "HentaiHouseXT",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaihousext.js",
+      "description": "成人漫画与同人志（巴西内容）"
+    },
+    {
+      "key": "hentaii",
+      "name": "Hentaii",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaii.js",
+      "description": "成人漫画与动画（巴西内容）"
+    },
+    {
+      "key": "hentaipornobr",
+      "name": "Hentaipornobr",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaipornobr.js",
+      "description": "巴西成人漫画（巴西内容）"
+    },
+    {
+      "key": "hentairead",
+      "name": "Hentairead",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentairead.js",
+      "description": "意大利语成人漫画（意大利内容）"
+    },
+    {
+      "key": "multporn",
+      "name": "Multporn",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "multporn.js",
+      "description": "成人漫画、同人志与视频（欧美内容）"
+    },
+    {
+      "key": "quadrinhosdesexo",
+      "name": "QuadrinhosDeSexo",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "quadrinhosdesexo.js",
+      "description": "巴西成人漫画（巴西内容）"
+    },
+    {
+      "key": "reycomix",
+      "name": "ReyComix",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "reycomix.js",
+      "description": "西班牙语成人漫画（西班牙语内容）"
+    },
+    {
+      "key": "tophentaicomics",
+      "name": "TopHentaiComics",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "tophentaicomics.js",
+      "description": "成人漫画合集（欧美内容）"
     },
     {
       "key": "javdb",
       "name": "JavDB",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "jav",
       "file": "javdb.js",
-      "description": "JAV 数据库样本图集，支持有码与欧美列表、搜索"
-    },
-    {
-      "key": "tokyomotion",
-      "name": "Tokyo Motion",
-      "version": "0.0.1",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "tokyomotion.js",
-      "description": "日本素人视频，支持最新与搜索"
+      "description": "日本 JAV 数据库与样本图集（日本内容）"
     },
     {
       "key": "javhdtv",
       "name": "javhd高清影院",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "video",
       "category": "jav",
       "file": "javhdtv.js",
-      "description": "中文字幕 AV 在线站，支持最新与搜索"
+      "description": "中文字幕日本 AV 在线站（日本内容）"
+    },
+    {
+      "key": "kissjav",
+      "name": "KissJAV",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "jav",
+      "file": "kissjav.js",
+      "description": "韩日成人视频（韩国/日本内容）"
+    },
+    {
+      "key": "camstreams",
+      "name": "CamStreams",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "file": "camstreams.js",
+      "description": "摄像头录播视频（欧美内容）"
+    },
+    {
+      "key": "camwhores",
+      "name": "CamWhores",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "file": "camwhores.js",
+      "description": "摄像头录播视频（欧美内容）"
+    },
+    {
+      "key": "cloudbate",
+      "name": "CloudBate",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "file": "cloudbate.js",
+      "description": "Chaturbate 录播（欧美内容）"
+    },
+    {
+      "key": "gay4cam",
+      "name": "Gay4Cam",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "file": "gay4cam.js",
+      "description": "男同摄像头录播（欧美内容）"
+    },
+    {
+      "key": "xhomealone",
+      "name": "XHomeAlone",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "file": "xhomealone.js",
+      "description": "摄像头录播视频（欧美内容）"
+    },
+    {
+      "key": "bigtitsaiporn",
+      "name": "BigTitsAIPorn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "illustration",
+      "file": "bigtitsaiporn.js",
+      "description": "AI 生成巨乳图集（欧美内容）"
+    },
+    {
+      "key": "e621",
+      "name": "e621",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "illustration",
+      "file": "e621.js",
+      "description": "兽向插画与动图（欧美内容）"
+    },
+    {
+      "key": "acgyxjvip",
+      "name": "ACG游戏姬",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "game",
+      "category": "game",
+      "file": "acgyxjvip.js",
+      "description": "中文 Galgame 与同人游戏下载（中国内容）"
     }
   ]
 }
