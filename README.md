@@ -2,16 +2,16 @@
 
 给 [HentaiPark（twobirdsfly/Hentai-Park）](https://github.com/twobirdsfly/Hentai-Park) 用的第三方站点插件仓库。插件按官方插件协议编写，安装方式和官方源一样：在应用里粘贴一个 HTTPS 地址。
 
-- 官方源内置 101 个站点，本仓库提供另外 247 个，key 零重合，安装后与官方站点并存。
+- 官方源内置 101 个站点，本仓库提供另外 252 个，key 零重合，安装后与官方站点并存。
 - 安装地址：`https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/sources/index.json`
 
 ## 支持的站点
 
-共 247 个站点，按官方分类归组。全部通过真实请求验证：列表、第二页、搜索、详情、封面解码、章节图片或视频媒体。
+共 252 个站点，按官方分类归组。全部通过真实请求验证：列表、第二页、搜索、详情、封面解码、章节图片或视频媒体。
 
 ## 站点测评
 
-247 个站点全部在同一出口下实测：当前代理节点是美国 Linode（弗利蒙特），没有切换过其他地区。每站请求一次首页，记录完整耗时（TLS 握手 + 首字节 + 传输），不重试。换出口后绝对数值会变，站点之间的相对快慢基本稳定。
+252 个站点全部在同一出口下实测：当前代理节点是美国 Linode（弗利蒙特），没有切换过其他地区。每站请求一次首页，记录完整耗时（TLS 握手 + 首字节 + 传输），不重试。换出口后绝对数值会变，站点之间的相对快慢基本稳定。
 
 **怎么读这张表**
 
@@ -21,9 +21,9 @@
 - **打开耗时**：这次实测的单次完整耗时。美国出口下链路本身约 0.9～2 秒，剩下是站点自己的处理时间；超过 9 秒的多是站点服务器慢或图片托管在外站，不是插件的问题。
 - **推荐**：以实测速度为主，有流量排名的加分。S 是又快又有量的，A 是主力可用，B 一般，C 偏慢，D 是本次很慢或打不开的。
 
-**等级分布**：S 16 个、A 142 个、B 45 个、C 32 个、D 12 个。
+**等级分布**：S 15 个、A 147 个、B 45 个、C 33 个、D 12 个。
 
-**内容归属分布**：欧美 199 个、日本/亚洲 20 个、巴西/葡语 18 个、非洲 4 个、东南亚 3 个、阿拉伯 2 个、中国 1 个。
+**内容归属分布**：欧美 200 个、日本/亚洲 22 个、巴西/葡语 18 个、非洲 4 个、东南亚 3 个、中国 3 个、阿拉伯 2 个。
 
 **按需求选站**
 
@@ -145,7 +145,7 @@
 | `yesvids` | Yesvids | 综合成人视频 | 欧美 | 4159 ms | — | A | 最新、搜索、MP4 |
 | `yourporndump` | Yourporndump | 素人自拍视频 | 欧美 | 7157 ms | — | C | 最新、搜索、MP4 |
 
-### 三次元图集（gallery，123 个）
+### 三次元图集（gallery，125 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -170,6 +170,7 @@
 | `blogbigboobscelebrity` | Blog | 巨乳名人博客图集 | 欧美 | 3792 ms | — | A | 最新、搜索、整套原图 |
 | `bodgirls` | BodGirls | 欧美写真图集 | 欧美 | 3526 ms | — | A | 最新、搜索、整套原图 |
 | `boobieblog` | Boobieblog | 巨乳主题博客 | 欧美 | 10319 ms | #493,696 | D | 最新、搜索、整套原图 |
+| `buondua` | BuonDua | 中日韩 Coser 与写真图集 | 亚洲 | 1353 ms | — | A | 最新、搜索、整套原图 |
 | `brutalgayvideo` | BrutalGayVideo | 男同 BDSM 视频 | 欧美 | 4038 ms | — | A | 最新、搜索、整套原图 |
 | `brutaljav` | BrutalJav | 日本 JAV 粗暴题材 | 日本 | 3278 ms | — | A | 最新、搜索、整套原图 |
 | `bugilonly` | Bugilonly | 印尼裸照图集 | 印尼 | 3471 ms | — | A | 最新、搜索、整套原图 |
@@ -195,7 +196,7 @@
 | `fadadosexo` | Fadadosexo | 巴西成人图集 | 巴西 | 7022 ms | — | C | 最新、搜索、整套原图 |
 | `famosasnuas` | FamosasNuAS | 巴西名人裸照 | 巴西 | 4518 ms | — | B | 最新、搜索、整套原图 |
 | `fapdungeon` | Fapdungeon | 成人图集站 | 欧美 | 3520 ms | — | A | 最新、搜索、整套原图 |
-| `fapelloleaks` | Fapelloleaks | 成人泄露图集 | 欧美 | 2679 ms | — | A | 最新、搜索、整套原图 |
+| `fapelloleaks` | Fapelloleaks | 成人泄露图集 | 欧美 | 2679 ms | — | C | 最新、搜索、整套原图 |
 | `findvrporn` | Findvrporn | VR 成人站评测与排行 | 欧美 | 5134 ms | — | B | 最新、搜索、整套原图 |
 | `gaybf` | Gaybf | 男同素人视频与图片 | 欧美 | 3649 ms | — | A | 最新、搜索、整套原图 |
 | `gaybodyblog` | Gaybodyblog | 男模裸照与男同视频 | 欧美 | 2928 ms | — | A | 最新、搜索、整套原图 |
@@ -217,7 +218,7 @@
 | `minhamulher` | MinhaMulher | 巴西人妻自拍视频 | 巴西 | 6190 ms | — | C | 最新、搜索、整套原图 |
 | `mistressadvisor` | Mistressadvisor | 意大利女支配者目录 | 意大利 | 7474 ms | — | C | 最新、搜索、整套原图 |
 | `mradultaffiliate` | Mradultaffiliate | 成人联盟营销教程 | 欧美 | 2871 ms | — | A | 最新、搜索、整套原图 |
-| `mult34` | Mult34 | 3D 成人漫画与图集 | 欧美 | 1924 ms | #499,666 | S | 最新、搜索、整套原图 |
+| `mult34` | Mult34 | 3D 成人漫画与图集 | 欧美 | 1924 ms | #499,666 | A | 最新、搜索、整套原图 |
 | `munichescorts` | MunichEscorts | 慕尼黑伴游 | 德国 | 5875 ms | — | B | 最新、搜索、整套原图 |
 | `mybigtitsbabes` | Mybigtitsbabes | 巨乳美女图集 | 欧美 | 3468 ms | #607,198 | A | 最新、搜索、整套原图 |
 | `myhotcomix` | Myhotcomix | 成人漫画与情色动漫 | 欧美 | 3804 ms | — | A | 最新、搜索、整套原图 |
@@ -253,6 +254,7 @@
 | `sexymalena` | Sexymalena | 实体娃娃商店 | 欧美 | 7366 ms | — | C | 最新、搜索、整套原图 |
 | `sukabugil` | Sukabugil | 印尼裸照图集 | 印尼 | 3549 ms | — | A | 最新、搜索、整套原图 |
 | `tabloidnation` | Tabloidnation | 小报娱乐新闻 | 欧美 | 3114 ms | — | A | 最新、搜索、整套原图 |
+| `tehalyans` | 幻次元 | 中文 Cosplay 与写真图集 | 中国 | 1909 ms | — | A | 最新、搜索、整套原图 |
 | `telaerotica` | Telaerotica | 巴西成人门户 | 巴西 | 3816 ms | — | A | 最新、搜索、整套原图 |
 | `tesudas` | Tesudas | 巴西裸体女性图集 | 巴西 | 5926 ms | — | B | 最新、搜索、整套原图 |
 | `thebestfetishsites` | Thebestfetishsites | 恋物成人站排行 | 欧美 | 11057 ms | #115,029 | D | 最新、搜索、整套原图 |
@@ -273,7 +275,7 @@
 | `xnudes` | XNudes | 巴西裸照图集 | 巴西 | 5723 ms | — | B | 最新、搜索、整套原图 |
 | `xxxbios` | XXXBios | 色情明星资料与排行 | 欧美 | 3921 ms | #939,830 | A | 最新、搜索、整套原图 |
 
-### 本子 / 漫画（doujin，15 个）
+### 本子 / 漫画（doujin，16 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -282,6 +284,7 @@
 | `comixsites` | ComixSites | 成人漫画目录 | 欧美 | 2932 ms | — | A | 最新、搜索、整套原图 |
 | `femdommanga` | FemdomManga | 女性主导成人漫画 | 欧美 | 4197 ms | — | A | 最新、搜索、整套原图 |
 | `fsicomics` | Fsicomics | 3D 成人漫画与欧美色情漫画 | 欧美 | 3954 ms | — | A | 最新、搜索、整套原图 |
+| `hentaifox` | HentaiFox | 英文同人本与成人漫画图集 | 欧美 | 1552 ms | — | A | 最新、搜索、整套原图 |
 | `hentai4free` | Hentai4Free | 免费成人漫画与同人志 | 欧美 | 4581 ms | — | B | 最新、搜索、整套原图 |
 | `hentaiera` | HentaiEra | 成人漫画与同人志 | 欧美 | 2746 ms | #850,612 | S | 4 个分类、搜索、整套原图阅读 |
 | `hentaihousext` | HentaiHouseXT | 成人漫画与同人志 | 巴西 | 3513 ms | — | A | 最新、搜索、整套原图 |
@@ -311,19 +314,20 @@
 | `gay4cam` | Gay4Cam | 男同摄像头录播 | 欧美 | 2483 ms | — | A | 最新、搜索、MP4 |
 | `xhomealone` | XHomeAlone | 摄像头录播视频 | 欧美 | 3258 ms | — | A | 最新、搜索、MP4 |
 
-### 二次元图集（illustration，2 个）
+### 二次元图集（illustration，3 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `bigtitsaiporn` | BigTitsAIPorn | AI 生成巨乳图集 | 欧美 | 3684 ms | — | A | 最新、搜索、整套原图 |
 | `e621` | e621 | 兽向插画与动图 | 欧美 | 2383 ms | #82,474 | S | 官方 API、标签语法、分级筛选、标签联想 |
+| `konachan` | Konachan | 动漫壁纸与插画图库 | 日本 | 1119 ms | — | A | 官方 API、标签搜索、原图与样图 |
 
-### 游戏（game，1 个）
+### 游戏（game，2 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `acgyxjvip` | ACG游戏姬 | 中文 Galgame 与同人游戏下载 | 中国 | 1907 ms | — | A | 最新、搜索、评论、网盘渠道（百度网盘、UC网盘） |
-
+| `shinnku` | 真红小站 | 中文 Galgame 汉化与移植资源 | 中国 | 1664 ms | — | A | 四个分区、名称搜索、直链下载 |
 
 ### 站点来源
 

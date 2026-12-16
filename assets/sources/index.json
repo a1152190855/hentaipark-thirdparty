@@ -1223,6 +1223,16 @@
       "description": "印尼裸照图集（印尼内容）"
     },
     {
+      "key": "buondua",
+      "name": "BuonDua",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "buondua.js",
+      "description": "中日韩 Coser 与写真图集（亚洲内容）"
+    },
+    {
       "key": "celebjihad",
       "name": "Celebjihad",
       "version": "0.0.4",
@@ -2023,6 +2033,16 @@
       "description": "小报娱乐新闻（欧美内容）"
     },
     {
+      "key": "tehalyans",
+      "name": "幻次元",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "tehalyans.js",
+      "description": "中文 Cosplay 与写真图集（中国内容）"
+    },
+    {
       "key": "telaerotica",
       "name": "Telaerotica",
       "version": "0.0.4",
@@ -2283,6 +2303,16 @@
       "description": "成人漫画与同人志（欧美内容）"
     },
     {
+      "key": "hentaifox",
+      "name": "HentaiFox",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaifox.js",
+      "description": "英文同人本与成人漫画图集（欧美内容）"
+    },
+    {
       "key": "hentaihousext",
       "name": "HentaiHouseXT",
       "version": "0.0.4",
@@ -2463,6 +2493,16 @@
       "description": "兽向插画与动图（欧美内容）"
     },
     {
+      "key": "konachan",
+      "name": "Konachan",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "illustration",
+      "file": "konachan.js",
+      "description": "动漫壁纸与插画图库（日本内容）"
+    },
+    {
       "key": "acgyxjvip",
       "name": "ACG游戏姬",
       "version": "0.0.1",
@@ -2471,6 +2511,16 @@
       "category": "game",
       "file": "acgyxjvip.js",
       "description": "中文 Galgame 与同人游戏下载（中国内容）"
+    },
+    {
+      "key": "shinnku",
+      "name": "真红小站",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "game",
+      "category": "game",
+      "file": "shinnku.js",
+      "description": "中文 Galgame，Windows、Android、ONS 与 KRKR 分区（中国内容）"
     }
   ]
 }
