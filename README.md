@@ -537,6 +537,8 @@ Semrush 全球成人榜（80 个域名）已全部实测，以下站点在 Node 
 - `javhdtv.com`：Cloudflare 522，源站连不上。
 - `femdommanga.com`：Let's Encrypt 证书 2026-12-13 到期未续签。
 - `justporn.com`：页面能打开，但下载速度只有每秒十几 KB，首页 600 KB 要一分钟。
+- `konachan.com`：对当前出口间歇返回 Cloudflare 验证页，同一时段 yande.re 正常；站点已把网络声明为按需回退浏览器，设备上验证通过后恢复。
+- `japaneseasmr.com`：同样会间歇触发 Cloudflare 验证，已改为浏览器回退；接口正常时分级列表、详情和音轨 HLS 都能读。
 
 ### 其他
 
