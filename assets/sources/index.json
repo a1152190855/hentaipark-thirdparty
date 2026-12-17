@@ -2531,6 +2531,26 @@
       "category": "asmr",
       "file": "japaneseasmr.js",
       "description": "日语同人音声，按分级浏览，多音轨直链播放（日本内容）"
+    },
+    {
+      "key": "alicesw",
+      "name": "爱丽丝书屋",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "novel",
+      "category": "novel",
+      "file": "alicesw.js",
+      "description": "中文小说，支持排行、最新、搜索和分章阅读（中国内容）"
+    },
+    {
+      "key": "asmrone",
+      "name": "ASMR Online",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "voice",
+      "category": "asmr",
+      "file": "asmrone.js",
+      "description": "中文界面的同人音声库，热门、最新、高分与目录播放（日本内容）"
     }
   ]
 }
