@@ -2,16 +2,16 @@
 
 给 [HentaiPark（twobirdsfly/Hentai-Park）](https://github.com/twobirdsfly/Hentai-Park) 用的第三方站点插件仓库。插件按官方插件协议编写，安装方式和官方源一样：在应用里粘贴一个 HTTPS 地址。
 
-- 官方源内置 101 个站点，本仓库提供另外 255 个，key 零重合，安装后与官方站点并存。
+- 官方源内置 101 个站点，本仓库提供另外 258 个，key 零重合，安装后与官方站点并存。
 - 安装地址：`https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/sources/index.json`
 
 ## 支持的站点
 
-共 255 个站点，按官方分类归组。全部通过真实请求验证：列表、第二页、搜索、详情、封面解码、章节图片或视频媒体。
+共 258 个站点，按官方分类归组。全部通过真实请求验证：列表、第二页、搜索、详情、封面解码、章节图片或视频媒体。
 
 ## 站点测评
 
-255 个站点全部在同一出口下实测：当前代理节点是美国 Linode（弗利蒙特），没有切换过其他地区。每站请求一次首页，记录完整耗时（TLS 握手 + 首字节 + 传输），不重试。换出口后绝对数值会变，站点之间的相对快慢基本稳定。
+258 个站点全部在同一出口下实测：当前代理节点是美国 Linode（弗利蒙特），没有切换过其他地区。每站请求一次首页，记录完整耗时（TLS 握手 + 首字节 + 传输），不重试。换出口后绝对数值会变，站点之间的相对快慢基本稳定。
 
 **怎么读这张表**
 
@@ -21,7 +21,7 @@
 - **打开耗时**：这次实测的单次完整耗时。美国出口下链路本身约 0.9～2 秒，剩下是站点自己的处理时间；超过 9 秒的多是站点服务器慢或图片托管在外站，不是插件的问题。
 - **推荐**：以实测速度为主，有流量排名的加分。S 是又快又有量的，A 是主力可用，B 一般，C 偏慢，D 是本次很慢或打不开的。
 
-**等级分布**：S 15 个、A 150 个、B 45 个、C 33 个、D 12 个。
+**等级分布**：S 18 个、A 150 个、B 45 个、C 33 个、D 12 个。
 
 **内容归属分布**：欧美 200 个、日本/亚洲 24 个、巴西/葡语 18 个、非洲 4 个、东南亚 3 个、中国 4 个、阿拉伯 2 个。
 
@@ -42,7 +42,7 @@
 
 下面的表按分类分组，组内按 key 字母序排列，和清单里的顺序一致。
 
-### 成人视频（adult，98 个）
+### 成人视频（adult，101 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -69,6 +69,7 @@
 | `diaper` | Diaper | 尿布恋物视频 | 欧美 | 4055 ms | — | A | 最新、搜索、MP4 |
 | `ebony8` | Ebony8 | 黑人成人视频 | 欧美 | 6088 ms | — | C | 最新、搜索、MP4 |
 | `eropornx` | Eropornx | 综合成人视频 | 欧美 | 5955 ms | — | B | 最新、搜索、MP4 |
+| `empflix` | EMPFlix | 综合成人视频 | 欧美 | 3342 ms | #222,108 | S | 精选、最新、最高评分、搜索、多清晰度 MP4 |
 | `faapy` | Faapy | 高清成人视频 | 欧美 | 4041 ms | — | A | 最新、搜索、MP4 |
 | `fapgoat` | FapGoat | 高清成人视频与明星 | 欧美 | 3135 ms | — | A | 最新、搜索、MP4 |
 | `faplex` | Faplex | 恋物成人视频 | 欧美 | 4874 ms | — | B | 最新、搜索、MP4 |
@@ -129,6 +130,7 @@
 | `thematureporn` | Thematureporn | 熟女成人视频 | 欧美 | 3412 ms | — | A | 最新、搜索、MP4 |
 | `thepornarea` | ThePornArea | 摄像头成人视频 | 欧美 | 4652 ms | #925,539 | B | 最新、搜索、MP4 |
 | `theyarehuge` | TheyAreHuge | 欧美巨乳视频 | 欧美 | 4603 ms | #223,144 | B | 最新、搜索、MP4 |
+| `tnaflix` | TNAFlix | 综合成人视频 | 欧美 | 3374 ms | #61,788 | S | 精选、最新、最高评分、搜索、多清晰度 MP4 |
 | `tickle` | Tickle | 挠痒恋物视频 | 欧美 | 6312 ms | — | C | 最新、搜索、MP4 |
 | `tokyomotion` | Tokyo Motion | 日本素人视频 | 日本 | 2981 ms | #336,161 | S | 最新、搜索、双清晰度 MP4 |
 | `trash` | Trash | 排泄恋物视频 | 欧美 | 4746 ms | — | B | 最新、搜索、MP4 |
@@ -136,6 +138,7 @@
 | `whoreshub` | Whoreshub | 高清成人视频 | 欧美 | 5222 ms | #522,272 | B | 最新、搜索、MP4 |
 | `xbondage` | Xbondage | 捆绑恋物视频 | 欧美 | 4417 ms | — | A | 最新、搜索、MP4 |
 | `xfights` | Xfights | 摔跤与性爱视频 | 欧美 | 3903 ms | — | A | 最新、搜索、MP4 |
+| `xnxx` | XNXX | 综合成人视频 | 欧美 | 2025 ms | #13,321 | S | 月度最佳、最多观看、搜索、多清晰度 MP4 |
 | `xozilla` | Xozilla | 高清成人视频 | 欧美 | 4743 ms | #430,935 | B | 最新、搜索、MP4 |
 | `xshemaletv` | xShemale | 跨性别成人视频 | 欧美 | 3943 ms | — | A | 最新、搜索、MP4 |
 | `xstream` | Xstream | OnlyFans 与素人视频 | 欧美 | 4237 ms | — | A | 最新、搜索、MP4 |
@@ -354,8 +357,11 @@
 3. 17 个导航站的 sitemap 深爬：补出 3217 个域名。
 4. 已接入的 73 个 KVS 站首页外链（网页环）：补出 234 个外链域名，其中 185 个不在原域名池。
 5. 95 个 WordPress 站首页 + 19 个目录/评测站的外链：爬出 2755 个域名，其中 2452 个不在原域名池。
+6. GitHub 与评测清单（`levelel/porndude_site_list`、thefapguide 分类榜等）与社区讨论（Reddit /r/jav、r/tipofmypenis、r/AdultDirectory 的推荐帖）做域名比对：与已有 403 个域名去重后，用 Majestic 百万榜筛出流量排在前列的未收录候选 590 个。
 
 合并去重后逐个探测可达性与平台特征，可访问的站再按 KVS / WordPress 两条路线批量接入，最后全部跑一遍真实请求验证。不可用的站单独记录在「未接入的站点」。
+
+第六轮的高流量候选逐个实测后，可直接播出的是 `xnxx`、`tnaflix`、`empflix` 三个（`xnxx` 走月度最佳/最多观看/搜索 HTML，`tnaflix` 与 `empflix` 同平台同结构）。其余候选的实测结论见「未接入的站点」。
 
 ### 两条接入路线
 
@@ -514,6 +520,17 @@ Semrush 全球成人榜（80 个域名）已全部实测，以下站点在 Node 
 **需要交互验证的**
 
 `rule34.xxx` 是 CAPTCHA 页，`javgg.net` 是 `_cf_chl` 挑战，都需要人工交互。
+
+### 高流量候选实测（2026-12-17）
+
+GitHub / 评测清单与 Reddit 推荐帖里的高流量候选，实测结论：
+
+- Cloudflare 挑战（Just a moment / Turnstile）：`hqporner.com`、`4tube.com`、`fux.com`、`porn300.com`、`porzo.com`、`tgtube.com`、`porndish.com`、`javlibrary.com`、`hentai2read.com`、`luscious.net`、`rule34.xxx`、`furaffinity.net`、`svscomics.com`、`scrolller.com`、`fapello.com`、`tubegalore.com`、`ashemaletube.com`、`18comic.vip`、`jmcomic.me`，以及 `jav.guru`、`hentai-foundry.com`（WP REST 同样 403/401）。
+- 人机/风控拦截：`thisvid.com`（403）、`newgrounds.com`（NG Guard）、`derpibooru.org`（bot 校验）。
+- 前置校验拦截：`porngo.com`、`imagefap.com`、`gamesofdesire.com` 被运行时的 BLOCKED 规则挡住。
+- 视频需要站点 Cookie：`xfreehd.com` 列表、详情能读，但视频直链 `lb.xfreehd.com` 无 Cookie 返回 "Bad Token"，原生媒体请求不带站点 Cookie，播不了。
+- 列表/详情靠 JS 渲染，HTML 里拿不到：`beeg.com`、`javhd.com`。
+- WordPress REST 可取但正文无媒体：`netfapx.com`、`tubeasiancams.com`。
 
 ### 媒体由前端脚本注入
 
