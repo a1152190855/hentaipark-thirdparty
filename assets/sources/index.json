@@ -2551,6 +2551,36 @@
       "category": "asmr",
       "file": "asmrone.js",
       "description": "中文界面的同人音声库，热门、最新、高分与目录播放（日本内容）"
+    },
+    {
+      "key": "xnxx",
+      "name": "XNXX",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xnxx.js",
+      "description": "综合成人视频，支持月度最佳、最多观看与搜索（欧美内容）"
+    },
+    {
+      "key": "tnaflix",
+      "name": "TNAFlix",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "tnaflix.js",
+      "description": "综合成人视频，支持精选、最新、评分、分类与搜索（欧美内容）"
+    },
+    {
+      "key": "empflix",
+      "name": "EMPFlix",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "empflix.js",
+      "description": "综合成人视频，支持精选、最新、评分、分类与搜索（欧美内容）"
     }
   ]
 }
