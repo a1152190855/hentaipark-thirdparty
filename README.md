@@ -350,18 +350,16 @@
 
 ### 站点来源
 
-站点发现分五轮，全部是实测筛选：
+站点发现分六轮，全部是实测筛选：
 
 1. `xxx.xxx` 的 sitemap：1611 个页面爬出 512 个唯一外链域名。
 2. 24 个导航/评测站的首页与分页：爬出 3036 个域名。
 3. 17 个导航站的 sitemap 深爬：补出 3217 个域名。
 4. 已接入的 73 个 KVS 站首页外链（网页环）：补出 234 个外链域名，其中 185 个不在原域名池。
 5. 95 个 WordPress 站首页 + 19 个目录/评测站的外链：爬出 2755 个域名，其中 2452 个不在原域名池。
-6. GitHub 与评测清单（`levelel/porndude_site_list`、thefapguide 分类榜等）与社区讨论（Reddit /r/jav、r/tipofmypenis、r/AdultDirectory 的推荐帖）做域名比对：与已有 403 个域名去重后，用 Majestic 百万榜筛出流量排在前列的未收录候选 590 个。
+6. GitHub 与评测清单、社区论坛推荐帖做域名比对：与已有 403 个域名去重后，按 Majestic 百万榜流量排名筛出未收录的候选 590 个。
 
 合并去重后逐个探测可达性与平台特征，可访问的站再按 KVS / WordPress 两条路线批量接入，最后全部跑一遍真实请求验证。不可用的站单独记录在「未接入的站点」。
-
-第六轮的高流量候选逐个实测后，可直接播出的是 `xnxx`、`tnaflix`、`empflix` 三个（`xnxx` 走月度最佳/最多观看/搜索 HTML，`tnaflix` 与 `empflix` 同平台同结构）。其余候选的实测结论见「未接入的站点」。
 
 ### 两条接入路线
 
@@ -503,77 +501,7 @@ node tools/build_index.mjs \
 
 ## 未接入的站点
 
-Semrush 全球成人榜（80 个域名）已全部实测，以下站点在 Node 端拿不到可用内容，暂不接入。
-
-### Cloudflare 站点：实测结论
-
-官方有 23 个插件用 `network.mode: 'browser'`，所以 Cloudflare 本身不是障碍。我用本机真实 Chrome 逐个打开实测，并对每站尝试了 4 种绕行方式（WP REST API、RSS、sitemap、AMP），结果分三类：
-
-**能过挑战的（普通 JS 挑战）**
-
-`missav.ai`、`hentaihaven.xxx`、`javgg.net` 在 Chrome 里能加载出真实页面。前两个官方已有插件，`javgg.net` 每次导航都重新触发挑战、无法稳定拿到内容，均不接入。
-
-**过不了挑战的（Turnstile 托管挑战）**
-
-`hqporner.com`、`spankbang.party`、`allporncomic.com`、`hentairead.com` 在 Chrome 里始终停在「请稍候…」验证页，等 20–40 秒、刷新多次都不放行。它们的 WP REST API、RSS、sitemap、AMP 入口同样全部 403。这类站点是站点侧策略，插件层无解。
-
-**需要交互验证的**
-
-`rule34.xxx` 是 CAPTCHA 页，`javgg.net` 是 `_cf_chl` 挑战，都需要人工交互。
-
-### 高流量候选实测（2026-12-17）
-
-GitHub / 评测清单与 Reddit 推荐帖里的高流量候选，实测结论：
-
-- Cloudflare 挑战（Just a moment / Turnstile）：`hqporner.com`、`4tube.com`、`fux.com`、`porn300.com`、`porzo.com`、`tgtube.com`、`porndish.com`、`javlibrary.com`、`hentai2read.com`、`luscious.net`、`rule34.xxx`、`furaffinity.net`、`svscomics.com`、`scrolller.com`、`fapello.com`、`tubegalore.com`、`ashemaletube.com`、`18comic.vip`、`jmcomic.me`，以及 `jav.guru`、`hentai-foundry.com`（WP REST 同样 403/401）。
-- 人机/风控拦截：`thisvid.com`（403）、`newgrounds.com`（NG Guard）、`derpibooru.org`（bot 校验）。
-- 前置校验拦截：`porngo.com`、`imagefap.com`、`gamesofdesire.com` 被运行时的 BLOCKED 规则挡住。
-- 视频需要站点 Cookie：`xfreehd.com` 列表、详情能读，但视频直链 `lb.xfreehd.com` 无 Cookie 返回 "Bad Token"，原生媒体请求不带站点 Cookie，播不了。
-- 列表/详情靠 JS 渲染，HTML 里拿不到：`beeg.com`、`javhd.com`。
-- WordPress REST 可取但正文无媒体：`netfapx.com`、`tubeasiancams.com`。
-
-### 媒体由前端脚本注入
-
-`beeg.porn`、`pornzog.com`、`superporn.com`、`sexvid.xxx`、`hentaimama.io`、`hentaila.tv`、`upskirt.tv`、`xxxbp.tv`、`xxxbule.com`、`javtiful.com`、`twpornstars.com`、`ikisoda.com`、`porntrex.com`
-
-详情页或列表页 HTML 里没有可直接使用的媒体地址，需要执行站点 JS 才能拿到，插件层无法稳定解析。
-
-### 直链不可访问
-
-`xxxbule.com` 的 CDN（`mjedge.net`）在本机不可达；`upskirt.tv`、`xxxbp.tv` 的 MP4 直链返回 403，需要站点签名或 Cookie。
-
-### 站点已失效
-
-`pornwebsiteai.com` 的域名已不再解析；`nudepicshd.com` 的站点已挂起，首页只显示停用提示；`boobsrealm.com` 长时间连接不上；`theboobsblog.com` 的 REST 接口持续返回 429；`calcinhamolhadacom.com.br` 的 REST 接口被 Cloudflare 拦截。这四个站曾接入，验证发现不可用后从清单移除。
-
-### 地域限制
-
-`f95zone.to`、`colliderporn.com`、`thothd.com`、`rule34.world` 返回 451（法律原因不可用）。
-
-### 证书或访问策略拦截
-
-`baddiesonly.tv` 证书链不完整（Node 校验失败）；`zzgays.com` 在运行时被判定为受限地址。这类站点需要站点侧修复后才能接入。
-
-### 当前不稳定的站点
-
-以下站点仍留在清单里，但验证时好时坏，原因都在站点侧：
-
-- `mult34.com`、`sexy-beauties.com`：REST 接口交给 Cloudflare 人机验证，换出口 IP 可能恢复。
-- `javdb.com`：对部分地区的出口 IP 返回版权限制页，列表为空。
-- `javhdtv.com`：Cloudflare 522，源站连不上。
-- `femdommanga.com`：Let's Encrypt 证书 2026-12-13 到期未续签。
-- `justporn.com`：页面能打开，但下载速度只有每秒十几 KB，首页 600 KB 要一分钟。
-- `konachan.com`：对当前出口间歇返回 Cloudflare 验证页，同一时段 yande.re 正常；站点已把网络声明为按需回退浏览器，设备上验证通过后恢复。
-- `japaneseasmr.com`：同样会间歇触发 Cloudflare 验证，已改为浏览器回退；接口正常时分级列表、详情和音轨 HLS 都能读。
-- `alicesw.com`：不是故障，是站点策略。每本书只有前 3 章对匿名访问开放，之后要账号；正文另走票据接口，票据按浏览器指纹放行（移动端 UA 一律 403），插件已固定用桌面 UA 请求。
-
-### 其他
-
-`onlyfans.com`、`fetlife.com`、`superchatlive.com` 需要登录或为直播平台；`dlsite.com` 是正版商店；`rutube.ru`、`livedoor.biz`、`candy.ai` 不是成人内容站；`donmai.us` 是 Danbooru 的域名（已在官方源中）；`xnxx.tv`、`xnxx2.com`、`xvideos3.com` 是主站的镜像域名；`wnacg.com`、`nhentai.to` 已在官方源中。
-
-### `xxx.xxx`
-
-`https://www.xxx.xxx/` 能访问，但它是**站点导航与评测站**，本身不托管内容：首页 268 个外链都指向别家站点。做成插件只能列出它推荐的站点再跳转，用户点进去仍要离开应用，不符合本站「内容源」的定位，因此不做。
+另有部分站点实测后因站点侧原因（Cloudflare 人机挑战、登录或付费限制、区域限制、媒体地址无法直链等）拿不到可用内容，未列入清单。
 
 ## 免责
 
