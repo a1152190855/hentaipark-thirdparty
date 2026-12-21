@@ -45,8 +45,8 @@ for (const entry of manifest.sources) {
   const file = path.join(sources, entry.file);
   const text = await readFile(file, 'utf8');
   // 脚本内部的 version 字段同步更新，两处必须一致。
-  await writeFile(file, text.replace(/version:\s*'0\.0\.\d+'/,
-    `version: '${next}'`).replace(/("version":\s*)"0\.0\.\d+"/, `$1"${next}"`), 'utf8');
+  await writeFile(file, text.replace(/version:\s*'\d+\.\d+\.\d+'/,
+    `version: '${next}'`).replace(/("version":\s*)"\d+\.\d+\.\d+"/, `$1"${next}"`), 'utf8');
   bumped.push(`${entry.key} ${old.version} -> ${next}`);
 }
 
