@@ -349,14 +349,14 @@
 | `arabmanhwacom` | Arab Manhwa | 阿拉伯文漫画站 | 阿拉伯 | 7361 ms | — | C | 最新/分类、搜索、整套原图 |
 | `archiviumbarcom` | BarManga | 西文漫画站 | 欧美 | 5159 ms | — | B | 最新、搜索、整套原图 |
 | `arenascansorg` | Arena Scans | 英文漫画站 | 欧美 | 2805 ms | — | A | 最新/分类、搜索、整套原图 |
-| `astralmangafr` | Astral Manga | 英文漫画站 | 欧美 | 5243 ms | — | B | 最新/分类、搜索、整套原图 |
+| `astralmangafr` | Astral Manga | 法文漫画站 | 欧美 | 5243 ms | — | B | 最新/分类、搜索、整套原图 |
 | `asuratoonsinfo` | Asuratoons | 英文漫画站 | 欧美 | 6457 ms | — | C | 最新/分类、搜索、整套原图 |
 | `azporncomics` | Azporncomics | 成人漫画与卡通色情 | 欧美 | 4973 ms | — | B | 最新、搜索、整套原图 |
 | `cartoonpornto` | Cartoon Porn | 英文漫画站 | 欧美 | 3107 ms | — | A | 最新/分类、搜索、整套原图 |
 | `comicunet` | Comicu | 英文漫画站 | 欧美 | 5370 ms | — | B | 最新/分类、搜索、整套原图 |
 | `comixsites` | ComixSites | 成人漫画目录 | 欧美 | 2932 ms | — | A | 最新、搜索、整套原图 |
 | `dokimoricom` | DokiMori | 泰文漫画站 | 东南亚 | 8456 ms | — | C | 最新/分类、搜索、整套原图 |
-| `dragontranslationorg` | Dragon Translation | 英文漫画站 | 欧美 | 3165 ms | — | A | 最新/分类、搜索、整套原图 |
+| `dragontranslationorg` | Dragon Translation | 西文漫画站 | 欧美 | 3165 ms | — | A | 最新/分类、搜索、整套原图 |
 | `dumangacom` | Du-manga | 英文漫画站 | 欧美 | 8244 ms | — | C | 最新/分类、搜索、整套原图 |
 | `erisscans` | Eris Scans | 英文漫画站 | 欧美 | 4568 ms | — | B | 最新/分类、搜索、整套原图 |
 | `femdommanga` | FemdomManga | 女性主导成人漫画 | 欧美 | 4197 ms | — | A | 最新、搜索、整套原图 |
@@ -371,20 +371,20 @@
 | `hentaiera` | HentaiEra | 成人漫画与同人志 | 欧美 | 2746 ms | #850,612 | S | 4 个分类、搜索、整套原图阅读 |
 | `hentaifox` | HentaiFox | 英文同人本与成人漫画图集 | 欧美 | 1552 ms | — | A | 最新、搜索、整套原图 |
 | `hentaihighcom` | HentaiHigh | 英文漫画站 | 欧美 | 3796 ms | — | A | 最新/分类、搜索、整套原图 |
-| `hentaihousext` | HentaiHouseXT | 成人漫画与同人志 | 巴西 | 3513 ms | — | A | 最新、搜索、整套原图 |
-| `hentaii` | Hentaii | 成人漫画与动画 | 巴西 | 3817 ms | — | A | 最新、搜索、整套原图 |
+| `hentaihousext` | HentaiHouseXT | 葡文漫画站 | 巴西 | 3513 ms | — | A | 最新、搜索、整套原图 |
+| `hentaii` | Hentaii | 葡文漫画站 | 巴西 | 3817 ms | — | A | 最新、搜索、整套原图 |
 | `hentailorcom` | HentaiLor | 英文漫画站 | 欧美 | 4461 ms | — | A | 最新/分类、搜索、整套原图 |
-| `hentaioriginescom` | Hentai Origines | 英文漫画站 | 欧美 | 7502 ms | — | C | 最新/分类、搜索、整套原图 |
-| `hentaipornobr` | Hentaipornobr | 巴西成人漫画 | 巴西 | 4748 ms | — | B | 最新、搜索、整套原图 |
-| `hentairead` | Hentairead | 意大利语成人漫画 | 意大利 | 3950 ms | — | A | 最新、搜索、整套原图 |
+| `hentaioriginescom` | Hentai Origines | 法文漫画站 | 欧美 | 7502 ms | — | C | 最新/分类、搜索、整套原图 |
+| `hentaipornobr` | Hentaipornobr | 葡文漫画站 | 巴西 | 4748 ms | — | B | 最新、搜索、整套原图 |
+| `hentairead` | Hentairead | 意大利文漫画站 | 意大利 | 3950 ms | — | A | 最新、搜索、整套原图 |
 | `hentaiscanscom` | HentaiScans | 英文漫画站 | 欧美 | 5973 ms | — | B | 最新/分类、搜索、整套原图 |
-| `hentaiscantradorg` | Hentai-Scantrad | 其他漫画站 | 欧美 | 6239 ms | — | C | 最新/分类、搜索、整套原图 |
+| `hentaiscantradorg` | Hentai-Scantrad | 法文漫画站 | 欧美 | 6239 ms | — | C | 最新/分类、搜索、整套原图 |
 | `hentaitecaonline` | Hentai Teca | 葡文漫画站 | 巴西 | 6615 ms | — | C | 最新/分类、搜索、整套原图 |
 | `hentaiwebtooncom` | Hentai Webtoon | 英文漫画站 | 欧美 | 4395 ms | — | A | 最新/分类、搜索、整套原图 |
 | `hentaixcomiccom` | HentaiXComic | 英文漫画站 | 欧美 | 4279 ms | — | A | 最新/分类、搜索、整套原图 |
 | `hentaixyuricom` | HentaiXYuri | 英文漫画站 | 欧美 | 2792 ms | — | A | 最新/分类、搜索、整套原图 |
 | `hindimanhwacom` | HindiManhwa | 印地文漫画站 | 印度 | 3626 ms | — | A | 最新、搜索、整套原图 |
-| `hitomi` | Hitomi | 英文漫画站 | 欧美 | 2565 ms | — | A | 最新/分类、搜索、整套原图 |
+| `hitomi` | Hitomi | 多语言漫画站 | 欧美 | 2565 ms | — | A | 最新/分类、搜索、整套原图 |
 | `jellycomicsonline` | Jelly Comics | 越南文漫画站 | 东南亚 | 3909 ms | — | A | 最新/分类、搜索、整套原图 |
 | `kanzenininfo` | kanzenin | 印尼文漫画站 | 印尼 | 3277 ms | — | A | 最新、搜索、整套原图 |
 | `ksgroupscanscom` | HOME SITE KS Scans | 英文漫画站 | 欧美 | 6491 ms | — | C | 最新/分类、搜索、整套原图 |
@@ -412,20 +412,20 @@
 | `mhua5com` | 漫画屋 | 中文漫画站 | 中国 | 4400 ms | — | A | 最新、搜索、整套原图 |
 | `multporn` | Multporn | 成人漫画、同人志与视频 | 欧美 | 2998 ms | #412,172 | S | 最近更新、搜索、整套原图阅读 |
 | `myreadingcomiccom` | MyReadingComic.com | 英文漫画站 | 欧美 | 5889 ms | — | B | 最新/分类、搜索、整套原图 |
-| `okdoujinxcom` | OK DoujinX | 英文漫画站 | 欧美 | 3281 ms | — | A | 最新、整套原图 |
+| `okdoujinxcom` | OK DoujinX | 泰文漫画站 | 东南亚 | 3281 ms | — | A | 最新、整套原图 |
 | `porncomicsto` | Porn Comics | 英文漫画站 | 欧美 | 5775 ms | — | B | 最新/分类、搜索、整套原图 |
 | `pornhwazcom` | Pornhwaz | 英文漫画站 | 欧美 | 11758 ms | — | D | 最新/分类、搜索、整套原图 |
 | `pornmanhuacom` | Porn Manhua | 英文漫画站 | 欧美 | 9184 ms | — | B | 最新、搜索、整套原图 |
 | `pornmanhwacom` | Porn-Manhwa | 英文漫画站 | 欧美 | 6601 ms | — | C | 最新/分类、搜索、整套原图 |
-| `quadrinhosdesexo` | QuadrinhosDeSexo | 巴西成人漫画 | 巴西 | 5643 ms | — | B | 最新、搜索、整套原图 |
+| `quadrinhosdesexo` | QuadrinhosDeSexo | 葡文漫画站 | 巴西 | 5643 ms | — | B | 最新、搜索、整套原图 |
 | `rawdexnet` | RawDEX | 英文漫画站 | 欧美 | 4169 ms | — | A | 最新/分类、搜索、整套原图 |
 | `readmanga18com` | ReadManga18 | 英文漫画站 | 欧美 | 6515 ms | — | C | 最新、搜索、整套原图 |
-| `reycomix` | ReyComix | 西班牙语成人漫画 | 西班牙语 | 3148 ms | — | A | 最新、搜索、整套原图 |
+| `reycomix` | ReyComix | 西文漫画站 | 欧美 | 3148 ms | — | A | 最新、搜索、整套原图 |
 | `ruahapchanhday2com` | Ruahap Chanh Day | 越南文漫画站 | 东南亚 | 6284 ms | — | C | 最新、搜索、整套原图 |
 | `rubycomicsnet` | Ruby Comics | 英文漫画站 | 欧美 | 3634 ms | — | A | 最新、搜索、整套原图 |
 | `shirodoujincom` | ShiroDoujin | 印尼文漫画站 | 印尼 | — | — | D | 最新/分类、搜索、整套原图 |
 | `tankouhentaicom` | Tankou Hentai | 葡文漫画站 | 巴西 | 3491 ms | — | A | 最新/分类、搜索、整套原图 |
-| `tiamanhwacom` | Tia Manhwa | 英文漫画站 | 欧美 | 6583 ms | — | C | 最新、搜索、整套原图 |
+| `tiamanhwacom` | Tia Manhwa | 葡文漫画站 | 巴西 | 6583 ms | — | C | 最新、搜索、整套原图 |
 | `tooncrazecom` | ToonCraze | 英文漫画站 | 欧美 | 6049 ms | — | C | 最新/分类、搜索、整套原图 |
 | `toonizycom` | Toonizy | 英文漫画站 | 欧美 | 9294 ms | — | D | 最新/分类、搜索、整套原图 |
 | `topcomicpornocom` | TopComicPorno | 西文漫画站 | 欧美 | 5298 ms | — | B | 最新/分类、搜索、整套原图 |
