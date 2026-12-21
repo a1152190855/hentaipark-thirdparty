@@ -180,10 +180,11 @@
   Park.register({
     key: 'asmroger',
     name: 'ASMROGER',
-    version: '0.0.5',
+    version: '0.0.6',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'asmr',
+      language: 'en',
     color: '#7C4DFF',
     description: 'R18 ASMR 音声与真人类影像，支持分类浏览、关键词搜索与多线路播放',
     homepage: ORIGIN,

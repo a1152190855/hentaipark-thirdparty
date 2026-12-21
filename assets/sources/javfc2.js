@@ -137,10 +137,11 @@
   Park.register({
     key: 'javfc2',
     name: 'JAVFC2',
-    version: '0.0.6',
+    version: '0.0.7',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'jav',
+      language: 'en',
     color: '#D50000',
     description: 'JAV FC2 视频，最新与搜索，原生 MP4 播放',
     homepage: ORIGIN + '/en',

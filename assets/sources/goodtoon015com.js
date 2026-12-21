@@ -2,10 +2,10 @@
 const CFG = {
   "key": "goodtoon015com",
   "name": "GoodToon",
-  "language": "other",
+  "language": "ko",
   "color": "#8E44AD",
   "homepage": "https://www.goodtoon017.com",
-  "description": "在线漫画，支持最新、热门与搜索",
+  "description": "韩文漫画站，支持最新、热门与搜索",
   "domains": [
     "goodtoon017.com"
   ],
@@ -26,6 +26,7 @@ const CFG = {
   ],
   "idPattern": "^[A-Za-z0-9_\\-%.]{1,200}$"
 };
+const LANG_LABEL = ({zh: '中文', ja: '日文', en: '英文', ko: '韩文', es: '西文', fr: '法文', pt: '葡文', th: '泰文', vi: '越文', id: '印尼文', ar: '阿拉伯文', hi: '印地文', ru: '俄文', uk: '乌克兰文', it: '意大利文'})[CFG.language] || '英文';
 /* Madara / WordPress 漫画模板站点：由 tools/gen.mjs 从 sites/manga.json 生成，勿手改。 */
 // 列表卡片：老选择器（Madara 官方）优先；命中不足 8 条时退回「锚点+封面」通用采集，
 // 以覆盖 .manga__item / .item-thumb / .mp-grid / .agrid / .ori-card 等主题化结构。
@@ -36,7 +37,7 @@ const MP_STATUS = /^(?:en curso|on[\s-]?going|ongoing|completed|completo|finaliz
 const MP_BAD = /^(?:top|new|hot|up|novo|18\+|adult|mature|smut|ecchi|nuevo|nouveau)$/i;
 
 Park.register(Object.assign({}, CFG, {
-  version: '0.2.0',
+  version: '0.2.1',
   minAppVersion: '0.15.6',
   type: 'comic',
   category: 'doujin',
@@ -171,7 +172,7 @@ Park.register(Object.assign({}, CFG, {
       if (!title || !cover) continue;
       seen.add(slug);
       const chapter = Park.html.text(row.querySelector('.chapter, .latest-chap, .chapter-item')).trim();
-      items.push({id: slug, title, subtitle: chapter || undefined, cover, coverAspect: 3 / 4, url: this.workUrl(slug)});
+      items.push({id: slug, title, subtitle: chapter || undefined, cover, coverAspect: 3 / 4, language: LANG_LABEL, badge: LANG_LABEL, url: this.workUrl(slug)});
     }
     return items;
   },
@@ -200,7 +201,7 @@ Park.register(Object.assign({}, CFG, {
     const items = [];
     for (const x of bySlug.values()) {
       if (!x.title || !x.cover) continue;
-      items.push({id: x.id, title: x.title, subtitle: x.chapter || undefined, cover: x.cover, coverAspect: 3 / 4, url: this.workUrl(x.id)});
+      items.push({id: x.id, title: x.title, subtitle: x.chapter || undefined, cover: x.cover, coverAspect: 3 / 4, language: LANG_LABEL, badge: LANG_LABEL, url: this.workUrl(x.id)});
     }
     return items;
   },
@@ -292,7 +293,7 @@ Park.register(Object.assign({}, CFG, {
       chapters.push({id: cslug, title: Park.html.text(a).trim() || cslug, count: 1});
     }
     return {
-      id, title, cover, coverAspect: 3 / 4, url, authors,
+      id, title, cover, coverAspect: 3 / 4, language: LANG_LABEL, badge: LANG_LABEL, url, authors,
       description: desc || undefined,
       tags: genres.length ? [{namespace: 'genre', label: '分类', tags: genres}] : [],
       pages: chapters.length || undefined,

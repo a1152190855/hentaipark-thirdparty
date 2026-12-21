@@ -128,10 +128,11 @@
   Park.register({
     key: 'cospie',
     name: 'Cospie',
-    version: '0.0.1',
+    version: '0.0.2',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'adult',
+      language: 'en',
     color: '#FF4D6D',
     description: '亚洲 Coser 与素人视频，原生 MP4 播放',
     homepage: ORIGIN,

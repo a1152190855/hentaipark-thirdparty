@@ -145,10 +145,11 @@
   Park.register({
     key: 'femjoyhunter',
     name: 'Femjoy Hunter',
-    version: '0.0.4',
+    version: '0.0.5',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'en',
     color: '#FF6FA5',
     description: '欧美写真图集，最新与热门',
     homepage: ORIGIN,

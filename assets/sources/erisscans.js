@@ -113,7 +113,7 @@
       const cover = coverFromStyle(link && link.getAttribute('style'));
       const chapter = el.querySelector('a[href^="/chapter/"]');
       const type = textOf(el.querySelector('span.capitalize'));
-      const item = { id: id, title: title, cover: sized(cover, 320) };
+      const item = { id: id, title: title, cover: sized(cover, 320), language: '英文', badge: '英文' };
       if (chapter) {
         const name = String(chapter.getAttribute('title') || textOf(chapter.querySelector('.truncate')) || '').trim();
         const date = String(chapter.getAttribute('d') || '').trim();
@@ -121,7 +121,6 @@
       } else if (type) {
         item.subtitle = type;
       }
-      if (type) item.badge = type.toUpperCase();
       seen.add(id);
       items.push(item);
     }
@@ -154,12 +153,11 @@
           }
         }
       } catch (_) { /* 忽略站点异常标签 */ }
-      const item = { id: id, title: title, cover: cover, tags: tags };
+      const item = { id: id, title: title, cover: cover, tags: tags, language: '英文', badge: '英文' };
       const sub = [];
       if (type) sub.push(type);
       if (status) sub.push(status);
       if (sub.length) item.subtitle = sub.join(' · ');
-      if (type) item.badge = type.toUpperCase();
       seen.add(id);
       items.push(item);
     }
@@ -202,10 +200,11 @@
   Park.register({
     key: 'erisscans',
     name: 'Eris Scans',
-    version: '0.0.1',
+    version: '0.0.2',
     minAppVersion: '0.9.2',
     type: 'comic',
     category: 'doujin',
+    language: 'en',
     color: '#5865F2',
     description: 'Eris Scans 英文韩漫与漫画，支持最近更新、全部作品与搜索',
     homepage: BASE,
@@ -289,8 +288,9 @@
         url: BASE + '/series/' + key + '/',
         description: description,
         authors: [],
-        subtitle: status,
-        badge: type ? type.toUpperCase() : '',
+        subtitle: [type, status].filter(Boolean).join(' · '),
+        language: '英文',
+        badge: '英文',
         tags: tags.length ? [{ namespace: 'tag', label: '分类', tags: tags }] : [],
         chapters: chapters.length ? chapters : null,
       };

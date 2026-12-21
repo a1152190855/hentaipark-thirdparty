@@ -155,10 +155,11 @@
   Park.register({
     key: 'mmrgb',
     name: 'MMRGB 魅色',
-    version: '0.0.3',
+    version: '0.0.4',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'zh',
     color: '#6C5CE7',
     description: 'Discuz 论坛图集，含秀人网、美媛馆、波萝社、魅妍社等版块（论坛搜索做不了）',
     homepage: ORIGIN,

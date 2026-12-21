@@ -211,10 +211,11 @@
   Park.register({
     key: 'sexbjcam',
     name: 'sexbjcam',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.9.2',
     type: 'video',
     category: 'recording',
+      language: 'ko',
     color: '#7746ED',
     description: 'sexbjcam 韩国 BJ 与网红摄像头录像，支持最新、分类、搜索与站内播放',
     homepage: BASE,

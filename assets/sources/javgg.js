@@ -168,10 +168,11 @@
   Park.register({
     key: 'javgg',
     name: 'JAVGG',
-    version: '0.0.5',
+    version: '0.0.6',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'jav',
+      language: 'en',
     color: '#3D5AFE',
     description: 'JAV 视频，最新优先，支持关键词搜索；三条播放线路经外壳页加载',
     homepage: ORIGIN,

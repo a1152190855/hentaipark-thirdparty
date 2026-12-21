@@ -185,10 +185,11 @@
   Park.register({
     key: 'everia',
     name: 'Everia',
-    version: '0.0.1',
+    version: '0.0.2',
     minAppVersion: '0.9.2',
     type: 'comic',
     category: 'gallery',
+      language: 'en',
     color: '#C86B85',
     description: 'Everia Club 写真图集，支持最新、Cosplay、日韩中等分类与搜索',
     homepage: BASE,

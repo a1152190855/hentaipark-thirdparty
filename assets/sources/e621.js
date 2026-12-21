@@ -93,6 +93,8 @@ function item(post) {
     uploaded: post.created_at || '',
     authors: artists,
     mediaKind: 'comic',
+    language: '英文',
+    badge: '英文',
     pages: 1,
   };
 }
@@ -225,7 +227,7 @@ Park.register({
       '筛选参数无效': 'معاملات التصفية غير صالحة',
     },
   },
-  key: 'e621', name: 'e621', version: '0.0.2', minAppVersion: '0.13.6',
+  key: 'e621', name: 'e621', version: '0.0.3', minAppVersion: '0.13.6',
   type: 'comic', category: 'illustration', language: 'en', color: '#012E57',
   homepage: BASE + '/',
   description: '兽向插画与动图（欧美内容）',

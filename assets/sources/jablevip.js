@@ -156,10 +156,11 @@
   Park.register({
     key: 'jablevip',
     name: 'Jable',
-    version: '0.0.1',
+    version: '0.0.2',
     minAppVersion: '0.9.2',
     type: 'video',
     category: 'jav',
+      language: 'zh',
     color: '#E11D48',
     description: 'Jable 成人影片，支持最新、热门与搜索',
     homepage: BASE,

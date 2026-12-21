@@ -10,7 +10,8 @@ const CFG = {
   ],
   "apiTpl": "https://dadizy1.com/api.php/provide/vod/",
   "category": "adult",
-  "feedLabel": "最新更新"
+  "feedLabel": "最新更新",
+  "language": "zh"
 };
 // 中文/亚洲向视频站通用模板（非 KVS）：域名 / 路径 / 选择器 / 正则全部由 CFG 注入。
 // 生成器：tools/gen-zhvideo.mjs，站点表：sites/zhvideo.json。
@@ -119,9 +120,10 @@ function flattenMedia(node, out, depth) {
 
 Park.register(
   Object.assign({}, CFG, {
-    version: '0.1.0',
+    version: '0.1.1',
     type: 'video',
     category: CFG.category || 'jav',
+    language: CFG.language,
     minAppVersion: '0.15.6',
     network: {mode: 'native', vpnHint: true},
     defaultFeed: 'latest',

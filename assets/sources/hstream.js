@@ -3,7 +3,7 @@ const CONFIG = {
   "manifest": {
     "key": "hstream",
     "name": "HStream",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "minAppVersion": "0.1.0",
     "type": "video",
     "category": "anime",
@@ -35,7 +35,8 @@ const CONFIG = {
         "key": "latest",
         "label": "最新"
       }
-    ]
+    ],
+    "language": "en"
   },
   "base": "https://hstream.moe/",
   "latest": "/search?order=recently-uploaded",

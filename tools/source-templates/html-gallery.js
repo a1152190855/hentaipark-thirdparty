@@ -21,6 +21,14 @@
 
 const CONFIG = __CONFIG__;
 const BASE = CONFIG.base;
+const LANGUAGE_LABELS = {
+  zh: '中文', 'zh-Hant': '中文', 'zh-Hans': '中文', ja: '日文', en: '英文', ko: '韩文',
+  es: '西文', fr: '法文', pt: '葡文', th: '泰文', vi: '越文', id: '印尼文',
+  ar: '阿拉伯文', hi: '印地文', ru: '俄文', uk: '乌克兰文', it: '意大利文', de: '德文',
+};
+const LANGUAGE_LABEL = LANGUAGE_LABELS[CONFIG.language] || '英文';
+// 漫画类站点在卡片和详情上标注作品语言，区分中文与外文漫画。
+const COMIC_LANGUAGE = CONFIG.category === 'doujin' || CONFIG.category === 'illustration';
 const PAGE_HEADERS = {Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'};
 const pageOf = value => Math.max(1, Math.floor(Number(value) || 1));
 
@@ -127,6 +135,7 @@ function itemOf(scope) {
     uploaded: '',
     subtitle: meta && meta !== title ? meta.slice(0, 100) : '',
     mediaKind: 'comic',
+    ...(COMIC_LANGUAGE ? {language: LANGUAGE_LABEL, badge: LANGUAGE_LABEL} : {}),
     pages: 0,
     tags: [],
     authors: [],
@@ -291,6 +300,7 @@ const def = {
       uploaded: text(doc.querySelector('.date, .time, .update-time')) || '',
       subtitle: text(doc.querySelector('.summary, .description, .intro')) || '',
       mediaKind: 'comic',
+      ...(COMIC_LANGUAGE ? {language: LANGUAGE_LABEL, badge: LANGUAGE_LABEL} : {}),
       pages: images.length,
       description: text(doc.querySelector('.summary, .description, .intro')).slice(0, 2000),
       tags: tags.length ? [{namespace: 'tags', label: '标签', tags}] : [],

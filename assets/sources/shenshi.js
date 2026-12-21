@@ -3,7 +3,7 @@ const CONFIG = {
   "manifest": {
     "key": "shenshi",
     "name": "91绅士",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "minAppVersion": "0.1.0",
     "type": "comic",
     "category": "gallery",
@@ -27,7 +27,8 @@ const CONFIG = {
         "key": "latest",
         "label": "最新"
       }
-    ]
+    ],
+    "language": "zh"
   },
   "base": "https://91shenshi.com/",
   "latest": "/",

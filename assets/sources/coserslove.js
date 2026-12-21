@@ -1,10 +1,11 @@
 Park.register({
   key: 'coserslove',
   name: 'Cosers爱',
-  version: '0.0.1',
+  version: '0.0.2',
   minAppVersion: '0.1.0',
   type: 'comic',
   category: 'gallery',
+      language: 'zh',
   color: '#EC4899',
   description: 'Cosers爱 Cosplay 写真图集，支持分页浏览和搜索。',
   homepage: 'https://coserslove.com',

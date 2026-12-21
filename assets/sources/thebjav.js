@@ -234,10 +234,11 @@
   Park.register({
     key: 'thebjav',
     name: 'thebjav',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.9.2',
     type: 'video',
     category: 'recording',
+      language: 'ko',
     color: '#F6A4A4',
     description: 'thebjav 韩国 BJ 直播录像，支持最新、分类、搜索与站内播放',
     homepage: BASE,

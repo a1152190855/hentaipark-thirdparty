@@ -1,10 +1,11 @@
 Park.register({
   key: 'koreanbj_org',
   name: 'KoreanBJ',
-  version: '0.0.1',
+  version: '0.0.2',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'recording',
+      language: 'ko',
   color: '#7C3AED',
   description: 'KoreanBJ.org 主播录播，使用 WordPress 公开接口浏览和搜索。',
   homepage: 'https://koreanbj.org',

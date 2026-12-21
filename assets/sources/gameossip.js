@@ -40,6 +40,8 @@ function apiList(payload) {
       chapters: Number(row.latest_chapter_number) || 0,
       mediaKind: 'comic',
       contentDomain: 'doujin',
+      language: '英文',
+      badge: '英文',
     };
   });
   return { items, hasNext: data.hasMore === true };
@@ -55,10 +57,11 @@ function queryString(params) {
 Park.register({
   key: 'gameossip',
   name: 'Gameossip',
-  version: '0.0.2',
+  version: '0.0.3',
   minAppVersion: '0.1.0',
   type: 'comic',
   category: 'doujin',
+  language: 'en',
   homepage: SITE,
   description: 'ComiXHub 漫画浏览、搜索、章节与分页图片阅读。',
   domains: ['gameossip.com'],
@@ -120,6 +123,8 @@ Park.register({
       singleChapterId: chapters.length === 1 ? chapters[0].id : null,
       mediaKind: 'comic',
       contentDomain: 'doujin',
+      language: '英文',
+      badge: '英文',
     };
   },
 

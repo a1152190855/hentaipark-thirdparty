@@ -184,10 +184,11 @@
   Park.register({
     key: 'xidofoo',
     name: 'x豆视频',
-    version: '0.0.3',
+    version: '0.0.4',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'shortvideo',
+      language: 'zh',
     color: '#002FA7',
     description: 'Reddit 竖屏短视频，最新/热门/上升与多个频道，原生 MP4 播放',
     homepage: ORIGIN,

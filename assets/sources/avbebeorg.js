@@ -26,7 +26,8 @@ const CFG = {
   "searchCardSplit": "class=\"jeg_post jeg_pl_",
   "searchCardHrefRe": "href=\"(https://avbebe\\.(?:com|org)/archives/\\d{3,})\"",
   "searchCardCoverRe": "data-src=\"(https://avbebe\\.com/wp-content/uploads/[^\"]+\\.(?:jpg|jpeg|png|webp))\"",
-  "searchCardTitleRe": "alt=\"([^\"]{2,300})\""
+  "searchCardTitleRe": "alt=\"([^\"]{2,300})\"",
+  "language": "zh"
 };
 // 中文/亚洲向视频站通用模板（非 KVS）：域名 / 路径 / 选择器 / 正则全部由 CFG 注入。
 // 生成器：tools/gen-zhvideo.mjs，站点表：sites/zhvideo.json。
@@ -128,9 +129,10 @@ function flattenMedia(node, out, depth) {
 
 Park.register(
   Object.assign({}, CFG, {
-    version: '0.1.0',
+    version: '0.1.1',
     type: 'video',
     category: CFG.category || 'jav',
+    language: CFG.language,
     minAppVersion: '0.15.6',
     network: {mode: 'native', vpnHint: true},
     defaultFeed: 'latest',

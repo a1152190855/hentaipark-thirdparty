@@ -295,10 +295,11 @@
   Park.register({
     key: 'kbjfree',
     name: 'KBJFree',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.9.2',
     type: 'video',
     category: 'recording',
+      language: 'ko',
     color: '#0F766E',
     description: 'KBJFree 韩国 BJ 直播录像，支持最新、热门、分类与搜索（正片需会员，请在原站播放）',
     homepage: BASE,

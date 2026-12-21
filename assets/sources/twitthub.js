@@ -1,10 +1,11 @@
 Park.register({
   key: 'twitthub',
   name: 'TwitHub',
-  version: '0.0.1',
+  version: '0.0.2',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
+      language: 'en',
   color: '#0EA5E9',
   description: 'TwitHub 公开 Twitter 短视频，支持分页、搜索和短时播放线路。',
   homepage: 'https://www.twitthub.com',

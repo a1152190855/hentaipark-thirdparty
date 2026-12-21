@@ -120,10 +120,11 @@
   Park.register({
     key: 'kiutaku',
     name: 'Kiutaku',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'zh',
     color: '#F39C12',
     description: 'Coser 图集，最新一览（站点只有首页列表，没有分类和搜索）',
     homepage: ORIGIN,

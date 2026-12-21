@@ -3,7 +3,7 @@ const CONFIG = {
   "manifest": {
     "key": "kbj",
     "name": "KBJ.im",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "minAppVersion": "0.1.0",
     "type": "video",
     "category": "recording",
@@ -37,7 +37,8 @@ const CONFIG = {
         "key": "latest",
         "label": "最新"
       }
-    ]
+    ],
+    "language": "ko"
   },
   "base": "https://kbj.im/",
   "latest": "/",

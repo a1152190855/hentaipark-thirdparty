@@ -341,7 +341,7 @@ function fullSizeCover(url) {
 
 Park.register(
   Object.assign({}, CFG, {
-    version: '0.1.0',
+    version: '0.1.1',
     type: 'comic',
     category: 'doujin',
     minAppVersion: '0.15.6',
@@ -507,7 +507,7 @@ Park.register(
         const cover = this.coverFromCard(row);
         if (!title || !cover) continue;
         seen.add(id);
-        out.push({id, title, cover, url: this.abs(href)});
+        out.push({id, title, cover, url: this.abs(href), language: '中文', badge: '中文'});
         if (limit && out.length >= limit) break;
       }
       return out;
@@ -636,6 +636,8 @@ Park.register(
         cover,
         coverAspect: 3 / 4,
         url,
+        language: '中文',
+        badge: '中文',
         description,
         chapters,
         pages: chapters.length,

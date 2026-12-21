@@ -14,7 +14,7 @@
 const CONFIG = {
   "key": "allporncomicio",
   "name": "Allporncomic",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "category": "doujin",
   "color": "#546E7A",
   "language": "en",
@@ -101,6 +101,14 @@ const CONFIG = {
 };
 const BASE = CONFIG.base;
 const API = BASE + '/wp-json/wp/v2';
+const LANGUAGE_LABELS = {
+  zh: '中文', 'zh-Hant': '中文', 'zh-Hans': '中文', ja: '日文', en: '英文', ko: '韩文',
+  es: '西文', fr: '法文', pt: '葡文', th: '泰文', vi: '越文', id: '印尼文',
+  ar: '阿拉伯文', hi: '印地文', ru: '俄文', uk: '乌克兰文', it: '意大利文', de: '德文',
+};
+const LANGUAGE_LABEL = LANGUAGE_LABELS[CONFIG.language] || '英文';
+// 漫画类站点在卡片和详情上标注作品语言，区分中文与外文漫画。
+const COMIC_LANGUAGE = CONFIG.category === 'doujin' || CONFIG.category === 'illustration';
 // 每页条数默认 20，和官方 WordPress 插件一致。
 // 取 WP 上限 100 时单站一次要下载数 MB 到十几 MB，集体搜索时会把出口带宽打满，
 // 其他站点的封面和预览就一直转圈。少数站点上限更低时用 CONFIG.perPage 单独调。
@@ -109,7 +117,11 @@ const PER_PAGE = CONFIG.perPage || 20;
 const FIELDS = 'id,title,link,date,excerpt,content';
 const pageOf = value => Math.max(1, Math.floor(Number(value) || 1));
 // 部分站点的 WAF 要求图片请求也带 Accept，缺了会返回 403。
+// 走图片代理时不带 Referer（代理站会拒绝带 Referer 的请求）。
 const PAGE_HEADERS = {Referer: BASE + '/', Accept: 'image/avif,image/webp,image/*,*/*;q=0.8'};
+const IMAGE_HEADERS = CONFIG.proxyHosts && CONFIG.proxyHosts.length
+  ? {Accept: 'image/avif,image/webp,image/*,*/*;q=0.8'}
+  : PAGE_HEADERS;
 
 function idOf(value) {
   const id = String(value == null ? '' : value);
@@ -128,8 +140,8 @@ function imageUrl(value, base) {
     const host = url.hostname.toLowerCase();
     const proxyHosts = Array.isArray(CONFIG.proxyHosts) ? CONFIG.proxyHosts.map(item => String(item).toLowerCase()) : [];
     if (proxyHosts.includes(host)) {
-      const proxy = `https://wsrv.nl/?url=${encodeURIComponent(url.href)}`;
-      return Park.url.parse(proxy, 'https://wsrv.nl/', [new URL(proxy).hostname])?.href || '';
+      const proxy = `https://images.weserv.nl/?url=${encodeURIComponent(url.href)}`;
+      return Park.url.parse(proxy, 'https://images.weserv.nl/', [new URL(proxy).hostname])?.href || '';
     }
     return Park.url.parse(url.href, base, [url.hostname])?.href || '';
   } catch (_) { return ''; }
@@ -194,6 +206,7 @@ function itemOf(post) {
     uploaded: String(post.date || ''),
     subtitle: stripTags(post.excerpt?.rendered || '').slice(0, 120),
     mediaKind: 'comic',
+    ...(COMIC_LANGUAGE ? {language: LANGUAGE_LABEL, badge: LANGUAGE_LABEL} : {}),
     pages: images.length,
     tags: [],
     authors: [],
@@ -209,7 +222,8 @@ Park.register({
   domains: CONFIG.domains,
   network: {mode: 'native', vpnHint: true},
   // 部分站点的 WAF 要求图片请求也带 Accept，缺了会返回 403。
-  imageHeaders: PAGE_HEADERS,
+  // 走图片代理时不带 Referer（代理站会拒绝带 Referer 的请求）。
+  imageHeaders: IMAGE_HEADERS,
   idPattern: '^(\\d{1,12})$',
   defaultFeed: 'latest',
   feeds: [{key: 'latest', label: '最新'}],
@@ -288,7 +302,7 @@ Park.register({
     if (!post || String(post.id) !== id) throw Park.error('NOT_FOUND', '作品编号无效');
     const images = imagesOf(post);
     if (!images.length) throw Park.error('UNSUPPORTED', '此作品没有可读的图片');
-    return {pages: images.map(url => ({url, headers: PAGE_HEADERS}))};
+    return {pages: images.map(url => ({url, headers: IMAGE_HEADERS}))};
   },
 });
 })();

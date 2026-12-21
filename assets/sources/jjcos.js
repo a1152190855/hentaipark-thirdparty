@@ -119,10 +119,11 @@
   Park.register({
     key: 'jjcos',
     name: 'JJCOS',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'zh',
     color: '#F5A623',
     description: '日本写真与 Coser 图集，最新优先',
     homepage: ORIGIN,

@@ -199,10 +199,11 @@
   Park.register({
     key: 'hotgirl',
     name: 'HotGirl.asia',
-    version: '0.0.6',
+    version: '0.0.7',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'multi',
     color: '#E4405F',
     description: '亚洲写真与 Coser 图集，日本/中国/韩国/Cosplay/秀人分类，七万多篇',
     homepage: ORIGIN,

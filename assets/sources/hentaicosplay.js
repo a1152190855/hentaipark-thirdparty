@@ -322,10 +322,11 @@
   Park.register({
     key: 'hentaicosplay',
     name: 'Hentai Cosplay',
-    version: '0.0.3',
+    version: '0.0.4',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'en',
     color: '#FF5C8A',
     description: 'Coser 写真图集与视频，支持最新图集、最新视频、关键词与标签筛选',
     homepage: ORIGIN,

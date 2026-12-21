@@ -133,10 +133,11 @@
   Park.register({
     key: 'sixteenknote',
     name: '16K 梗图库',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'zh',
     color: '#2AA198',
     description: '图片资源站，首页瀑布流（站点只有番号搜索，无文字搜索）',
     homepage: ORIGIN,

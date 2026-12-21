@@ -14,10 +14,11 @@ function xhnRemember(tweets) {
 Park.register({
   key: 'xiaohuangniao',
   name: '小黄鸟',
-  version: '0.0.2',
+  version: '0.0.3',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
+      language: 'zh',
   color: '#FACC15',
   description: '小黄鸟公开 Twitter 短视频，支持热门、最新和关键词搜索。',
   homepage: 'https://xiaohuangniao.me',

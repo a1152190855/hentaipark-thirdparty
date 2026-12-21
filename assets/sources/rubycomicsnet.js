@@ -16,7 +16,7 @@
 const CONFIG = {
   "key": "rubycomicsnet",
   "name": "Ruby Comics",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "category": "doujin",
   "color": "#455A64",
   "language": "en",
@@ -119,6 +119,14 @@ const CONFIG = {
   }
 };
 const BASE = CONFIG.base;
+const LANGUAGE_LABELS = {
+  zh: '中文', 'zh-Hant': '中文', 'zh-Hans': '中文', ja: '日文', en: '英文', ko: '韩文',
+  es: '西文', fr: '法文', pt: '葡文', th: '泰文', vi: '越文', id: '印尼文',
+  ar: '阿拉伯文', hi: '印地文', ru: '俄文', uk: '乌克兰文', it: '意大利文', de: '德文',
+};
+const LANGUAGE_LABEL = LANGUAGE_LABELS[CONFIG.language] || '英文';
+// 漫画类站点在卡片和详情上标注作品语言，区分中文与外文漫画。
+const COMIC_LANGUAGE = CONFIG.category === 'doujin' || CONFIG.category === 'illustration';
 const PAGE_HEADERS = {Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'};
 const pageOf = value => Math.max(1, Math.floor(Number(value) || 1));
 
@@ -143,6 +151,8 @@ function imageUrl(value, base) {
     const url = new URL(raw, base);
     if (url.protocol === 'http:' && !url.port && !url.username && !url.password) url.protocol = 'https:';
     if (url.protocol !== 'https:' || url.port || url.username || url.password) return '';
+    const map = CONFIG.imageHostMap || {};
+    if (map[url.hostname.toLowerCase()]) url.hostname = map[url.hostname.toLowerCase()];
     return Park.url.parse(url.href, base, [url.hostname])?.href || '';
   } catch (_) { return ''; }
 }
@@ -223,6 +233,7 @@ function itemOf(scope) {
     uploaded: '',
     subtitle: meta && meta !== title ? meta.slice(0, 100) : '',
     mediaKind: 'comic',
+    ...(COMIC_LANGUAGE ? {language: LANGUAGE_LABEL, badge: LANGUAGE_LABEL} : {}),
     pages: 0,
     tags: [],
     authors: [],
@@ -387,6 +398,7 @@ const def = {
       uploaded: text(doc.querySelector('.date, .time, .update-time')) || '',
       subtitle: text(doc.querySelector('.summary, .description, .intro')) || '',
       mediaKind: 'comic',
+      ...(COMIC_LANGUAGE ? {language: LANGUAGE_LABEL, badge: LANGUAGE_LABEL} : {}),
       pages: images.length,
       description: text(doc.querySelector('.summary, .description, .intro')).slice(0, 2000),
       tags: tags.length ? [{namespace: 'tags', label: '标签', tags}] : [],
@@ -406,9 +418,7 @@ const def = {
       const chapters = await this.loadChapters(id, detailDoc);
       target = chapters.length ? chapters[0].id : id;
     }
-    let html = await this.page(target);
-    let images = imagesOf(Park.html.parse(html));
-    if (!images.length) images = RC_AES.decryptChapterImages(html, url => imageUrl(url, BASE));
+    let images = imagesOf(Park.html.parse(await this.page(target)));
     if (!images.length && target !== id) {
       // 个别站点最新章文件缺失，退回详情页或上一章再取一次。
       const detailDoc = Park.html.parse(await this.page(id));
@@ -439,148 +449,6 @@ if (CONFIG.searchPath) {
     return {items, page: current, hasNext: items.length >= (CONFIG.perPage || 12)};
   };
 }
-
-// 站点 wp-manga-chapter-images-protection 插件用 AES-256-CBC 加密章节图集，
-// 密钥由 wpmangaprotectornonce 与 chapter_data.s 经 OpenSSL EVP_BytesToKey(MD5) 派生。
-const RC_AES = (function () {
-  function gfMul(a, b) { let p = 0; for (let i = 0; i < 8; i++) { if (b & 1) p ^= a; const hi = a & 0x80; a = (a << 1) & 0xff; if (hi) a ^= 0x1b; b >>= 1; } return p; }
-  function rotl8(x, n) { return ((x << n) | (x >> (8 - n))) & 0xff; }
-  const SBOX = new Uint8Array(256), INV = new Uint8Array(256);
-  for (let i = 0; i < 256; i++) {
-    let b = 0;
-    if (i) { let res = 1, base = i, exp = 254; while (exp) { if (exp & 1) res = gfMul(res, base); base = gfMul(base, base); exp >>= 1; } b = res; }
-    const s = (b ^ rotl8(b, 1) ^ rotl8(b, 2) ^ rotl8(b, 3) ^ rotl8(b, 4) ^ 0x63) & 0xff;
-    SBOX[i] = s; INV[s] = i;
-  }
-  const RCON = []; { let rc = 1; for (let i = 0; i < 15; i++) { RCON.push(rc); rc = gfMul(rc, 2); } }
-  function expandKey(key) {
-    const w = [];
-    for (let i = 0; i < 8; i++) w.push(Array.from(key.slice(4 * i, 4 * i + 4)));
-    for (let i = 8; i < 60; i++) {
-      let t = w[i - 1].slice();
-      if (i % 8 === 0) { t = [t[1], t[2], t[3], t[0]].map(x => SBOX[x]); t[0] ^= RCON[i / 8 - 1]; }
-      else if (i % 8 === 4) t = t.map(x => SBOX[x]);
-      w[i] = w[i - 8].map((b, j) => b ^ t[j]);
-    }
-    return w;
-  }
-  function addRK(s, w, round) { for (let c = 0; c < 4; c++) { const k = w[round * 4 + c]; for (let r = 0; r < 4; r++) s[4 * c + r] ^= k[r]; } }
-  function invShiftRows(s) { const t = s.slice(); for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) s[4 * c + r] = t[4 * ((c - r + 4) % 4) + r]; }
-  function invMixCol(a) {
-    return [
-      gfMul(a[0], 14) ^ gfMul(a[1], 11) ^ gfMul(a[2], 13) ^ gfMul(a[3], 9),
-      gfMul(a[0], 9) ^ gfMul(a[1], 14) ^ gfMul(a[2], 11) ^ gfMul(a[3], 13),
-      gfMul(a[0], 13) ^ gfMul(a[1], 9) ^ gfMul(a[2], 14) ^ gfMul(a[3], 11),
-      gfMul(a[0], 11) ^ gfMul(a[1], 13) ^ gfMul(a[2], 9) ^ gfMul(a[3], 14),
-    ];
-  }
-  function decryptBlock(block, w) {
-    const s = Array.from(block);
-    addRK(s, w, 14);
-    for (let round = 13; round >= 1; round--) {
-      invShiftRows(s);
-      for (let i = 0; i < 16; i++) s[i] = INV[s[i]];
-      addRK(s, w, round);
-      for (let c = 0; c < 4; c++) { const o = invMixCol([s[4 * c], s[4 * c + 1], s[4 * c + 2], s[4 * c + 3]]); for (let r = 0; r < 4; r++) s[4 * c + r] = o[r]; }
-    }
-    invShiftRows(s);
-    for (let i = 0; i < 16; i++) s[i] = INV[s[i]];
-    addRK(s, w, 0);
-    return Uint8Array.from(s);
-  }
-  function aesCbcDecrypt(key, iv, ct) {
-    const w = expandKey(key), out = new Uint8Array(ct.length);
-    let prev = iv;
-    for (let off = 0; off < ct.length; off += 16) {
-      const blk = decryptBlock(ct.slice(off, off + 16), w);
-      for (let i = 0; i < 16; i++) out[off + i] = blk[i] ^ prev[i];
-      prev = ct.slice(off, off + 16);
-    }
-    let pad = out[out.length - 1];
-    if (pad < 1 || pad > 16) pad = 0;
-    return out.slice(0, out.length - pad);
-  }
-  function md5(bytes) {
-    const shifts = [7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21];
-    const K = []; for (let i = 0; i < 64; i++) K.push(Math.floor(Math.abs(Math.sin(i + 1)) * 4294967296) >>> 0);
-    const len = bytes.length, total = (((len + 8 + 63) >> 6) << 6);
-    const msg = new Uint8Array(total); msg.set(bytes); msg[len] = 0x80;
-    const bits = len * 8; for (let i = 0; i < 8; i++) msg[total - 8 + i] = Math.floor(bits / Math.pow(2, 8 * i)) & 0xff;
-    let a0 = 0x67452301, b0 = 0xefcdab89, c0 = 0x98badcfe, d0 = 0x10325476;
-    const rol = (x, n) => ((x << n) | (x >>> (32 - n))) >>> 0;
-    for (let off = 0; off < total; off += 64) {
-      const M = []; for (let i = 0; i < 16; i++) M[i] = msg[off + 4 * i] | (msg[off + 4 * i + 1] << 8) | (msg[off + 4 * i + 2] << 16) | (msg[off + 4 * i + 3] << 24);
-      let A = a0, B = b0, C = c0, D = d0;
-      for (let i = 0; i < 64; i++) {
-        let F, g;
-        if (i < 16) { F = (B & C) | (~B & D); g = i; }
-        else if (i < 32) { F = (D & B) | (~D & C); g = (5 * i + 1) % 16; }
-        else if (i < 48) { F = B ^ C ^ D; g = (3 * i + 5) % 16; }
-        else { F = C ^ (B | ~D); g = (7 * i) % 16; }
-        F = (F + A + K[i] + M[g]) >>> 0;
-        A = D; D = C; C = B; B = (B + rol(F, shifts[i])) >>> 0;
-      }
-      a0 = (a0 + A) >>> 0; b0 = (b0 + B) >>> 0; c0 = (c0 + C) >>> 0; d0 = (d0 + D) >>> 0;
-    }
-    const out = new Uint8Array(16);
-    for (const pair of [[0, a0], [4, b0], [8, c0], [12, d0]]) for (let i = 0; i < 4; i++) out[pair[0] + i] = (pair[1] >>> (8 * i)) & 0xff;
-    return out;
-  }
-  function hexBytes(hex) { const out = new Uint8Array(hex.length / 2); for (let i = 0; i < out.length; i++) out[i] = parseInt(hex.slice(2 * i, 2 * i + 2), 16) || 0; return out; }
-  const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
-  function b64Bytes(text) {
-    const s = String(text || '').replace(/[^A-Za-z0-9+/=]/g, ''), out = [];
-    let buf = 0, bits = 0;
-    for (let i = 0; i < s.length; i++) {
-      const ch = s[i]; if (ch === '=') break;
-      const v = B64.indexOf(ch); if (v < 0) continue;
-      buf = (buf << 6) | v; bits += 6;
-      if (bits >= 8) { bits -= 8; out.push((buf >> bits) & 255); }
-    }
-    return Uint8Array.from(out);
-  }
-  function utf8(bytes) {
-    let s = '';
-    for (let i = 0; i < bytes.length;) {
-      const b = bytes[i++];
-      if (b < 0x80) s += String.fromCharCode(b);
-      else if (b < 0xe0) s += String.fromCharCode(((b & 0x1f) << 6) | (bytes[i++] & 0x3f));
-      else if (b < 0xf0) { const b2 = bytes[i++], b3 = bytes[i++]; s += String.fromCharCode(((b & 0x0f) << 12) | ((b2 & 0x3f) << 6) | (b3 & 0x3f)); }
-      else { const b2 = bytes[i++], b3 = bytes[i++], b4 = bytes[i++]; let cp = ((b & 7) << 18) | ((b2 & 0x3f) << 12) | ((b3 & 0x3f) << 6) | (b4 & 0x3f); cp -= 0x10000; s += String.fromCharCode(0xd800 + (cp >> 10), 0xdc00 + (cp & 0x3ff)); }
-    }
-    return s;
-  }
-  function evpKey(pass, salt, len) {
-    const pw = []; for (let i = 0; i < pass.length; i++) pw.push(pass.charCodeAt(i) & 0xff);
-    const d = []; let prev = []; const saltArr = Array.from(salt);
-    while (d.length < len) { const h = md5(Uint8Array.from(prev.concat(pw, saltArr))); d.push(...h); prev = Array.from(h); }
-    return Uint8Array.from(d.slice(0, len));
-  }
-  return {
-    decryptChapterImages(html, decode) {
-      const m = String(html || '').match(/var\s+chapter_data\s*=\s*'([^']+)'/);
-      if (!m) return [];
-      let data;
-      try { data = JSON.parse(m[1]); } catch (_) { return []; }
-      if (!data || !data.ct || !data.iv || !data.s) return [];
-      const nonceMatch = /wpmangaprotectornonce\s*=\s*['"]([^'"]+)['"]/.exec(html) || /protectornonce\s*=\s*['"]([^'"]+)['"]/.exec(html);
-      if (!nonceMatch) return [];
-      try {
-        const key = evpKey(nonceMatch[1], hexBytes(String(data.s)), 32);
-        let list = JSON.parse(utf8(aesCbcDecrypt(key, hexBytes(String(data.iv)), b64Bytes(String(data.ct)))));
-        if (typeof list === 'string') list = JSON.parse(list);
-        if (!Array.isArray(list)) return [];
-        const out = [], seen = new Set();
-        for (const raw of list) {
-          const u = decode(String(raw).replace(/\\\//g, '/'));
-          if (!u || seen.has(u)) continue;
-          seen.add(u); out.push(u);
-        }
-        return out;
-      } catch (_) { return []; }
-    },
-  };
-})();
 
 Park.register(def);
 })();

@@ -56,6 +56,7 @@ function cardOf(link) {
     subtitle: category.join(' · '),
     category: category[0] || undefined,
     tags: category.map(name => ({name, keyword: name})),
+    ...(match[1] === 'video' ? {} : {language: '英文', badge: '英文'}),
     mediaKind: match[1] === 'video' ? 'video' : 'comic',
   };
 }
@@ -156,7 +157,7 @@ Park.register({
       '标签': 'الوسوم',
     },
   },
-  key: 'multporn', name: 'Multporn', version: '0.0.2', minAppVersion: '0.13.6',
+  key: 'multporn', name: 'Multporn', version: '0.0.3', minAppVersion: '0.13.6',
   type: 'comic', category: 'doujin', language: 'en', color: '#6D4C41',
   homepage: BASE + '/',
   description: '成人漫画、同人志与视频（欧美内容）',
@@ -222,6 +223,7 @@ Park.register({
       cover,
       url: BASE + '/' + kind + '/' + slug,
       description: '',
+      ...(kind === 'video' ? {} : {language: '英文', badge: '英文'}),
       mediaKind: kind === 'video' ? 'video' : 'comic',
       tags: tags.length ? [{namespace: 'category', label: '分类', tags}] : [],
       chapters: null,

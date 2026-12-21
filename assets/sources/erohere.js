@@ -1,10 +1,11 @@
 Park.register({
   key: 'erohere',
   name: 'Erohere',
-  version: '0.0.1',
+  version: '0.0.2',
   minAppVersion: '0.1.0',
   type: 'comic',
   category: 'gallery',
+      language: 'en',
   color: '#6B5CE7',
   description: 'Erohere 公开图集，支持随机推荐、最新列表和搜索。',
   homepage: 'https://my.erohere.art',

@@ -89,10 +89,11 @@ function targetFromId(id) {
 Park.register({
   key: 'porntv',
   name: 'PornTV',
-  version: '0.0.2',
+  version: '0.0.3',
   minAppVersion: '0.13.6',
   type: 'video',
   category: 'adult',
+      language: 'en',
   color: '#EA580C',
   description: 'PornTV 视频浏览、搜索与播放',
   homepage: BASE + '/',

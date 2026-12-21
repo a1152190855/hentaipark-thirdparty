@@ -135,7 +135,7 @@
     {
       "key": "bilifun",
       "name": "Bili影院",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "adult",
@@ -235,7 +235,7 @@
     {
       "key": "cospie",
       "name": "Cospie",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "adult",
@@ -535,7 +535,7 @@
     {
       "key": "mc155api",
       "name": "155资源",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
@@ -545,7 +545,7 @@
     {
       "key": "mc91md",
       "name": "91麻豆",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
@@ -555,7 +555,7 @@
     {
       "key": "mcdadizy1",
       "name": "大地资源",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
@@ -565,7 +565,7 @@
     {
       "key": "mclajiaozy",
       "name": "辣椒资源",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
@@ -775,7 +775,7 @@
     {
       "key": "porntv",
       "name": "PornTV",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.13.6",
       "type": "video",
       "category": "adult",
@@ -1525,7 +1525,7 @@
     {
       "key": "buondua",
       "name": "BuonDua",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "gallery",
@@ -1585,7 +1585,7 @@
     {
       "key": "coserslove",
       "name": "Cosers爱",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "comic",
       "category": "gallery",
@@ -1735,7 +1735,7 @@
     {
       "key": "erohere",
       "name": "Erohere",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "comic",
       "category": "gallery",
@@ -1745,7 +1745,7 @@
     {
       "key": "erome",
       "name": "Erome",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "comic",
       "category": "gallery",
@@ -1785,7 +1785,7 @@
     {
       "key": "everia",
       "name": "Everia",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.9.2",
       "type": "comic",
       "category": "gallery",
@@ -1865,7 +1865,7 @@
     {
       "key": "femjoyhunter",
       "name": "Femjoy Hunter",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -1885,7 +1885,7 @@
     {
       "key": "fuligirl",
       "name": "福利姬美图",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -1985,7 +1985,7 @@
     {
       "key": "hentaicosplay",
       "name": "Hentai Cosplay",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -2005,7 +2005,7 @@
     {
       "key": "hotgirl",
       "name": "HotGirl.asia",
-      "version": "0.0.6",
+      "version": "0.0.7",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -2075,7 +2075,7 @@
     {
       "key": "jjcos",
       "name": "JJCOS",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -2105,7 +2105,7 @@
     {
       "key": "kiutaku",
       "name": "Kiutaku",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -2185,7 +2185,7 @@
     {
       "key": "mmrgb",
       "name": "MMRGB 魅色",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -2565,7 +2565,7 @@
     {
       "key": "shenshi",
       "name": "91绅士",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "comic",
       "category": "gallery",
@@ -2585,7 +2585,7 @@
     {
       "key": "sixteenknote",
       "name": "16K 梗图库",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -2705,7 +2705,7 @@
     {
       "key": "tokar",
       "name": "Tokar",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "comic",
       "category": "gallery",
@@ -2735,7 +2735,7 @@
     {
       "key": "tutu91",
       "name": "91图图",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -2825,7 +2825,7 @@
     {
       "key": "xxcosplay",
       "name": "XXCosplay",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -2855,17 +2855,17 @@
     {
       "key": "3dhentaixxx",
       "name": "3D Hentai",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "3dhentaixxx.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "acfan",
       "name": "ACFAN",
-      "version": "0.0.8",
+      "version": "0.0.9",
       "minAppVersion": "0.9.2",
       "type": "comic",
       "category": "doujin",
@@ -2875,7 +2875,7 @@
     {
       "key": "aihentai",
       "name": "Aihentai",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -2885,7 +2885,7 @@
     {
       "key": "allporncomicio",
       "name": "Allporncomic",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -2895,7 +2895,7 @@
     {
       "key": "apollcomicses",
       "name": "Apoll Comics",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -2905,17 +2905,17 @@
     {
       "key": "arabmanhwacom",
       "name": "Arab Manhwa",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "arabmanhwacom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "阿拉伯文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "archiviumbarcom",
       "name": "BarManga",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -2925,37 +2925,37 @@
     {
       "key": "arenascansorg",
       "name": "Arena Scans",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "arenascansorg.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "astralmangafr",
       "name": "Astral Manga",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "astralmangafr.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "法文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "asuratoonsinfo",
       "name": "Asuratoons",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "asuratoonsinfo.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "azporncomics",
       "name": "Azporncomics",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -2965,27 +2965,27 @@
     {
       "key": "cartoonpornto",
       "name": "Cartoon Porn",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "cartoonpornto.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "comicunet",
       "name": "Comicu",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "comicunet.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "comixsites",
       "name": "ComixSites",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -2995,37 +2995,37 @@
     {
       "key": "dokimoricom",
       "name": "DokiMori",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "dokimoricom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "泰文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "dragontranslationorg",
       "name": "Dragon Translation",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "dragontranslationorg.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "西文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "dumangacom",
       "name": "Du-manga",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "dumangacom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "erisscans",
       "name": "Eris Scans",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.9.2",
       "type": "comic",
       "category": "doujin",
@@ -3035,7 +3035,7 @@
     {
       "key": "femdommanga",
       "name": "FemdomManga",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3045,7 +3045,7 @@
     {
       "key": "fsicomics",
       "name": "Fsicomics",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3055,7 +3055,7 @@
     {
       "key": "gameossip",
       "name": "Gameossip",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.1.0",
       "type": "comic",
       "category": "doujin",
@@ -3065,17 +3065,17 @@
     {
       "key": "goodtoon015com",
       "name": "GoodToon",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "goodtoon015com.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "韩文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hdporncomicnet",
       "name": "HD Porn Comic",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3085,7 +3085,7 @@
     {
       "key": "hentai1io",
       "name": "Hentai1",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3095,7 +3095,7 @@
     {
       "key": "hentai20lol",
       "name": "Hentai20",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3109,13 +3109,13 @@
       "type": "comic",
       "file": "hentai4free.js",
       "description": "免费成人漫画与同人志（欧美内容）",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6"
     },
     {
       "key": "hentaiclub",
       "name": "绅士会所",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3125,7 +3125,7 @@
     {
       "key": "hentaiera",
       "name": "HentaiEra",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3135,7 +3135,7 @@
     {
       "key": "hentaifox",
       "name": "HentaiFox",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3145,17 +3145,17 @@
     {
       "key": "hentaihighcom",
       "name": "HentaiHigh",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentaihighcom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hentaihousext",
       "name": "HentaiHouseXT",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3165,7 +3165,7 @@
     {
       "key": "hentaii",
       "name": "Hentaii",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3175,27 +3175,27 @@
     {
       "key": "hentailorcom",
       "name": "HentaiLor",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentailorcom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hentaioriginescom",
       "name": "Hentai Origines",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentaioriginescom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "法文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hentaipornobr",
       "name": "Hentaipornobr",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3205,7 +3205,7 @@
     {
       "key": "hentairead",
       "name": "Hentairead",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3215,67 +3215,67 @@
     {
       "key": "hentaiscanscom",
       "name": "HentaiScans",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentaiscanscom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hentaiscantradorg",
       "name": "Hentai-Scantrad",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentaiscantradorg.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "法文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hentaitecaonline",
       "name": "Hentai Teca",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentaitecaonline.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "葡文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hentaiwebtooncom",
       "name": "Hentai Webtoon",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentaiwebtooncom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hentaixcomiccom",
       "name": "HentaiXComic",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentaixcomiccom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hentaixyuricom",
       "name": "HentaiXYuri",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "hentaixyuricom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "hindimanhwacom",
       "name": "HindiManhwa",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3285,7 +3285,7 @@
     {
       "key": "hitomi",
       "name": "Hitomi",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.9.2",
       "type": "comic",
       "category": "doujin",
@@ -3295,17 +3295,17 @@
     {
       "key": "jellycomicsonline",
       "name": "Jelly Comics",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "jellycomicsonline.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "越南文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "kanzenininfo",
       "name": "kanzenin",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3315,17 +3315,17 @@
     {
       "key": "ksgroupscanscom",
       "name": "HOME SITE KS Scans",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "ksgroupscanscom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "lofimangacom",
       "name": "Lofi Manga",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3335,37 +3335,37 @@
     {
       "key": "madaradexorg",
       "name": "MadaraDex",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "madaradexorg.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "manga168xcom",
       "name": "Manga168",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "manga168xcom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "泰文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "manga18fxcom",
       "name": "Manga18fx",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "manga18fxcom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "manga18me",
       "name": "Manga18.me",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3375,7 +3375,7 @@
     {
       "key": "manga18xnet",
       "name": "Manga18x",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3385,7 +3385,7 @@
     {
       "key": "mangacrazynet",
       "name": "MangaCrazy",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3395,7 +3395,7 @@
     {
       "key": "mangadasscom",
       "name": "MangaDass",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3405,7 +3405,7 @@
     {
       "key": "mangadistrictcom",
       "name": "Manga District",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3415,7 +3415,7 @@
     {
       "key": "mangaforfreecom",
       "name": "MangaForFree",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3425,47 +3425,47 @@
     {
       "key": "mangafreeinfo",
       "name": "MANGAFREE",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "mangafreeinfo.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "mangaramacomua",
       "name": "Mangarama",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "mangaramacomua.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "乌克兰文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "mangasususpace",
       "name": "MangaSusu",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "mangasususpace.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "印尼文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "manhwa18dashcom",
       "name": "Manhwa18Dash",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "manhwa18dashcom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "manhwa18fun",
       "name": "Manhwa18",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3475,7 +3475,7 @@
     {
       "key": "manhwa18txcom",
       "name": "Manhwa18TX",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3485,7 +3485,7 @@
     {
       "key": "manhwabuddycom",
       "name": "ManhwaBuddy",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3495,17 +3495,17 @@
     {
       "key": "manhwaddictcom",
       "name": "Manhwaddict",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "manhwaddictcom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "manhwahubto",
       "name": "ManhwaHub",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3515,27 +3515,27 @@
     {
       "key": "manhwalatinoorg",
       "name": "Manhwa Latino",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "manhwalatinoorg.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "西文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "manhwaonlineorg",
       "name": "ManhwaOnline",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "manhwaonlineorg.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "mhua5com",
       "name": "漫画屋",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
@@ -3545,7 +3545,7 @@
     {
       "key": "multporn",
       "name": "Multporn",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3555,17 +3555,17 @@
     {
       "key": "myreadingcomiccom",
       "name": "MyReadingComic.com",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "myreadingcomiccom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "okdoujinxcom",
       "name": "OK DoujinX",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3575,27 +3575,27 @@
     {
       "key": "porncomicsto",
       "name": "Porn Comics",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "porncomicsto.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "pornhwazcom",
       "name": "Pornhwaz",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "pornhwazcom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "pornmanhuacom",
       "name": "Porn Manhua",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3605,17 +3605,17 @@
     {
       "key": "pornmanhwacom",
       "name": "Porn-Manhwa",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "pornmanhwacom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "quadrinhosdesexo",
       "name": "QuadrinhosDeSexo",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3625,17 +3625,17 @@
     {
       "key": "rawdexnet",
       "name": "RawDEX",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "rawdexnet.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "readmanga18com",
       "name": "ReadManga18",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3645,7 +3645,7 @@
     {
       "key": "reycomix",
       "name": "ReyComix",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3655,7 +3655,7 @@
     {
       "key": "ruahapchanhday2com",
       "name": "Ruahap Chanh Day",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3665,7 +3665,7 @@
     {
       "key": "rubycomicsnet",
       "name": "Ruby Comics",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3675,27 +3675,27 @@
     {
       "key": "shirodoujincom",
       "name": "ShiroDoujin",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "shirodoujincom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "印尼文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "tankouhentaicom",
       "name": "Tankou Hentai",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "tankouhentaicom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "葡文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "tiamanhwacom",
       "name": "Tia Manhwa",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3705,37 +3705,37 @@
     {
       "key": "tooncrazecom",
       "name": "ToonCraze",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "tooncrazecom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "toonizycom",
       "name": "Toonizy",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "toonizycom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "英文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "topcomicpornocom",
       "name": "TopComicPorno",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "topcomicpornocom.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "西文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "tophentaicomics",
       "name": "TopHentaiComics",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "doujin",
@@ -3745,12 +3745,12 @@
     {
       "key": "voratoonco",
       "name": "VoraToon",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "voratoonco.js",
-      "description": "在线漫画，支持最新、热门与搜索"
+      "description": "印尼文漫画站，支持最新、热门与搜索"
     },
     {
       "key": "eighteen_av",
@@ -3765,7 +3765,7 @@
     {
       "key": "jablevip",
       "name": "Jable",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.9.2",
       "type": "video",
       "category": "jav",
@@ -3785,7 +3785,7 @@
     {
       "key": "javfc2",
       "name": "JAVFC2",
-      "version": "0.0.6",
+      "version": "0.0.7",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "jav",
@@ -3795,7 +3795,7 @@
     {
       "key": "javgg",
       "name": "JAVGG",
-      "version": "0.0.5",
+      "version": "0.0.6",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "jav",
@@ -3825,7 +3825,7 @@
     {
       "key": "jiuse100",
       "name": "九色视频 100",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "jav",
@@ -3845,7 +3845,7 @@
     {
       "key": "pornavhd",
       "name": "PornAVHD",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "jav",
@@ -3905,7 +3905,7 @@
     {
       "key": "jinricp",
       "name": "JinriCP",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "recording",
@@ -3915,7 +3915,7 @@
     {
       "key": "kbj",
       "name": "KBJ.im",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "recording",
@@ -3925,7 +3925,7 @@
     {
       "key": "kbjfree",
       "name": "KBJFree",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.9.2",
       "type": "video",
       "category": "recording",
@@ -3935,7 +3935,7 @@
     {
       "key": "koreanbj_org",
       "name": "KoreanBJ",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "recording",
@@ -3945,7 +3945,7 @@
     {
       "key": "sexbjcam",
       "name": "sexbjcam",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.9.2",
       "type": "video",
       "category": "recording",
@@ -3955,7 +3955,7 @@
     {
       "key": "sexkbj",
       "name": "SexKBJ",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.9.2",
       "type": "video",
       "category": "recording",
@@ -3965,7 +3965,7 @@
     {
       "key": "thebjav",
       "name": "thebjav",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.9.2",
       "type": "video",
       "category": "recording",
@@ -3985,7 +3985,7 @@
     {
       "key": "bigtitsaiporn",
       "name": "BigTitsAIPorn",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "illustration",
@@ -3995,7 +3995,7 @@
     {
       "key": "e621",
       "name": "e621",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "illustration",
@@ -4005,7 +4005,7 @@
     {
       "key": "konachan",
       "name": "Konachan",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.13.6",
       "type": "comic",
       "category": "illustration",
@@ -4015,7 +4015,7 @@
     {
       "key": "acgyxjvip",
       "name": "ACG游戏姬",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "game",
       "category": "game",
@@ -4025,7 +4025,7 @@
     {
       "key": "shinnku",
       "name": "真红小站",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "game",
       "category": "game",
@@ -4035,7 +4035,7 @@
     {
       "key": "asmroger",
       "name": "ASMROGER",
-      "version": "0.0.5",
+      "version": "0.0.6",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "asmr",
@@ -4085,7 +4085,7 @@
     {
       "key": "avbebeorg",
       "name": "avbebe.org",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "anime",
@@ -4105,7 +4105,7 @@
     {
       "key": "hentaihavenclub",
       "name": "Hentai Haven",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "anime",
@@ -4125,7 +4125,7 @@
     {
       "key": "hstream",
       "name": "HStream",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "anime",
@@ -4135,7 +4135,7 @@
     {
       "key": "cosxive",
       "name": "CosXive",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4155,7 +4155,7 @@
     {
       "key": "twitthub",
       "name": "TwitHub",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4165,7 +4165,7 @@
     {
       "key": "twixive",
       "name": "Twixive",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4175,7 +4175,7 @@
     {
       "key": "xiaohuangniao",
       "name": "小黄鸟",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4185,7 +4185,7 @@
     {
       "key": "xidofoo",
       "name": "x豆视频",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "shortvideo",

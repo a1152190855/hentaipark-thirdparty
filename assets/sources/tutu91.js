@@ -117,10 +117,11 @@
   Park.register({
     key: 'tutu91',
     name: '91图图',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'zh',
     color: '#E25822',
     description: '亚洲模特与写真套图，在线看图，最新优先',
     homepage: ORIGIN,

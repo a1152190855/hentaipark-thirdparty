@@ -107,11 +107,15 @@
       id: id,
       title: title,
       cover: proxied(proxy, joinUrl(domain, raw.coverImg || '')),
+      language: '中文',
+      badge: '中文',
     };
     const n = Number(raw.chapterNewNum || 0);
-    if (n > 0) item.subtitle = '更新至第' + n + '话';
-    if (raw.isEnd === true) item.badge = '完结';
-    else if (raw.isEnd === false) item.badge = '连载';
+    const status = raw.isEnd === true ? '已完结' : raw.isEnd === false ? '连载中' : '';
+    const sub = [];
+    if (status) sub.push(status);
+    if (n > 0) sub.push('更新至第' + n + '话');
+    if (sub.length) item.subtitle = sub.join(' · ');
     return item;
   }
 
@@ -127,10 +131,11 @@
   Park.register({
     key: 'acfan',
     name: 'ACFAN',
-    version: '0.0.8',
+    version: '0.0.9',
     minAppVersion: '0.9.2',
     type: 'comic',
     category: 'doujin',
+    language: 'zh',
     color: '#F5114C',
     description: 'ACFAN 禁漫漫画，支持最新、连载/完结分类与搜索',
     homepage: BASE,
@@ -225,7 +230,8 @@
         description: '',
         authors: data.authorName ? [String(data.authorName)] : [],
         subtitle: (data.isEnd ? '已完结' : '连载中') + (n > 0 ? ' · 更新至第' + n + '话' : ''),
-        badge: data.isEnd ? '完结' : '连载',
+        language: '中文',
+        badge: '中文',
         tags: tags.length ? [{ namespace: 'tag', label: '分类', tags: tags }] : [],
         chapters: chapters.length ? chapters : null,
       };

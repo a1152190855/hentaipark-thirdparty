@@ -2,7 +2,7 @@
 const CFG = {
   "key": "hentaihavenclub",
   "name": "Hentai Haven",
-  "language": "other",
+  "language": "en",
   "color": "#8E44AD",
   "homepage": "https://hentaihaven.club",
   "description": "里番视频，支持最新、热门与搜索",
@@ -36,7 +36,7 @@ const MP_STATUS = /^(?:en curso|on[\s-]?going|ongoing|completed|completo|finaliz
 const MP_BAD = /^(?:top|new|hot|up|novo|18\+|adult|mature|smut|ecchi|nuevo|nouveau)$/i;
 
 Park.register(Object.assign({}, CFG, {
-  version: '0.2.0',
+  version: '0.2.1',
   minAppVersion: '0.15.6',
   type: 'video',
   category: 'anime',

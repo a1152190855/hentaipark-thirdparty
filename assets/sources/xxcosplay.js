@@ -122,10 +122,11 @@
   Park.register({
     key: 'xxcosplay',
     name: 'XXCosplay',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'en',
     color: '#8E44AD',
     description: 'Cosplay 写真图集，最新优先',
     homepage: ORIGIN,

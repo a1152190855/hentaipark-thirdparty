@@ -112,10 +112,11 @@
   Park.register({
     key: 'fuligirl',
     name: '福利姬美图',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
+      language: 'zh',
     color: '#FF7BAC',
     description: '亚洲福利姬写真套图，最新优先',
     homepage: ORIGIN,

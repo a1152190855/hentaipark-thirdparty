@@ -67,7 +67,7 @@ function parseList(html, allowEmpty = false) {
     const cover = imgUrl(card.querySelector('img'));
     if (!cover) continue;
     seen.add(id);
-    items.push({id, title, cover, url: BASE + id, coverAspect: null, mediaKind: 'comic', pages: 0, tags: [], authors: []});
+    items.push({id, title, cover, url: BASE + id, coverAspect: null, mediaKind: 'comic', language: '英文', badge: '英文', pages: 0, tags: [], authors: []});
   }
   if (!items.length && !allowEmpty) throw Park.error('PARSE', '列表解析失败');
   return items;
@@ -171,7 +171,7 @@ Park.register({
   },
   key: 'manga18xnet',
   name: 'Manga18x',
-  version: '0.0.1',
+  version: '0.0.2',
   minAppVersion: '0.13.6',
   type: 'comic',
   category: 'doujin',
@@ -266,6 +266,8 @@ Park.register({
       uploaded: '',
       subtitle: '',
       mediaKind: 'comic',
+      language: '英文',
+      badge: '英文',
       pages: 0,
       description: desc,
       tags: tags.length ? [{namespace: 'genre', label: '标签', tags}] : [],

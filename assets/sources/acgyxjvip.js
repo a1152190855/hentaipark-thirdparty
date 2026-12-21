@@ -16,10 +16,10 @@
 const CONFIG = {
   "key": "acgyxjvip",
   "name": "ACG游戏姬",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "category": "game",
   "color": "#FF7043",
-  "language": "chinese",
+  "language": "zh",
   "description": "中文 Galgame 与同人游戏下载（中国内容）",
   "base": "https://www.acgyxjvip3.com",
   "domains": [

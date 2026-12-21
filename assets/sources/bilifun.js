@@ -1,10 +1,11 @@
 Park.register({
   key: 'bilifun',
   name: 'Bili影院',
-  version: '0.0.1',
+  version: '0.0.2',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'adult',
+      language: 'zh',
   color: '#E879F9',
   description: 'Bili-Fun 视频，支持分页、搜索、HLS 播放和原站播放。',
   homepage: 'https://www.bili-fun.com',

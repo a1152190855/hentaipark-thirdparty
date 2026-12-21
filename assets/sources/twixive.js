@@ -1,10 +1,11 @@
 Park.register({
   key: 'twixive',
   name: 'Twixive',
-  version: '0.0.1',
+  version: '0.0.2',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
+      language: 'en',
   color: '#F59E0B',
   description: 'Twixive 公开 Twitter 短视频排行、趋势与新着。',
   homepage: 'https://twixive.net',

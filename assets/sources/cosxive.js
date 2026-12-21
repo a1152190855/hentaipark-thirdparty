@@ -1,10 +1,11 @@
 Park.register({
   key: 'cosxive',
   name: 'CosXive',
-  version: '0.0.1',
+  version: '0.0.2',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
+      language: 'en',
   color: '#7C3AED',
   description: 'CosXive 公开 Cosplay 短视频排行、趋势与新着。',
   homepage: 'https://cosxive.net',

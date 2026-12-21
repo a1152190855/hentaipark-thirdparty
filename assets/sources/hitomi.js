@@ -443,6 +443,25 @@
     return '/n/' + encodeSegment(left) + '/' + encodeSegment(right) + '-all.nozomi';
   }
 
+  const LANGUAGE_LABELS = {
+    chinese: '中文', japanese: '日文', english: '英文', korean: '韩文',
+    spanish: '西文', french: '法文', portuguese: '葡文', russian: '俄文',
+    thai: '泰文', vietnamese: '越文', indonesian: '印尼文', arabic: '阿拉伯文',
+    hindi: '印地文', ukrainian: '乌克兰文', italian: '意大利文', german: '德文',
+    dutch: '荷兰文', polish: '波兰文', turkish: '土耳其文', hungarian: '匈牙利文',
+    tagalog: '他加禄文', cebuano: '宿务文', danish: '丹麦文', hebrew: '希伯来文',
+    'no language': '无语言', 'text cleaned': '已修字', mixed: '多语言',
+    '日本語': '日文', '한국어': '韩文', '中文': '中文', 'español': '西文',
+    'français': '法文', 'português': '葡文', 'русский': '俄文', 'ภาษาไทย': '泰文',
+    'tiếng việt': '越文', 'bahasa indonesia': '印尼文', 'italiano': '意大利文',
+    'deutsch': '德文', 'العربية': '阿拉伯文', 'українська': '乌克兰文',
+  };
+  function languageLabel(value) {
+    const raw = String(value == null ? '' : value).trim();
+    if (!raw) return '';
+    return LANGUAGE_LABELS[raw.toLowerCase()] || raw;
+  }
+
   function itemFromBlock(block) {
     const item = {
       id: block.id,
@@ -451,8 +470,9 @@
       authors: block.artists,
     };
     if (block.artists.length) item.subtitle = block.artists.join(' · ');
-    if (block.language) item.language = block.language;
-    if (block.type) item.badge = block.type;
+    if (block.language) item.language = languageLabel(block.language);
+    if (item.language) item.badge = item.language;
+    else if (block.type) item.badge = block.type;
     if (block.uploaded) item.uploaded = block.uploaded;
     return item;
   }
@@ -460,10 +480,11 @@
   Park.register({
     key: 'hitomi',
     name: 'Hitomi',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.9.2',
     type: 'comic',
     category: 'doujin',
+    language: 'multi',
     color: '#2B2B2B',
     description: 'Hitomi.la 同人志与图集，支持最新、今日/本周/本月热门与搜索',
     homepage: SITE,
@@ -540,6 +561,7 @@
         tags.push({ namespace: 'tag', label: '标签', tags: block.tags.map(function (name) { return { name: name }; }) });
       }
       const cover = block && block.cover ? block.cover : (files.length ? thumbUrl(files[0].hash) : '');
+      const lang = languageLabel((block && block.language) || (info && (info.language_localname || info.language)) || '');
       return {
         id: key,
         title: (info && info.title) || (block && block.title) || ('Hitomi #' + key),
@@ -548,8 +570,8 @@
         url: (block && block.url) || (SITE + '/galleries/' + key + '.html'),
         description: '',
         authors: artists,
-        language: (block && block.language) || (info && (info.language_localname || info.language)) || '',
-        badge: (block && block.type) || '',
+        language: lang,
+        badge: lang || (block && block.type) || '',
         uploaded: (block && block.uploaded) || '',
         tags: tags,
         chapters: null,

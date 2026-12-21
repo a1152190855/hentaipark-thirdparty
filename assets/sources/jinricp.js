@@ -3,10 +3,11 @@ const COVER = 'https://p0.meituan.net/csc/110f77c6bc49bf4ad480823d50cca2e44115.p
 Park.register({
   key: 'jinricp',
   name: 'JinriCP',
-  version: '0.0.2',
+  version: '0.0.3',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'recording',
+      language: 'zh',
   color: '#F43F5E',
   description: 'JinriCP 录播目录，按文件夹选集读取 m3u8。',
   homepage: 'https://5721004.xyz',
