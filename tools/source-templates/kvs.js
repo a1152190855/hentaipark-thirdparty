@@ -31,10 +31,18 @@ function idOf(value) {
 // 封面和图片来自站点自身或 CDN，只校验公网 HTTPS。
 function imageUrl(value, base) {
   try {
-    const url = new URL(String(value || '').trim(), base);
+    const raw = String(value || '').trim();
+    if (!raw) return '';
+    const url = new URL(raw, base);
     if (url.protocol !== 'https:' || url.port || url.username || url.password) return '';
     return Park.url.parse(url.href, base, [url.hostname])?.href || '';
   } catch (_) { return ''; }
+}
+
+// 个别站点列表第 1 张截图为占位空图，配置 screenshotIndex 指定使用第 N 张。
+function screenshotUrl(url) {
+  if (!url || !CONFIG.screenshotIndex || CONFIG.screenshotIndex === 1) return url;
+  return url.replace(/\/(\d+)\.(jpg|jpeg|webp|png)(?=$|\?)/i, (_, _n, ext) => '/' + CONFIG.screenshotIndex + '.' + ext);
 }
 
 function parseDuration(text) {
@@ -75,7 +83,7 @@ function cardOf(link) {
   const srcset = String(source?.getAttribute('srcset') || '');
   // srcset 可能是 "url1 320w, url2 640w"，取最后一个（通常最大）。
   const srcsetUrl = srcset ? srcset.split(',').map(part => part.trim().split(/\s+/)[0]).filter(Boolean).pop() : '';
-  const cover = imageUrl(direct || srcsetUrl, url.href);
+  const cover = screenshotUrl(imageUrl(direct || srcsetUrl, url.href));
   const title = String(link.getAttribute('title') || img?.getAttribute('alt') || Park.html.text(link)).trim();
   if (!cover || !title) return null;
   const duration = parseDuration(Park.html.text(scope.querySelector('.duration, .time, .video-duration')));
@@ -165,13 +173,26 @@ Park.register({
 
   async page(path) {
     // 部分 KVS 站点对未知路径返回 404 但仍渲染完整列表，404 也读正文。
-    const response = await this.http.get(BASE + path, {timeout: 30000, allowStatus: [404]});
-    this.http.ensureOk(response, [404]);
-    return response.body;
+    // 少数站点 TLS 握手偶发断开，原地重试 4 次。
+    let lastError;
+    for (let attempt = 0; attempt < 5; attempt += 1) {
+      try {
+        const response = await this.http.get(BASE + path, {timeout: 30000, allowStatus: [404]});
+        this.http.ensureOk(response, [404]);
+        return response.body;
+      } catch (error) {
+        lastError = error;
+        if (attempt === 4) throw error;
+      }
+    }
+    throw lastError;
   },
   async listing(path, page) {
     const html = await this.page(path + (page > 1 ? page + '/' : ''));
-    return {items: parseList(html), page, hasNext: hasNext(html, page)};
+    const items = parseList(html);
+    const next = hasNext(html, page)
+      || (CONFIG.nextByCount && items.length >= (CONFIG.perPage || 20));
+    return {items, page, hasNext: next};
   },
   async feed(key, req) {
     const feed = CONFIG.feeds.find(item => item.key === key);
@@ -208,13 +229,13 @@ Park.register({
     if (!title) throw Park.error('PARSE', '视频页面解析失败');
     let cover = imageUrl(doc.querySelector('meta[property="og:image"]')?.getAttribute('content')
       || doc.querySelector('video[poster]')?.getAttribute('poster'), url);
-    // 部分站点的 og:image 是小尺寸占位图（几百字节），此时改用列表里的截图。
-    if (cover) {
-      const page0 = await this.thumbnailOf(path);
-      if (page0) {
-        const size = await this.contentLength(cover);
-        if (size > 0 && size < 2000) cover = page0;
-      }
+    // 部分站点没有 og:image 或 og:image 是小尺寸占位图，此时改用列表里的截图。
+    const page0 = await this.thumbnailOf(path);
+    if (!cover) {
+      cover = page0;
+    } else if (page0) {
+      const size = await this.contentLength(cover);
+      if (size > 0 && size < 2000) cover = page0;
     }
     const tags = [], seen = new Set();
     for (const a of doc.querySelectorAll('a[href*="/tags/"], a[href*="/categories/"]')) {
@@ -254,7 +275,7 @@ Park.register({
       const source = link.querySelector('picture source[srcset]') || scope.querySelector('picture source[srcset]');
       const srcset = String(source?.getAttribute('srcset') || '');
       const srcsetUrl = srcset ? srcset.split(',').map(p => p.trim().split(/\s+/)[0]).filter(Boolean).pop() : '';
-      return imageUrl(direct || srcsetUrl, url.href);
+      return screenshotUrl(imageUrl(direct || srcsetUrl, url.href));
     }
     return '';
   },

@@ -21,7 +21,11 @@ const PER_PAGE = CONFIG.perPage || 20;
 const FIELDS = 'id,title,link,date,excerpt,content';
 const pageOf = value => Math.max(1, Math.floor(Number(value) || 1));
 // 部分站点的 WAF 要求图片请求也带 Accept，缺了会返回 403。
+// 走图片代理时不带 Referer（代理站会拒绝带 Referer 的请求）。
 const PAGE_HEADERS = {Referer: BASE + '/', Accept: 'image/avif,image/webp,image/*,*/*;q=0.8'};
+const IMAGE_HEADERS = CONFIG.proxyHosts && CONFIG.proxyHosts.length
+  ? {Accept: 'image/avif,image/webp,image/*,*/*;q=0.8'}
+  : PAGE_HEADERS;
 
 function idOf(value) {
   const id = String(value == null ? '' : value);
@@ -31,11 +35,18 @@ function idOf(value) {
 
 // 图片来自站点自身或 CDN，只校验公网 HTTPS。
 // 部分站点正文里写的是 http 图片地址，站点本身支持 https，升级后再校验。
+// 个别图片主机在部分出口不可达时，按站点配置经公共图片代理转发（verify 与真机同样适用）。
 function imageUrl(value, base) {
   try {
     const url = new URL(String(value || '').trim(), base);
     if (url.protocol === 'http:' && !url.port && !url.username && !url.password) url.protocol = 'https:';
     if (url.protocol !== 'https:' || url.port || url.username || url.password) return '';
+    const host = url.hostname.toLowerCase();
+    const proxyHosts = Array.isArray(CONFIG.proxyHosts) ? CONFIG.proxyHosts.map(item => String(item).toLowerCase()) : [];
+    if (proxyHosts.includes(host)) {
+      const proxy = `https://images.weserv.nl/?url=${encodeURIComponent(url.href)}`;
+      return Park.url.parse(proxy, 'https://images.weserv.nl/', [new URL(proxy).hostname])?.href || '';
+    }
     return Park.url.parse(url.href, base, [url.hostname])?.href || '';
   } catch (_) { return ''; }
 }
@@ -58,8 +69,9 @@ function imagesOf(post) {
     // 插入视频播放器时常用一张 splash 占位图，尺寸和真实内容图完全不同，跳过。
     if (/\bclass="[^"]*\b(?:fp-splash|video-splash|splash-image)\b/i.test(tag)) continue;
     let candidate = '';
+    // 属性值可能用单引号或双引号，两种都要认。
     for (const attr of ATTRS) {
-      const found = new RegExp('\\b' + attr + '="([^"]+)"', 'i').exec(tag);
+      const found = new RegExp('\\b' + attr + '=["\']([^"\']+)["\']', 'i').exec(tag);
       if (!found) continue;
       const raw = found[1].trim();
       // srcset 形如 "url1 320w, url2 640w"，取最后一个（通常最大）。
@@ -113,7 +125,8 @@ Park.register({
   domains: CONFIG.domains,
   network: {mode: 'native', vpnHint: true},
   // 部分站点的 WAF 要求图片请求也带 Accept，缺了会返回 403。
-  imageHeaders: PAGE_HEADERS,
+  // 走图片代理时不带 Referer（代理站会拒绝带 Referer 的请求）。
+  imageHeaders: IMAGE_HEADERS,
   idPattern: '^(\\d{1,12})$',
   defaultFeed: 'latest',
   feeds: [{key: 'latest', label: '最新'}],
@@ -192,7 +205,7 @@ Park.register({
     if (!post || String(post.id) !== id) throw Park.error('NOT_FOUND', '作品编号无效');
     const images = imagesOf(post);
     if (!images.length) throw Park.error('UNSUPPORTED', '此作品没有可读的图片');
-    return {pages: images.map(url => ({url, headers: PAGE_HEADERS}))};
+    return {pages: images.map(url => ({url, headers: IMAGE_HEADERS}))};
   },
 });
 })();
