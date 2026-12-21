@@ -33,6 +33,16 @@
       "description": "综合成人视频站（欧美内容）"
     },
     {
+      "key": "ai2048",
+      "name": "2048AI",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "ai2048.js",
+      "description": "中文原创 AI 视频、吃瓜黑料与国产成人站，中国内容"
+    },
+    {
       "key": "allmatureporn",
       "name": "AllMaturePorn",
       "version": "0.0.3",
@@ -73,6 +83,26 @@
       "description": "亚洲成人视频（亚洲内容）"
     },
     {
+      "key": "badnews",
+      "name": "Bad.news",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "badnews.js",
+      "description": "Bad.news 视频内容浏览与搜索。"
+    },
+    {
+      "key": "beachvoyeurclipscom",
+      "name": "Beach Voyeur Clips",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "beachvoyeurclipscom.js",
+      "description": "英文视频站，欧美内容"
+    },
+    {
       "key": "bemyhole",
       "name": "BeMyHole",
       "version": "0.0.4",
@@ -101,6 +131,16 @@
       "category": "adult",
       "file": "bigtitstokyo.js",
       "description": "日本巨乳视频（日本内容）"
+    },
+    {
+      "key": "bilifun",
+      "name": "Bili影院",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "adult",
+      "file": "bilifun.js",
+      "description": "Bili-Fun 视频，支持分页、搜索、HLS 播放和原站播放。"
     },
     {
       "key": "bitchwithdick",
@@ -193,6 +233,16 @@
       "description": "Cosplay 成人视频（欧美内容）"
     },
     {
+      "key": "cospie",
+      "name": "Cospie",
+      "version": "0.0.1",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "adult",
+      "file": "cospie.js",
+      "description": "亚洲 Coser 与素人视频，原生 MP4 播放"
+    },
+    {
       "key": "darkway",
       "name": "DarkWay",
       "version": "0.0.3",
@@ -221,6 +271,16 @@
       "category": "adult",
       "file": "ebony8.js",
       "description": "黑人成人视频（欧美内容）"
+    },
+    {
+      "key": "empflix",
+      "name": "EMPFlix",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "empflix.js",
+      "description": "综合成人视频，支持精选、最新、评分、分类与搜索（欧美内容）"
     },
     {
       "key": "eropornx",
@@ -473,6 +533,46 @@
       "description": "偷拍成人视频（欧美内容）"
     },
     {
+      "key": "mc155api",
+      "name": "155资源",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "adult",
+      "file": "mc155api.js",
+      "description": "155资源综合成人视频，支持最新与搜索"
+    },
+    {
+      "key": "mc91md",
+      "name": "91麻豆",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "adult",
+      "file": "mc91md.js",
+      "description": "91麻豆国产成人视频，支持最新与搜索"
+    },
+    {
+      "key": "mcdadizy1",
+      "name": "大地资源",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "adult",
+      "file": "mcdadizy1.js",
+      "description": "大地资源综合成人视频，支持最新与搜索"
+    },
+    {
+      "key": "mclajiaozy",
+      "name": "辣椒资源",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "adult",
+      "file": "mclajiaozy.js",
+      "description": "辣椒资源综合成人视频，支持最新与搜索"
+    },
+    {
       "key": "milfporn8",
       "name": "MilfPorn8",
       "version": "0.0.3",
@@ -613,6 +713,16 @@
       "description": "英国成人视频（英国内容）"
     },
     {
+      "key": "pornddcom",
+      "name": "PornDD",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "pornddcom.js",
+      "description": "英文视频站，欧美内容"
+    },
+    {
       "key": "porneff",
       "name": "Porneff",
       "version": "0.0.3",
@@ -651,6 +761,26 @@
       "category": "adult",
       "file": "porno24.js",
       "description": "德国素人成人视频（德国内容）"
+    },
+    {
+      "key": "porntncom",
+      "name": "PornTN",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "porntncom.js",
+      "description": "英文视频站，欧美内容"
+    },
+    {
+      "key": "porntv",
+      "name": "PornTV",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "porntv.js",
+      "description": "PornTV 视频浏览、搜索与原站播放。"
     },
     {
       "key": "pornxpert",
@@ -733,6 +863,16 @@
       "description": "裸体内容合集（欧美内容）"
     },
     {
+      "key": "sheeshfanscom",
+      "name": "SheeshFans",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "sheeshfanscom.js",
+      "description": "英文视频站，欧美内容"
+    },
+    {
       "key": "shemale6",
       "name": "Shemale6",
       "version": "0.0.4",
@@ -743,6 +883,16 @@
       "description": "跨性别 OnlyFans 视频（欧美内容）"
     },
     {
+      "key": "shooshtimecom",
+      "name": "Shoosh",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "adult",
+      "file": "shooshtimecom.js",
+      "description": "综合成人视频，支持最新、热门与搜索"
+    },
+    {
       "key": "spanked",
       "name": "Spanked",
       "version": "0.0.3",
@@ -751,6 +901,16 @@
       "category": "adult",
       "file": "spanked.js",
       "description": "打屁股恋物视频（欧美内容）"
+    },
+    {
+      "key": "stepsonporncom",
+      "name": "Stepson Porn",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "stepsonporncom.js",
+      "description": "英文视频站，欧美内容"
     },
     {
       "key": "stouteschatten",
@@ -833,6 +993,16 @@
       "description": "欧美巨乳视频（欧美内容）"
     },
     {
+      "key": "thothubvip",
+      "name": "Thothub",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "thothubvip.js",
+      "description": "英文视频站，欧美内容"
+    },
+    {
       "key": "tickle",
       "name": "Tickle",
       "version": "0.0.3",
@@ -841,6 +1011,16 @@
       "category": "adult",
       "file": "tickle.js",
       "description": "挠痒恋物视频（欧美内容）"
+    },
+    {
+      "key": "tnaflix",
+      "name": "TNAFlix",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "tnaflix.js",
+      "description": "综合成人视频，支持精选、最新、评分、分类与搜索（欧美内容）"
     },
     {
       "key": "tokyomotion",
@@ -863,6 +1043,16 @@
       "description": "排泄恋物视频（欧美内容）"
     },
     {
+      "key": "viralxxxporncom",
+      "name": "ViralXXXPorn",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "viralxxxporncom.js",
+      "description": "英文视频站，欧美内容"
+    },
+    {
       "key": "watchporn",
       "name": "WatchPorn",
       "version": "0.0.4",
@@ -881,6 +1071,26 @@
       "category": "adult",
       "file": "whoreshub.js",
       "description": "高清成人视频（欧美内容）"
+    },
+    {
+      "key": "wwwxtvporncom",
+      "name": "XTVPorn",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "wwwxtvporncom.js",
+      "description": "英文视频站，欧美内容"
+    },
+    {
+      "key": "x134",
+      "name": "134X",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "x134.js",
+      "description": "推特成人长视频聚合，支持热门、精选、搜索与多清晰度原生播放"
     },
     {
       "key": "xbondage",
@@ -903,6 +1113,16 @@
       "description": "摔跤与性爱视频（欧美内容）"
     },
     {
+      "key": "xnxx",
+      "name": "XNXX",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xnxx.js",
+      "description": "综合成人视频，支持月度最佳、最多观看与搜索（欧美内容）"
+    },
+    {
       "key": "xozilla",
       "name": "Xozilla",
       "version": "0.0.3",
@@ -911,6 +1131,16 @@
       "category": "adult",
       "file": "xozilla.js",
       "description": "高清成人视频（欧美内容）"
+    },
+    {
+      "key": "xpeecom",
+      "name": "Xpee",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "xpeecom.js",
+      "description": "英文视频站，欧美内容"
     },
     {
       "key": "xshemaletv",
@@ -983,6 +1213,16 @@
       "description": "素人自拍视频（欧美内容）"
     },
     {
+      "key": "zbporn",
+      "name": "ZB Porn",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "file": "zbporn.js",
+      "description": "英文视频站，欧美内容"
+    },
+    {
       "key": "2busty",
       "name": "2Busty",
       "version": "0.0.4",
@@ -1011,6 +1251,36 @@
       "category": "gallery",
       "file": "40somethingxxx.js",
       "description": "成熟女性写真图集（欧美内容）"
+    },
+    {
+      "key": "4khdcom",
+      "name": "4KHD",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "4khdcom.js",
+      "description": "英文图集站，欧美内容"
+    },
+    {
+      "key": "4kupnet",
+      "name": "4KUP 亚洲写真",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "4kupnet.js",
+      "description": "英文图集站，欧美内容"
+    },
+    {
+      "key": "aagfans",
+      "name": "AAG Fans",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "aagfans.js",
+      "description": "英文图集站，欧美内容"
     },
     {
       "key": "adultgamescollector",
@@ -1083,6 +1353,16 @@
       "description": "名人裸照与性爱视频（欧美内容）"
     },
     {
+      "key": "amazonlove",
+      "name": "Love Asian Babes",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "amazonlove.js",
+      "description": "英文图集站，欧美内容"
+    },
+    {
       "key": "anesidoralove",
       "name": "AnesidoraLove",
       "version": "0.0.4",
@@ -1101,6 +1381,26 @@
       "category": "gallery",
       "file": "asiansexiestgirls.js",
       "description": "亚洲女性写真图集（亚洲内容）"
+    },
+    {
+      "key": "asianude4u",
+      "name": "Asianude4u",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "asianude4u.js",
+      "description": "英文图集站，欧美内容"
+    },
+    {
+      "key": "athreascanscom",
+      "name": "Athrea Scans",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "athreascanscom.js",
+      "description": "英文图集站，欧美内容"
     },
     {
       "key": "avbaron",
@@ -1253,6 +1553,16 @@
       "description": "名人裸戏视频与图片（欧美内容）"
     },
     {
+      "key": "ciyuanbaoxiang",
+      "name": "次元宝箱",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "ciyuanbaoxiang.js",
+      "description": "中文图集站，中国内容"
+    },
+    {
       "key": "coroascaseiras",
       "name": "CoroasCaseiras",
       "version": "0.0.4",
@@ -1261,6 +1571,46 @@
       "category": "gallery",
       "file": "coroascaseiras.js",
       "description": "巴西熟女自拍图集（巴西内容）"
+    },
+    {
+      "key": "cosblay",
+      "name": "Cos波蕾",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "cosblay.js",
+      "description": "中文图集站，中国内容"
+    },
+    {
+      "key": "coserslove",
+      "name": "Cosers爱",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "coserslove.js",
+      "description": "Cosers爱 Cosplay 写真图集，支持分页浏览和搜索。"
+    },
+    {
+      "key": "cosmeitu",
+      "name": "COS美图社",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "cosmeitu.js",
+      "description": "中文 cosplay/写真图集，支持最新与搜索"
+    },
+    {
+      "key": "cosplayrule34",
+      "name": "Cosplay Rule34",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "cosplayrule34.js",
+      "description": "英文图集站，欧美内容"
     },
     {
       "key": "cuebicbiz",
@@ -1323,6 +1673,16 @@
       "description": "阿姆斯特丹伴游（荷兰内容）"
     },
     {
+      "key": "dojingnet",
+      "name": "Dojing",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "dojingnet.js",
+      "description": "印尼文图集站，印尼内容"
+    },
+    {
       "key": "duckgay",
       "name": "Duckgay",
       "version": "0.0.4",
@@ -1373,6 +1733,26 @@
       "description": "成人图片与图集（欧美内容）"
     },
     {
+      "key": "erohere",
+      "name": "Erohere",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "erohere.js",
+      "description": "Erohere 公开图集，支持随机推荐、最新列表和搜索。"
+    },
+    {
+      "key": "erome",
+      "name": "Erome",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "erome.js",
+      "description": "Erome 公开相册浏览与搜索。"
+    },
+    {
       "key": "eroticbeauties",
       "name": "EroticBeauties",
       "version": "0.0.4",
@@ -1401,6 +1781,16 @@
       "category": "gallery",
       "file": "eurosexygirls.js",
       "description": "欧洲女性写真图集（欧洲内容）"
+    },
+    {
+      "key": "everia",
+      "name": "Everia",
+      "version": "0.0.1",
+      "minAppVersion": "0.9.2",
+      "type": "comic",
+      "category": "gallery",
+      "file": "everia.js",
+      "description": "Everia Club 写真图集，支持最新、Cosplay、日韩中等分类与搜索"
     },
     {
       "key": "exoticethiopia",
@@ -1453,6 +1843,16 @@
       "description": "成人图集站（欧美内容）"
     },
     {
+      "key": "fapello",
+      "name": "Fapello",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "fapello.js",
+      "description": "Fapello 公开图集浏览与搜索。"
+    },
+    {
       "key": "fapelloleaks",
       "name": "Fapelloleaks",
       "version": "0.0.4",
@@ -1463,6 +1863,16 @@
       "description": "成人泄露图集（欧美内容）"
     },
     {
+      "key": "femjoyhunter",
+      "name": "Femjoy Hunter",
+      "version": "0.0.4",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "femjoyhunter.js",
+      "description": "欧美写真图集，最新与热门"
+    },
+    {
       "key": "findvrporn",
       "name": "Findvrporn",
       "version": "0.0.4",
@@ -1471,6 +1881,26 @@
       "category": "gallery",
       "file": "findvrporn.js",
       "description": "VR 成人站评测与排行（欧美内容）"
+    },
+    {
+      "key": "fuligirl",
+      "name": "福利姬美图",
+      "version": "0.0.2",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "fuligirl.js",
+      "description": "亚洲福利姬写真套图，最新优先"
+    },
+    {
+      "key": "galleryepic",
+      "name": "Gallery Epic",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "galleryepic.js",
+      "description": "英文图集站，欧美内容"
     },
     {
       "key": "gaybf",
@@ -1543,6 +1973,26 @@
       "description": "女神题材成人内容（欧美内容）"
     },
     {
+      "key": "hentai20io",
+      "name": "Hentai20.io",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "hentai20io.js",
+      "description": "英文图集站，欧美内容"
+    },
+    {
+      "key": "hentaicosplay",
+      "name": "Hentai Cosplay",
+      "version": "0.0.3",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "hentaicosplay.js",
+      "description": "Coser 写真图集与视频，支持最新图集、最新视频、关键词与标签筛选"
+    },
+    {
       "key": "hotcartoon",
       "name": "HotCartoon",
       "version": "0.0.4",
@@ -1551,6 +2001,26 @@
       "category": "gallery",
       "file": "hotcartoon.js",
       "description": "卡通成人视频（欧美内容）"
+    },
+    {
+      "key": "hotgirl",
+      "name": "HotGirl.asia",
+      "version": "0.0.6",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "hotgirl.js",
+      "description": "亚洲写真与 Coser 图集，日本/中国/韩国/Cosplay/秀人分类，七万多篇"
+    },
+    {
+      "key": "imgcup",
+      "name": "ImgCup",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "imgcup.js",
+      "description": "英文图集站，欧美内容"
     },
     {
       "key": "interracialfuckfan",
@@ -1603,6 +2073,26 @@
       "description": "日本 JAV 猎奇题材（日本内容）"
     },
     {
+      "key": "jjcos",
+      "name": "JJCOS",
+      "version": "0.0.2",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "jjcos.js",
+      "description": "日本写真与 Coser 图集，最新优先"
+    },
+    {
+      "key": "jrants",
+      "name": "青年美圖",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "jrants.js",
+      "description": "中文图集站，中国内容"
+    },
+    {
       "key": "kanonitv",
       "name": "KanonITV",
       "version": "0.0.4",
@@ -1613,6 +2103,26 @@
       "description": "名人照片站（欧美内容）"
     },
     {
+      "key": "kiutaku",
+      "name": "Kiutaku",
+      "version": "0.0.2",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "kiutaku.js",
+      "description": "Coser 图集，最新一览（站点只有首页列表，没有分类和搜索）"
+    },
+    {
+      "key": "komikpoicom",
+      "name": "Komikpoi",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "komikpoicom.js",
+      "description": "印尼文图集站，印尼内容"
+    },
+    {
       "key": "latinsexygirls",
       "name": "LatinSexyGirls",
       "version": "0.0.4",
@@ -1621,6 +2131,16 @@
       "category": "gallery",
       "file": "latinsexygirls.js",
       "description": "拉美女性写真图集（拉美内容）"
+    },
+    {
+      "key": "mangaboostcom",
+      "name": "Manga Boost",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "mangaboostcom.js",
+      "description": "英文图集站，欧美内容"
     },
     {
       "key": "mencelebrities",
@@ -1661,6 +2181,16 @@
       "category": "gallery",
       "file": "mistressadvisor.js",
       "description": "意大利女支配者目录（意大利内容）"
+    },
+    {
+      "key": "mmrgb",
+      "name": "MMRGB 魅色",
+      "version": "0.0.3",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "mmrgb.js",
+      "description": "Discuz 论坛图集，含秀人网、美媛馆、波萝社、魅妍社等版块（论坛搜索做不了）"
     },
     {
       "key": "mradultaffiliate",
@@ -1833,6 +2363,16 @@
       "minAppVersion": "0.13.6"
     },
     {
+      "key": "nvpusa",
+      "name": "女菩萨",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nvpusa.js",
+      "description": "X 博主精选画廊，支持热门排行、粉丝榜与全站搜索"
+    },
+    {
       "key": "onlyteasefan",
       "name": "OnlyTeaseFan",
       "version": "0.0.4",
@@ -1841,6 +2381,16 @@
       "category": "gallery",
       "file": "onlyteasefan.js",
       "description": "OnlyTease 系列图集（欧美内容）"
+    },
+    {
+      "key": "ososedki",
+      "name": "Ososedki",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "ososedki.js",
+      "description": "英文图集站，欧美内容"
     },
     {
       "key": "pandalovesporn",
@@ -2013,6 +2563,36 @@
       "description": "实体娃娃商店（欧美内容）"
     },
     {
+      "key": "shenshi",
+      "name": "91绅士",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "shenshi.js",
+      "description": "91绅士图集浏览与搜索。"
+    },
+    {
+      "key": "sixteenk",
+      "name": "16K",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "sixteenk.js",
+      "description": "中文图集站，中国内容"
+    },
+    {
+      "key": "sixteenknote",
+      "name": "16K 梗图库",
+      "version": "0.0.2",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "sixteenknote.js",
+      "description": "图片资源站，首页瀑布流（站点只有番号搜索，无文字搜索）"
+    },
+    {
       "key": "sukabugil",
       "name": "Sukabugil",
       "version": "0.0.4",
@@ -2123,6 +2703,16 @@
       "description": "恋足与捆绑视频（欧美内容）"
     },
     {
+      "key": "tokar",
+      "name": "Tokar",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "tokar.js",
+      "description": "Tokar 图集浏览与搜索。"
+    },
+    {
       "key": "tokimekis",
       "name": "TokimekiS",
       "version": "0.0.4",
@@ -2141,6 +2731,16 @@
       "category": "gallery",
       "file": "topaigirlfriend.js",
       "description": "AI 女友应用评测（欧美内容）"
+    },
+    {
+      "key": "tutu91",
+      "name": "91图图",
+      "version": "0.0.2",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "tutu91.js",
+      "description": "亚洲模特与写真套图，在线看图，最新优先"
     },
     {
       "key": "usasexygirls",
@@ -2223,6 +2823,16 @@
       "description": "巴西裸照图集（巴西内容）"
     },
     {
+      "key": "xxcosplay",
+      "name": "XXCosplay",
+      "version": "0.0.2",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "file": "xxcosplay.js",
+      "description": "Cosplay 写真图集，最新优先"
+    },
+    {
       "key": "xxxbios",
       "name": "XXXBios",
       "version": "0.0.4",
@@ -2231,6 +2841,36 @@
       "category": "gallery",
       "file": "xxxbios.js",
       "description": "色情明星资料与排行（欧美内容）"
+    },
+    {
+      "key": "zhuenci",
+      "name": "追次元",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "zhuenci.js",
+      "description": "中文图集站，中国内容"
+    },
+    {
+      "key": "3dhentaixxx",
+      "name": "3D Hentai",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "3dhentaixxx.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "acfan",
+      "name": "ACFAN",
+      "version": "0.0.8",
+      "minAppVersion": "0.9.2",
+      "type": "comic",
+      "category": "doujin",
+      "file": "acfan.js",
+      "description": "ACFAN 禁漫漫画，支持最新、连载/完结分类与搜索"
     },
     {
       "key": "aihentai",
@@ -2243,6 +2883,76 @@
       "description": "AI 成人动漫与工具目录（欧美内容）"
     },
     {
+      "key": "allporncomicio",
+      "name": "Allporncomic",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "allporncomicio.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "apollcomicses",
+      "name": "Apoll Comics",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "apollcomicses.js",
+      "description": "西文漫画站，西语内容"
+    },
+    {
+      "key": "arabmanhwacom",
+      "name": "Arab Manhwa",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "arabmanhwacom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "archiviumbarcom",
+      "name": "BarManga",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "archiviumbarcom.js",
+      "description": "西文漫画站，西语内容"
+    },
+    {
+      "key": "arenascansorg",
+      "name": "Arena Scans",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "arenascansorg.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "astralmangafr",
+      "name": "Astral Manga",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "astralmangafr.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "asuratoonsinfo",
+      "name": "Asuratoons",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "asuratoonsinfo.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
       "key": "azporncomics",
       "name": "Azporncomics",
       "version": "0.0.4",
@@ -2253,6 +2963,26 @@
       "description": "成人漫画与卡通色情（欧美内容）"
     },
     {
+      "key": "cartoonpornto",
+      "name": "Cartoon Porn",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "cartoonpornto.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "comicunet",
+      "name": "Comicu",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "comicunet.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
       "key": "comixsites",
       "name": "ComixSites",
       "version": "0.0.4",
@@ -2261,6 +2991,46 @@
       "category": "doujin",
       "file": "comixsites.js",
       "description": "成人漫画目录（欧美内容）"
+    },
+    {
+      "key": "dokimoricom",
+      "name": "DokiMori",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "dokimoricom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "dragontranslationorg",
+      "name": "Dragon Translation",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "dragontranslationorg.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "dumangacom",
+      "name": "Du-manga",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "dumangacom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "erisscans",
+      "name": "Eris Scans",
+      "version": "0.0.1",
+      "minAppVersion": "0.9.2",
+      "type": "comic",
+      "category": "doujin",
+      "file": "erisscans.js",
+      "description": "Eris Scans 英文韩漫与漫画，支持最近更新、全部作品与搜索"
     },
     {
       "key": "femdommanga",
@@ -2283,6 +3053,56 @@
       "description": "3D 成人漫画与欧美色情漫画（欧美内容）"
     },
     {
+      "key": "gameossip",
+      "name": "Gameossip",
+      "version": "0.0.2",
+      "minAppVersion": "0.1.0",
+      "type": "comic",
+      "category": "doujin",
+      "file": "gameossip.js",
+      "description": "ComiXHub 漫画浏览、搜索、章节与分页图片阅读。"
+    },
+    {
+      "key": "goodtoon015com",
+      "name": "GoodToon",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "goodtoon015com.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "hdporncomicnet",
+      "name": "HD Porn Comic",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hdporncomicnet.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "hentai1io",
+      "name": "Hentai1",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentai1io.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "hentai20lol",
+      "name": "Hentai20",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentai20lol.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
       "key": "hentai4free",
       "name": "Hentai4Free",
       "category": "doujin",
@@ -2291,6 +3111,16 @@
       "description": "免费成人漫画与同人志（欧美内容）",
       "version": "0.0.4",
       "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "hentaiclub",
+      "name": "绅士会所",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaiclub.js",
+      "description": "中文漫画站，中国内容"
     },
     {
       "key": "hentaiera",
@@ -2313,6 +3143,16 @@
       "description": "英文同人本与成人漫画图集（欧美内容）"
     },
     {
+      "key": "hentaihighcom",
+      "name": "HentaiHigh",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaihighcom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
       "key": "hentaihousext",
       "name": "HentaiHouseXT",
       "version": "0.0.4",
@@ -2331,6 +3171,26 @@
       "category": "doujin",
       "file": "hentaii.js",
       "description": "成人漫画与动画（巴西内容）"
+    },
+    {
+      "key": "hentailorcom",
+      "name": "HentaiLor",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentailorcom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "hentaioriginescom",
+      "name": "Hentai Origines",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaioriginescom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
     },
     {
       "key": "hentaipornobr",
@@ -2353,6 +3213,336 @@
       "description": "意大利语成人漫画（意大利内容）"
     },
     {
+      "key": "hentaiscanscom",
+      "name": "HentaiScans",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaiscanscom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "hentaiscantradorg",
+      "name": "Hentai-Scantrad",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaiscantradorg.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "hentaitecaonline",
+      "name": "Hentai Teca",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaitecaonline.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "hentaiwebtooncom",
+      "name": "Hentai Webtoon",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaiwebtooncom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "hentaixcomiccom",
+      "name": "HentaiXComic",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaixcomiccom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "hentaixyuricom",
+      "name": "HentaiXYuri",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hentaixyuricom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "hindimanhwacom",
+      "name": "HindiManhwa",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hindimanhwacom.js",
+      "description": "印地文漫画站，印度内容"
+    },
+    {
+      "key": "hitomi",
+      "name": "Hitomi",
+      "version": "0.0.2",
+      "minAppVersion": "0.9.2",
+      "type": "comic",
+      "category": "doujin",
+      "file": "hitomi.js",
+      "description": "Hitomi.la 同人志与图集，支持最新、今日/本周/本月热门与搜索"
+    },
+    {
+      "key": "jellycomicsonline",
+      "name": "Jelly Comics",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "jellycomicsonline.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "kanzenininfo",
+      "name": "kanzenin",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "kanzenininfo.js",
+      "description": "印尼文漫画站，印尼内容"
+    },
+    {
+      "key": "ksgroupscanscom",
+      "name": "HOME SITE KS Scans",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "ksgroupscanscom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "lofimangacom",
+      "name": "Lofi Manga",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "lofimangacom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "madaradexorg",
+      "name": "MadaraDex",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "madaradexorg.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "manga168xcom",
+      "name": "Manga168",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manga168xcom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "manga18fxcom",
+      "name": "Manga18fx",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manga18fxcom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "manga18me",
+      "name": "Manga18.me",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manga18me.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "manga18xnet",
+      "name": "Manga18x",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manga18xnet.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "mangacrazynet",
+      "name": "MangaCrazy",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "mangacrazynet.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "mangadasscom",
+      "name": "MangaDass",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "mangadasscom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "mangadistrictcom",
+      "name": "Manga District",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "mangadistrictcom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "mangaforfreecom",
+      "name": "MangaForFree",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "mangaforfreecom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "mangafreeinfo",
+      "name": "MANGAFREE",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "mangafreeinfo.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "mangaramacomua",
+      "name": "Mangarama",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "mangaramacomua.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "mangasususpace",
+      "name": "MangaSusu",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "mangasususpace.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "manhwa18dashcom",
+      "name": "Manhwa18Dash",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manhwa18dashcom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "manhwa18fun",
+      "name": "Manhwa18",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manhwa18fun.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "manhwa18txcom",
+      "name": "Manhwa18TX",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manhwa18txcom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "manhwabuddycom",
+      "name": "ManhwaBuddy",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manhwabuddycom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "manhwaddictcom",
+      "name": "Manhwaddict",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manhwaddictcom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "manhwahubto",
+      "name": "ManhwaHub",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manhwahubto.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "manhwalatinoorg",
+      "name": "Manhwa Latino",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manhwalatinoorg.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "manhwaonlineorg",
+      "name": "ManhwaOnline",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "manhwaonlineorg.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "mhua5com",
+      "name": "漫画屋",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "mhua5com.js",
+      "description": "漫画屋 中文漫画（HTML 解析 + 章节图直链）"
+    },
+    {
       "key": "multporn",
       "name": "Multporn",
       "version": "0.0.2",
@@ -2361,6 +3551,66 @@
       "category": "doujin",
       "file": "multporn.js",
       "description": "成人漫画、同人志与视频（欧美内容）"
+    },
+    {
+      "key": "myreadingcomiccom",
+      "name": "MyReadingComic.com",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "myreadingcomiccom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "okdoujinxcom",
+      "name": "OK DoujinX",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "okdoujinxcom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "porncomicsto",
+      "name": "Porn Comics",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "porncomicsto.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "pornhwazcom",
+      "name": "Pornhwaz",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "pornhwazcom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "pornmanhuacom",
+      "name": "Porn Manhua",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "pornmanhuacom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "pornmanhwacom",
+      "name": "Porn-Manhwa",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "pornmanhwacom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
     },
     {
       "key": "quadrinhosdesexo",
@@ -2373,6 +3623,26 @@
       "description": "巴西成人漫画（巴西内容）"
     },
     {
+      "key": "rawdexnet",
+      "name": "RawDEX",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "rawdexnet.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "readmanga18com",
+      "name": "ReadManga18",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "readmanga18com.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
       "key": "reycomix",
       "name": "ReyComix",
       "version": "0.0.4",
@@ -2381,6 +3651,86 @@
       "category": "doujin",
       "file": "reycomix.js",
       "description": "西班牙语成人漫画（西班牙语内容）"
+    },
+    {
+      "key": "ruahapchanhday2com",
+      "name": "Ruahap Chanh Day",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "ruahapchanhday2com.js",
+      "description": "越南文漫画站，越南内容"
+    },
+    {
+      "key": "rubycomicsnet",
+      "name": "Ruby Comics",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "rubycomicsnet.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "shirodoujincom",
+      "name": "ShiroDoujin",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "shirodoujincom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "tankouhentaicom",
+      "name": "Tankou Hentai",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "tankouhentaicom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "tiamanhwacom",
+      "name": "Tia Manhwa",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "tiamanhwacom.js",
+      "description": "英文漫画站，欧美内容"
+    },
+    {
+      "key": "tooncrazecom",
+      "name": "ToonCraze",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "tooncrazecom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "toonizycom",
+      "name": "Toonizy",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "toonizycom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "topcomicpornocom",
+      "name": "TopComicPorno",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "topcomicpornocom.js",
+      "description": "在线漫画，支持最新、热门与搜索"
     },
     {
       "key": "tophentaicomics",
@@ -2393,6 +3743,36 @@
       "description": "成人漫画合集（欧美内容）"
     },
     {
+      "key": "voratoonco",
+      "name": "VoraToon",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "voratoonco.js",
+      "description": "在线漫画，支持最新、热门与搜索"
+    },
+    {
+      "key": "eighteen_av",
+      "name": "18AV",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "jav",
+      "file": "eighteen_av.js",
+      "description": "繁中AV目录，中文字幕、无码、素人与里番；播放走应用内网页"
+    },
+    {
+      "key": "jablevip",
+      "name": "Jable",
+      "version": "0.0.1",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "jav",
+      "file": "jablevip.js",
+      "description": "Jable 成人影片，支持最新、热门与搜索"
+    },
+    {
       "key": "javdb",
       "name": "JavDB",
       "version": "0.0.3",
@@ -2401,6 +3781,26 @@
       "category": "jav",
       "file": "javdb.js",
       "description": "日本 JAV 数据库与样本图集（日本内容）"
+    },
+    {
+      "key": "javfc2",
+      "name": "JAVFC2",
+      "version": "0.0.6",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "jav",
+      "file": "javfc2.js",
+      "description": "JAV FC2 视频，最新与排行，原生 HLS 播放"
+    },
+    {
+      "key": "javgg",
+      "name": "JAVGG",
+      "version": "0.0.5",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "jav",
+      "file": "javgg.js",
+      "description": "JAV 视频，最新优先，支持关键词搜索；三条播放线路经外壳页加载"
     },
     {
       "key": "javhdtv",
@@ -2413,6 +3813,26 @@
       "description": "中文字幕日本 AV 在线站（日本内容）"
     },
     {
+      "key": "javmovcom",
+      "name": "JAVMOV",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "jav",
+      "file": "javmovcom.js",
+      "description": "日文视频站，日本内容"
+    },
+    {
+      "key": "jiuse100",
+      "name": "九色视频 100",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "jav",
+      "file": "jiuse100.js",
+      "description": "九色视频 100 综合成人视频，支持最新与搜索"
+    },
+    {
       "key": "kissjav",
       "name": "KissJAV",
       "version": "0.0.4",
@@ -2421,6 +3841,26 @@
       "category": "jav",
       "file": "kissjav.js",
       "description": "韩日成人视频（韩国/日本内容）"
+    },
+    {
+      "key": "pornavhd",
+      "name": "PornAVHD",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "jav",
+      "file": "pornavhd.js",
+      "description": "PornAVHD 视频浏览与原站播放。"
+    },
+    {
+      "key": "vlxx",
+      "name": "VLXX",
+      "version": "0.1.7",
+      "minAppVersion": "0.15.0",
+      "type": "video",
+      "category": "jav",
+      "file": "vlxx.js",
+      "description": "Danh sách và thông tin video VLXX"
     },
     {
       "key": "camstreams",
@@ -2461,6 +3901,76 @@
       "category": "recording",
       "file": "gay4cam.js",
       "description": "男同摄像头录播（欧美内容）"
+    },
+    {
+      "key": "jinricp",
+      "name": "JinriCP",
+      "version": "0.0.2",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "file": "jinricp.js",
+      "description": "JinriCP 录播目录，按文件夹选集读取 m3u8。"
+    },
+    {
+      "key": "kbj",
+      "name": "KBJ.im",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "file": "kbj.js",
+      "description": "KBJ.im 韩国主播录播。"
+    },
+    {
+      "key": "kbjfree",
+      "name": "KBJFree",
+      "version": "0.0.2",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "recording",
+      "file": "kbjfree.js",
+      "description": "KBJFree 韩国 BJ 直播录像，支持最新、热门、分类与搜索（正片需会员，请在原站播放）"
+    },
+    {
+      "key": "koreanbj_org",
+      "name": "KoreanBJ",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "file": "koreanbj_org.js",
+      "description": "KoreanBJ.org 主播录播，使用 WordPress 公开接口浏览和搜索。"
+    },
+    {
+      "key": "sexbjcam",
+      "name": "sexbjcam",
+      "version": "0.0.2",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "recording",
+      "file": "sexbjcam.js",
+      "description": "sexbjcam 韩国 BJ 与网红摄像头录像，支持最新、分类、搜索与站内播放"
+    },
+    {
+      "key": "sexkbj",
+      "name": "SexKBJ",
+      "version": "0.0.2",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "recording",
+      "file": "sexkbj.js",
+      "description": "SexKBJ 韩国 BJ 摄像头录像，支持最新、分类、搜索与站内播放"
+    },
+    {
+      "key": "thebjav",
+      "name": "thebjav",
+      "version": "0.0.2",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "recording",
+      "file": "thebjav.js",
+      "description": "thebjav 韩国 BJ 直播录像，支持最新、分类、搜索与站内播放"
     },
     {
       "key": "xhomealone",
@@ -2523,6 +4033,26 @@
       "description": "中文 Galgame，Windows、Android、ONS 与 KRKR 分区（中国内容）"
     },
     {
+      "key": "asmroger",
+      "name": "ASMROGER",
+      "version": "0.0.5",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "asmr",
+      "file": "asmroger.js",
+      "description": "R18 ASMR 音声与真人类影像，支持分类浏览、关键词搜索与多线路播放"
+    },
+    {
+      "key": "asmrone",
+      "name": "ASMR Online",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "voice",
+      "category": "asmr",
+      "file": "asmrone.js",
+      "description": "中文界面的同人音声库，热门、最新、高分与目录播放（日本内容）"
+    },
+    {
       "key": "japaneseasmr",
       "name": "Japanese ASMR",
       "version": "0.0.1",
@@ -2543,44 +4073,134 @@
       "description": "中文小说，支持排行、最新、搜索和分章阅读（中国内容）"
     },
     {
-      "key": "asmrone",
-      "name": "ASMR Online",
-      "version": "0.0.1",
-      "minAppVersion": "0.13.6",
-      "type": "voice",
-      "category": "asmr",
-      "file": "asmrone.js",
-      "description": "中文界面的同人音声库，热门、最新、高分与目录播放（日本内容）"
+      "key": "biqu100",
+      "name": "笔趣100",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "novel",
+      "category": "novel",
+      "file": "biqu100.js",
+      "description": "中文小说站，支持最新、搜索与正文阅读"
     },
     {
-      "key": "xnxx",
-      "name": "XNXX",
+      "key": "avbebeorg",
+      "name": "avbebe.org",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "anime",
+      "file": "avbebeorg.js",
+      "description": "avbebe.org 中文里番视频，支持最新与搜索"
+    },
+    {
+      "key": "cartoonpornpro",
+      "name": "Cartoon Porn",
       "version": "0.0.1",
       "minAppVersion": "0.13.6",
       "type": "video",
-      "category": "adult",
-      "file": "xnxx.js",
-      "description": "综合成人视频，支持月度最佳、最多观看与搜索（欧美内容）"
+      "category": "anime",
+      "file": "cartoonpornpro.js",
+      "description": "英文视频站，欧美内容"
     },
     {
-      "key": "tnaflix",
-      "name": "TNAFlix",
-      "version": "0.0.1",
-      "minAppVersion": "0.13.6",
+      "key": "hentaihavenclub",
+      "name": "Hentai Haven",
+      "version": "0.2.0",
+      "minAppVersion": "0.15.6",
       "type": "video",
-      "category": "adult",
-      "file": "tnaflix.js",
-      "description": "综合成人视频，支持精选、最新、评分、分类与搜索（欧美内容）"
+      "category": "anime",
+      "file": "hentaihavenclub.js",
+      "description": "里番视频，支持最新、热门与搜索"
     },
     {
-      "key": "empflix",
-      "name": "EMPFlix",
+      "key": "hentaiz2",
+      "name": "HentaiZ",
+      "version": "0.1.18",
+      "minAppVersion": "0.15.0",
+      "type": "video",
+      "category": "anime",
+      "file": "hentaiz2.js",
+      "description": "Hoạt hình 2D/3D: danh sách và thông tin phim"
+    },
+    {
+      "key": "hstream",
+      "name": "HStream",
       "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "anime",
+      "file": "hstream.js",
+      "description": "HStream 里番视频，支持搜索和原站播放。"
+    },
+    {
+      "key": "cosxive",
+      "name": "CosXive",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "cosxive.js",
+      "description": "CosXive 公开 Cosplay 短视频排行、趋势与新着。"
+    },
+    {
+      "key": "erorank",
+      "name": "EroRank",
+      "version": "0.0.2",
       "minAppVersion": "0.13.6",
       "type": "video",
-      "category": "adult",
-      "file": "empflix.js",
-      "description": "综合成人视频，支持精选、最新、评分、分类与搜索（欧美内容）"
+      "category": "shortvideo",
+      "file": "erorank.js",
+      "description": "Twitter 短视频排行榜（日本内容），支持日榜、周榜、月榜与原生 MP4 播放"
+    },
+    {
+      "key": "twitthub",
+      "name": "TwitHub",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "twitthub.js",
+      "description": "TwitHub 公开 Twitter 短视频，支持分页、搜索和短时播放线路。"
+    },
+    {
+      "key": "twixive",
+      "name": "Twixive",
+      "version": "0.0.1",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "twixive.js",
+      "description": "Twixive 公开 Twitter 短视频排行、趋势与新着。"
+    },
+    {
+      "key": "xiaohuangniao",
+      "name": "小黄鸟",
+      "version": "0.0.2",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "xiaohuangniao.js",
+      "description": "小黄鸟公开 Twitter 短视频，支持热门、最新和关键词搜索。"
+    },
+    {
+      "key": "xidofoo",
+      "name": "x豆视频",
+      "version": "0.0.3",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "xidofoo.js",
+      "description": "Reddit 竖屏短视频，最新/热门/上升与多个频道，原生 MP4 播放"
+    },
+    {
+      "key": "heiliao_jnvglmyp",
+      "name": "黑料网 (jnvglmyp)",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "type": "article",
+      "category": "feed",
+      "file": "heiliao_jnvglmyp.js",
+      "description": "黑料网 jnvglmyp.cc 独立镜像线路，支持分类、标签、搜索、加密图解码与视频"
     }
   ]
 }
