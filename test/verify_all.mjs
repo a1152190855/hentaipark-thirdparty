@@ -32,7 +32,7 @@ async function verify(key) {
     if (!page1.items.length) return { key, ok: false, steps };
 
     if (page1.hasNext) {
-      const page2 = await call('feed', m.defaultFeed, { page: 2, options: {} });
+      const page2 = await call('feed', m.defaultFeed, { page: 2, cursor: page1.cursor, options: {} });
       const overlap = page2.items.filter(i => page1.items.some(f => f.id === i.id)).length;
       const identical = overlap === page2.items.length && overlap === page1.items.length;
       record('page2', page2.items.length > 0 && !identical, `${page2.items.length} 条 重复=${overlap}`);

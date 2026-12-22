@@ -6,7 +6,7 @@
  *   /search/images/ 翻页在 /search/page/N/，图集在 /image/<slug>/page/N/，视频列表在 /search-video/page/N/，
  *   位置各不相同，只有跟着页面上的链接走才可靠。
  * - 图集图片在 #detail_list，一页最多 100 张，长图集要跟着分页器取完。
- * - 视频帖用 <video><source src=...m3u8>，媒体在 videos-uploader.com，靠 media.domains 放行。
+ * - 视频帖用 <video><source src=...m3u8>，媒体在 videos-uploader.com，按会话授权放行。
  */
 (function () {
   'use strict';
@@ -16,7 +16,6 @@
   const DOMAINS = ['hentai-cosplay-xxx.com'];
   const REFERER = ORIGIN + '/';
   const SEARCH_URL = ORIGIN + '/default/images/process-search/';
-  const MEDIA_DOMAINS = ['videos-uploader.com'];
   const MAX_WALK = 12;          // 没有游标时最多顺延翻几页
   const MAX_CHAPTER_PAGES = 40; // 单本图集最多取几页
   const SLUG = '[A-Za-z0-9_-]{1,255}';
@@ -322,7 +321,7 @@
   Park.register({
     key: 'hentaicosplay',
     name: 'Hentai Cosplay',
-    version: '0.0.4',
+    version: '0.0.5',
     minAppVersion: '0.14.0',
     type: 'comic',
     category: 'gallery',
@@ -332,7 +331,7 @@
     homepage: ORIGIN,
     domains: DOMAINS,
     network: { mode: 'auto' },
-    media: { mode: 'browser', origin: ORIGIN, domains: MEDIA_DOMAINS },
+    media: { mode: 'browser', scope: 'session', origin: ORIGIN },
     imageHeaders: { Referer: REFERER },
     browseLayout: 'grid',
     defaultFeed: 'newImages',

@@ -1,171 +1,132 @@
-const xhnCache = new Map();
-
-function xhnRemember(tweets) {
-  for (const tweet of tweets) {
-    if (!tweet || typeof tweet !== 'object') continue;
-    for (const candidate of [tweet.id, tweet.tweet_id, tweet.tweetId]) {
-      const k = String(candidate || '').trim();
-      if (k) xhnCache.set(k, tweet);
-    }
-  }
-  while (xhnCache.size > 200) xhnCache.delete(xhnCache.keys().next().value);
-}
+(function () {
+'use strict';
+const xhnBase = 'https://xiaohuangniao.me';
 
 Park.register({
   key: 'xiaohuangniao',
   name: '小黄鸟',
-  version: '0.0.3',
+  version: '0.0.4',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
-      language: 'zh',
+  language: 'zh',
   color: '#FACC15',
   description: '小黄鸟公开 Twitter 短视频，支持热门、最新和关键词搜索。',
-  homepage: 'https://xiaohuangniao.me',
+  homepage: xhnBase,
   domains: ['xiaohuangniao.me'],
-  imageNetwork: { mode: 'browser', origin: 'https://xiaohuangniao.me', domains: ['pbs.twimg.com'] },
-  imageHeaders: { Referer: 'https://xiaohuangniao.me/' },
-  network: { mode: 'auto', origin: 'https://xiaohuangniao.me', vpnHint: true },
-  media: { mode: 'native', origin: 'https://xiaohuangniao.me', domains: ['video.twimg.com'] },
+  imageNetwork: { mode: 'browser', origin: xhnBase, domains: ['pbs.twimg.com'] },
+  imageHeaders: { Referer: xhnBase + '/' },
+  network: { mode: 'auto', origin: xhnBase, vpnHint: true },
+  media: { mode: 'native', scope: 'session', origin: xhnBase, referrerDomains: ['x.com'] },
   defaultFeed: 'hot',
-  feeds: [
-    { key: 'hot', label: '推荐' },
-    { key: 'new', label: '最新' },
-  ],
+  feeds: [{ key: 'hot', label: '推荐' }, { key: 'new', label: '最新' }],
 
-  async feed(key, { page }) {
-    if (page !== 1) return { items: [], hasNext: false };
-    const type = key === 'new' ? 'list-tweets' : 'hot-tweets';
-    const data = await xhnRequest.call(this, `${type}&limit=40`);
-    const tweets = xhnTweets(data);
-    xhnRemember(tweets);
-    return { items: tweets.map(xhnWork).filter(Boolean), page: 1, hasNext: false };
+  async feed(key, { page = 1 } = {}) {
+    return xhnPage(this, page, key === 'hot' ? '&minViewCount=10000' : '');
   },
 
   async search({ keyword = '', page = 1 } = {}) {
-    if (page !== 1) return { items: [], hasNext: false };
-    const data = await xhnRequest.call(this, `search-tweets&query=${encodeURIComponent(keyword)}&limit=40`);
-    const tweets = xhnTweets(data);
-    xhnRemember(tweets);
-    return { items: tweets.map(xhnWork).filter(Boolean), page: 1, hasNext: false };
+    const query = keyword.trim();
+    if (!query) return { items: [], page, hasNext: false };
+    return xhnPage(this, page, '', query);
   },
 
   async detail(id, preview) {
-    const key = String(id || '').trim();
-    if (!key) throw Park.error('NOT_FOUND', '影片不存在');
-    const tweet = await xhnFindTweet(this, key);
-    const work = tweet ? xhnWork(tweet) : preview;
+    const entry = await xhnFind(this, id);
+    const work = preview || entry?.work;
     if (!work) throw Park.error('NOT_FOUND', '影片不存在');
-    return { ...work, chapters: null, singleChapterId: '_', description: tweet ? String(tweet.text || work.title) : work.title };
+    return { ...work, chapters: null, singleChapterId: '_', description: work.title };
   },
 
   async videos(id) {
-    const key = String(id || '').trim();
-    const tweet = await xhnFindTweet(this, key);
-    if (!tweet) throw Park.error('NOT_FOUND', '影片不存在');
-    const urls = xhnVideoUrls(tweet);
-    if (!urls.length) throw Park.error('UNSUPPORTED', '未找到可解析的视频直链');
-    return urls.map((item, index) => ({
+    const entry = await xhnFind(this, id);
+    if (!entry) throw Park.error('NOT_FOUND', '影片不存在');
+    return entry.urls.map((url, index) => ({
       label: index === 0 ? '原画' : `线路 ${index + 1}`,
-      url: item,
-      format: item.includes('.m3u8') ? 'hls' : undefined,
-      headers: { Referer: 'https://xiaohuangniao.me/' },
+      url, preferred: index === 0,
+      format: /\.m3u8(?:[?#]|$)/i.test(url) ? 'hls' : 'mp4',
+      headers: { Referer: 'https://x.com/' },
     }));
   },
 
   async webVideo(id) {
-    const key = String(id || '').trim();
-    const tweet = await xhnFindTweet(this, key).catch(() => null);
-    const statusId = tweet && (tweet.tweetId || tweet.tweet_id) ? String(tweet.tweetId || tweet.tweet_id) : key;
-    return {
-      url: `https://x.com/i/status/${statusId}`,
-      navigationDomains: ['x.com', 'twitter.com'],
-      frameDomains: [],
-    };
+    const entry = await xhnFind(this, id);
+    if (!entry?.work.url) throw Park.error('NOT_FOUND', '影片不存在');
+    return { url: entry.work.url, navigationDomains: ['x.com', 'twitter.com'], frameDomains: [] };
   },
 });
 
-async function xhnRequest(query) {
-  return this.http.json(`https://xiaohuangniao.me/api/requestdb?type=${query}`, {
-    headers: {
-      Accept: 'application/json',
-      Referer: 'https://xiaohuangniao.me/',
-      Origin: 'https://xiaohuangniao.me',
-    },
+function xhnEntry(tweet) {
+  const id = String(tweet?.id || tweet?.tweet_id || tweet?.tweetId || '');
+  if (!id || !Array.isArray(tweet.mediaUrls)) return null;
+  const first = tweet.mediaUrls.find(m => m?.type === 'video' && xhnMedia(m.url));
+  const ext = Array.isArray(tweet.extendedEntities?.media) ? tweet.extendedEntities.media : [];
+  const poster = ext.find(m => m?.video_info?.variants?.some(v => v.url === first?.url)) ||
+    ext.find(m => m?.type === 'video') || ext[0];
+  const variants = poster?.video_info?.variants || [];
+  const urls = variants.filter(v => v.content_type === 'video/mp4' && xhnMedia(v.url))
+    .sort((a, b) => (b.bitrate || 0) - (a.bitrate || 0)).map(v => v.url);
+  if (first) urls.unshift(first.url);
+  if (!urls.length) return null;
+  const size = poster?.sizes?.medium || poster?.sizes?.large;
+  const width = size?.w || first?.width, height = size?.h || first?.height;
+  const author = tweet.author || {};
+  const text = String(tweet.text || tweet.tweet_text || '').trim();
+  const tweetId = String(tweet.tweetId || tweet.tweet_id || id);
+  const work = {
+    id, title: (text.split('\n')[0] || `@${author.userName || 'Twitter'} 的视频`).slice(0, 120),
+    cover: poster?.url || '', coverAspect: width > 0 && height > 0 ? width / height : 16 / 9,
+    authors: author.name ? [author.name] : [], uploader: author.userName || '',
+    uploaded: tweet.tweetCreatedAt || tweet.created_at || '',
+    likes: Number(tweet.likeCount || tweet.likes_count || 0), views: Number(tweet.viewCount || tweet.views_count || 0),
+    url: `https://x.com/i/status/${tweetId}`, mediaKind: 'video', contentDomain: 'shortvideo',
+  };
+  return { work, urls: [...new Set(urls)] };
+}
+
+function xhnMedia(url) {
+  return /^https:\/\/video\.twimg\.com\/[^?#]+\.(?:mp4|m3u8)(?:\?tag=\d+)?$/i.test(url);
+}
+
+async function xhnRequest(source, path) {
+  const result = await source.http.json(xhnBase + '/api/' + path, {
+    headers: { Accept: 'application/json', Referer: xhnBase + '/tweets' },
   });
+  const data = result?.data;
+  if (!Array.isArray(data?.tweets)) throw Park.error('PARSE', '加载失败');
+  return data;
 }
 
-function xhnTweets(data) {
-  if (Array.isArray(data)) return data;
-  if (data && Array.isArray(data.data)) return data.data;
-  if (data && Array.isArray(data.tweets)) return data.tweets;
-  if (data && data.tweet) return [data.tweet];
-  return data && data.tweet_id ? [data] : [];
+async function xhnPage(source, page, filter, keyword) {
+  const path = keyword ? `search/tweets?q=${encodeURIComponent(keyword)}&` : 'tweet?';
+  const data = await xhnRequest(source, `${path}page=${page}&limit=20${filter}`);
+  const entries = data.tweets.filter(t => page === 1 || !t.isPinned).map(xhnEntry).filter(Boolean);
+  // 安卓连续流可在新的脚本实例直接调用 videos，不会先请求 detail。
+  const ids = new Set(entries.map(e => e.work.id));
+  const previous = source.store.get('clips', []).filter(e => !ids.has(e.work.id));
+  source.store.set('clips', entries.concat(previous).slice(0, 200));
+  return { items: entries.map(e => e.work), page, hasNext: page < Number(data.totalPages) };
 }
 
-function xhnVideoUrls(tweet) {
-  const media = Array.isArray(tweet && tweet.mediaUrls) ? tweet.mediaUrls : [];
-  const seen = new Set();
-  const urls = [];
-  for (const item of media.slice().sort((a, b) => (Number(b.bitrate) || 0) - (Number(a.bitrate) || 0))) {
-    if (!item || item.type !== 'video') continue;
-    const url = String(item.url || '');
-    if (!/^https:\/\//i.test(url) || seen.has(url)) continue;
-    seen.add(url);
-    urls.push(url);
-  }
-  return urls;
-}
-
-async function xhnFindTweet(source, id) {
+async function xhnFind(source, id) {
   const key = String(id || '').trim();
   if (!key) return null;
-  if (xhnCache.has(key)) return xhnCache.get(key);
-  for (const type of ['hot-tweets', 'list-tweets']) {
+  const hit = source.store.get('clips', []).find(e => e.work.id === key);
+  if (hit) return hit;
+  // 新实例的 store 可能还没落盘（翻页写入是异步的），直接向接口回查一次。
+  for (const path of [`tweet?page=1&limit=40`, 'requestdb?type=hot-tweets&limit=20']) {
+    let rows;
     try {
-      const data = await xhnRequest.call(source, `${type}&limit=50`);
-      const tweets = xhnTweets(data);
-      xhnRemember(tweets);
-      for (const tweet of tweets) {
-        const siteId = String(tweet.id || tweet.tweet_id || '');
-        const tweetId = String(tweet.tweetId || tweet.tweet_id || '');
-        if (siteId === key || tweetId === key) return tweet;
-      }
-    } catch (_) { /* 尝试下一个列表 */ }
+      const result = await source.http.json(xhnBase + '/api/' + path, { headers: { Accept: 'application/json', Referer: xhnBase + '/' } });
+      rows = result?.data?.tweets || result?.data;
+    } catch (_) { continue; }
+    if (!Array.isArray(rows)) continue;
+    const entry = xhnEntry(rows.find(t => [t.id, t.tweetId, t.tweet_id].includes(key)));
+    if (entry) {
+      source.store.set('clips', [entry, ...source.store.get('clips', []).filter(e => e.work.id !== key)].slice(0, 200));
+      return entry;
+    }
   }
   return null;
 }
-
-function xhnWork(tweet) {
-  if (!tweet) return null;
-  const id = String(tweet.id || tweet.tweet_id || tweet.tweetId || '');
-  if (!id) return null;
-  const urls = xhnVideoUrls(tweet);
-  if (!urls.length) return null;
-  const mediaUrl = Array.isArray(tweet.mediaUrls) ? tweet.mediaUrls.find(item => item && item.type === 'video') : null;
-  const ext = tweet.extendedEntities && Array.isArray(tweet.extendedEntities.media) ? tweet.extendedEntities.media : [];
-  const poster = ext.find(item => item && item.url && item.type === 'video') || ext[0];
-  const author = tweet.author && typeof tweet.author === 'object' ? tweet.author : {};
-  const text = String(tweet.text || tweet.tweet_text || '').trim();
-  const firstLine = text.split('\n').map(line => line.trim()).filter(Boolean)[0] || '';
-  const title = (firstLine || `@${author.userName || 'Twitter'} 的视频`).slice(0, 120);
-  let aspect = 16 / 9;
-  const size = poster && poster.sizes && (poster.sizes.medium || poster.sizes.large);
-  if (size && Number(size.w) > 0 && Number(size.h) > 0) aspect = Number(size.w) / Number(size.h);
-  else if (mediaUrl && Number(mediaUrl.width) > 0 && Number(mediaUrl.height) > 0) aspect = Number(mediaUrl.width) / Number(mediaUrl.height);
-  const tweetId = String(tweet.tweetId || tweet.tweet_id || id);
-  return {
-    id,
-    title,
-    cover: poster && poster.url ? String(poster.url) : '',
-    coverAspect: aspect,
-    authors: author.name ? [author.name] : [],
-    uploader: author.userName || '',
-    uploaded: tweet.tweetCreatedAt || tweet.created_at || '',
-    likes: Number(tweet.likeCount || tweet.likes_count || 0),
-    views: Number(tweet.viewCount || tweet.views_count || 0),
-    url: `https://x.com/i/status/${tweetId}`,
-    mediaKind: 'video',
-    contentDomain: 'shortvideo',
-  };
-}
+})();

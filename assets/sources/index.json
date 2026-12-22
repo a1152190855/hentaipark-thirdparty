@@ -135,7 +135,7 @@
     {
       "key": "bilifun",
       "name": "Bili影院",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "adult",
@@ -235,7 +235,7 @@
     {
       "key": "cospie",
       "name": "Cospie",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "adult",
@@ -535,7 +535,7 @@
     {
       "key": "mc155api",
       "name": "155资源",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
@@ -545,7 +545,7 @@
     {
       "key": "mc91md",
       "name": "91麻豆",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
@@ -555,7 +555,7 @@
     {
       "key": "mcdadizy1",
       "name": "大地资源",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
@@ -565,7 +565,7 @@
     {
       "key": "mclajiaozy",
       "name": "辣椒资源",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
@@ -1985,7 +1985,7 @@
     {
       "key": "hentaicosplay",
       "name": "Hentai Cosplay",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.14.0",
       "type": "comic",
       "category": "gallery",
@@ -3765,7 +3765,7 @@
     {
       "key": "jablevip",
       "name": "Jable",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.9.2",
       "type": "video",
       "category": "jav",
@@ -3825,7 +3825,7 @@
     {
       "key": "jiuse100",
       "name": "九色视频 100",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "jav",
@@ -3905,7 +3905,7 @@
     {
       "key": "jinricp",
       "name": "JinriCP",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "recording",
@@ -3915,7 +3915,7 @@
     {
       "key": "kbj",
       "name": "KBJ.im",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "recording",
@@ -3955,7 +3955,7 @@
     {
       "key": "sexkbj",
       "name": "SexKBJ",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.9.2",
       "type": "video",
       "category": "recording",
@@ -4025,7 +4025,7 @@
     {
       "key": "shinnku",
       "name": "真红小站",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.13.6",
       "type": "game",
       "category": "game",
@@ -4085,7 +4085,7 @@
     {
       "key": "avbebeorg",
       "name": "avbebe.org",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "anime",
@@ -4135,7 +4135,7 @@
     {
       "key": "cosxive",
       "name": "CosXive",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4145,7 +4145,7 @@
     {
       "key": "erorank",
       "name": "EroRank",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.13.6",
       "type": "video",
       "category": "shortvideo",
@@ -4155,7 +4155,7 @@
     {
       "key": "twitthub",
       "name": "TwitHub",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4165,7 +4165,7 @@
     {
       "key": "twixive",
       "name": "Twixive",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4175,7 +4175,7 @@
     {
       "key": "xiaohuangniao",
       "name": "小黄鸟",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4185,7 +4185,7 @@
     {
       "key": "xidofoo",
       "name": "x豆视频",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "shortvideo",

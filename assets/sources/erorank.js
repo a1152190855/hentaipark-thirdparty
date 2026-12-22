@@ -64,7 +64,10 @@ function parseList(html, page) {
       contentDomain: 'shortvideo',
     });
   }
-  const hasNext = Boolean(doc.querySelector(`a[href*="page=${page + 1}"]`)) || items.length >= 30;
+  const hasNext = items.length > 0 && [...doc.querySelectorAll('a[href]')].some(link => {
+    const href = absUrl(link.getAttribute('href'));
+    return href && new URL(href).origin === BASE && Number(new URL(href).searchParams.get('page')) === page + 1;
+  });
   return { items, page, hasNext };
 }
 
@@ -81,7 +84,7 @@ function parseJsonLdVideo(html) {
 Park.register({
   key: 'erorank',
   name: 'EroRank',
-  version: '0.0.2',
+  version: '0.0.3',
   minAppVersion: '0.13.6',
   type: 'video',
   category: 'shortvideo',
@@ -92,7 +95,7 @@ Park.register({
   domains: ['twitter-ero-video-ranking.com'],
   imageHeaders: { Referer: BASE + '/' },
   network: { mode: 'auto', origin: BASE, vpnHint: true },
-  media: { mode: 'native', origin: BASE, domains: ['video.twimg.com', 'twitter-ero-video-ranking.com'] },
+  media: { mode: 'native', scope: 'session', origin: BASE, referrerDomains: ['x.com'] },
   linkPatterns: ['twitter-ero-video-ranking\\.com/movie/([A-Za-z0-9_-]+)'],
   defaultFeed: 'latest',
   feeds: Object.entries(FEEDS).map(([key, v]) => ({ key, label: v.label })),
@@ -146,13 +149,15 @@ Park.register({
     const add = (raw, preferred) => {
       const u = absUrl(String(raw || '').replace(/&amp;/g, '&'));
       if (!u || seen.has(u)) return;
+      const host = new URL(u).hostname;
+      if (host !== 'video.twimg.com' && !/(^|\.)twitter-ero-video-ranking\.com$/.test(host)) return;
       seen.add(u);
       urls.push({
         label: '原画',
         url: u,
         format: /\.m3u8(?:\?|$)/i.test(u) ? 'hls' : 'mp4',
         preferred: Boolean(preferred),
-        headers: { Referer: url },
+        headers: { Referer: host === 'video.twimg.com' ? 'https://x.com/' : url },
       });
     };
     if (ld?.contentUrl) add(ld.contentUrl, true);

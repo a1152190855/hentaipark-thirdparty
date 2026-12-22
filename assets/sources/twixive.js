@@ -1,11 +1,11 @@
 Park.register({
   key: 'twixive',
   name: 'Twixive',
-  version: '0.0.2',
+  version: '0.0.3',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
-      language: 'en',
+  language: 'en',
   color: '#F59E0B',
   description: 'Twixive 公开 Twitter 短视频排行、趋势与新着。',
   homepage: 'https://twixive.net',
@@ -13,7 +13,7 @@ Park.register({
   imageNetwork: { mode: 'browser', origin: 'https://twixive.net', domains: ['pbs.twimg.com', 'assets.twixive.net'] },
   imageHeaders: { Referer: 'https://twixive.net/' },
   network: { mode: 'auto', origin: 'https://twixive.net', vpnHint: true },
-  media: { mode: 'native', origin: 'https://twixive.net', domains: ['video.twimg.com'] },
+  media: { mode: 'native', scope: 'session', origin: 'https://twixive.net', referrerDomains: ['x.com'] },
   defaultFeed: 'day',
   feeds: [
     { key: 'day', label: '排行榜' },
@@ -25,12 +25,19 @@ Park.register({
     const kind = ['day', 'trend', 'new'].includes(key) ? key : 'day';
     const data = await twixiveRequest.call(this, kind, page);
     const videos = twixiveVideos(data);
-    return { items: videos.map(twixiveWork).filter(Boolean), page, hasNext: videos.length >= 20 };
+    const items = videos.map(twixiveWork).filter(Boolean);
+    const clips = videos.filter(v => v?.id && twixiveMedia(v.url)).map(v => ({
+      id: String(v.id), url: v.url, thumbnail: v.thumbnail || v.thumbnailUrl, width: v.width, height: v.height,
+      authorName: v.authorName || v.author?.name, authorHandle: v.authorHandle || v.author?.username, createdAt: v.createdAt,
+    }));
+    const ids = new Set(clips.map(v => v.id));
+    this.store.set('clips', clips.concat(this.store.get('clips', []).filter(v => !ids.has(v.id))).slice(0, 200));
+    return { items, page, hasNext: videos.length >= 20 };
   },
 
   async detail(id, preview) {
     if (!/^[a-zA-Z0-9_-]+$/.test(id)) throw Park.error('NOT_FOUND', '影片不存在');
-    const video = await twixiveFind.call(this, id);
+    const video = this.store.get('clips', []).find(v => v.id === String(id)) || (preview ? null : await twixiveFind.call(this, id));
     if (!video && !preview) throw Park.error('NOT_FOUND', '影片不存在');
     const work = video ? twixiveWork(video) : preview;
     return {
@@ -43,9 +50,9 @@ Park.register({
   },
 
   async videos(id) {
-    const video = await twixiveFind.call(this, id);
-    if (!video?.url) throw Park.error('NOT_FOUND', '未找到可播放的视频');
-    return [{ label: '原画', url: video.url, headers: { Referer: 'https://twixive.net/' } }];
+    const video = this.store.get('clips', []).find(v => v.id === String(id)) || await twixiveFind.call(this, id);
+    if (!twixiveMedia(video?.url)) throw Park.error('NOT_FOUND', '未找到可播放的视频');
+    return [{ label: '原画', url: video.url, format: 'mp4', preferred: true, headers: { Referer: 'https://x.com/' } }];
   },
 });
 
@@ -67,8 +74,12 @@ function twixiveVideos(data) {
   return list.map(entry => entry?.video || entry);
 }
 
+function twixiveMedia(url) {
+  return /^https:\/\/video\.twimg\.com\/[^?#]+\.mp4(?:\?tag=\d+)?$/i.test(url);
+}
+
 function twixiveWork(video) {
-  if (!video?.id || !video?.url) return null;
+  if (!video?.id || !twixiveMedia(video.url)) return null;
   const account = video.author || {};
   const author = video.authorName || account.name || video.authorHandle || account.username || '';
   const handle = video.authorHandle || account.username || '';

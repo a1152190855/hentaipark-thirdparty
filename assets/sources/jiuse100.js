@@ -126,12 +126,13 @@ function flattenMedia(node, out, depth) {
 
 Park.register(
   Object.assign({}, CFG, {
-    version: '0.1.1',
+    version: '0.1.2',
     type: 'video',
     category: CFG.category || 'jav',
     language: CFG.language,
     minAppVersion: '0.15.6',
     network: {mode: 'native', vpnHint: true},
+    media: {mode: 'native', scope: 'session', origin: CFG.host},
     defaultFeed: 'latest',
     feeds: [{key: 'latest', label: CFG.feedLabel || '最新更新'}],
     rankings: [],

@@ -49,7 +49,7 @@ for (const key of keys) {
     if (!page1.items.length) continue;
 
     if (page1.hasNext) {
-      const page2 = await call('feed', manifest.defaultFeed, { page: 2, options: {} });
+      const page2 = await call('feed', manifest.defaultFeed, { page: 2, cursor: page1.cursor, options: {} });
       const overlap = page2.items.filter(item => page1.items.some(first => first.id === item.id)).length;
       // 原站列表随时可能插入新条目，只要求第二页不是第一页的完整副本。
       const identical = overlap === page2.items.length && overlap === page1.items.length;

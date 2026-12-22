@@ -156,7 +156,7 @@
   Park.register({
     key: 'jablevip',
     name: 'Jable',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.9.2',
     type: 'video',
     category: 'jav',
@@ -167,7 +167,7 @@
     domains: ['jable.vip'],
     linkPatterns: ['jable\\.vip/vodplay/(\\d+-\\d+-\\d+)'],
     idPattern: '^(\\d+-\\d+-\\d+)$',
-    media: { mode: 'browser', origin: BASE, domains: [] },
+    media: { mode: 'browser', scope: 'session', origin: BASE },
     network: { mode: 'auto', vpnHint: true },
     browseLayout: 'grid',
     defaultFeed: 'new',

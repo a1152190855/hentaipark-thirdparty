@@ -1,11 +1,11 @@
 Park.register({
   key: 'twitthub',
   name: 'TwitHub',
-  version: '0.0.2',
+  version: '0.0.3',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
-      language: 'en',
+  language: 'en',
   color: '#0EA5E9',
   description: 'TwitHub 公开 Twitter 短视频，支持分页、搜索和短时播放线路。',
   homepage: 'https://www.twitthub.com',
@@ -16,8 +16,8 @@ Park.register({
   },
   imageHeaders: { Referer: 'https://www.twitthub.com/' },
   network: { mode: 'auto', origin: 'https://www.twitthub.com', vpnHint: true },
-  media: { mode: 'native', origin: 'https://www.twitthub.com', domains: ['media.twitthub.com'] },
-  linkPatterns: ['(?:www\.)?twitthub\.com/v/(\\d+)'],
+  media: { mode: 'native', scope: 'session', origin: 'https://www.twitthub.com' },
+  linkPatterns: ['(?:www\\.)?twitthub\\.com/v/(\\d+)'],
   defaultFeed: 'latest',
   feeds: [{ key: 'latest', label: '最新' }],
 
@@ -59,7 +59,7 @@ Park.register({
     if (url.origin !== 'https://media.twitthub.com' || !url.pathname.startsWith('/video/')) {
       throw Park.error('PARSE', '播放线路返回无效');
     }
-    return [{ label: '原画', url: url.href, headers: { Referer: `https://www.twitthub.com/v/${id}` } }];
+    return [{ label: '原画', url: url.href, format: /\.m3u8$/i.test(url.pathname) ? 'hls' : 'mp4', preferred: true, headers: { Referer: `https://www.twitthub.com/v/${id}` } }];
   },
 
   async webVideo(id) {
@@ -89,5 +89,11 @@ function twitthubList(html, page) {
       mediaKind: 'video', contentDomain: 'shortvideo',
     });
   }
-  return { items, page, hasNext: Boolean(doc.querySelector('a[rel="next"],a[href*="?page="]')) || items.length >= 20 };
+  const hasNext = [...doc.querySelectorAll('a[href]')].some(link => {
+    try {
+      const next = new URL(link.getAttribute('href'), 'https://www.twitthub.com/');
+      return next.origin === 'https://www.twitthub.com' && Number(next.searchParams.get('page')) === Number(page) + 1;
+    } catch (_) { return false; }
+  });
+  return { items, page, hasNext: items.length > 0 && hasNext };
 }

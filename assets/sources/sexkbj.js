@@ -222,7 +222,7 @@
   Park.register({
     key: 'sexkbj',
     name: 'SexKBJ',
-    version: '0.0.3',
+    version: '0.0.4',
     minAppVersion: '0.9.2',
     type: 'video',
     category: 'recording',
@@ -235,7 +235,7 @@
     idPattern: '^\\d{4}/\\d{2}/\\d{2}/[^/?#]+$',
     imageHeaders: { Referer: BASE + '/' },
     network: { mode: 'auto', vpnHint: true },
-    media: { mode: 'native', origin: BASE, domains: [] },
+    media: { mode: 'native', scope: 'session', origin: BASE },
     browseLayout: 'grid',
     defaultFeed: 'latest',
     feeds: [

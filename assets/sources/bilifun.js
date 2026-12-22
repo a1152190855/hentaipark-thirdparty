@@ -1,7 +1,7 @@
 Park.register({
   key: 'bilifun',
   name: 'Bili影院',
-  version: '0.0.2',
+  version: '0.0.3',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'adult',
@@ -13,7 +13,7 @@ Park.register({
   imageNetwork: { mode: 'browser', origin: 'https://www.bili-fun.com', domains: ['img.uyjthen.com'] },
   imageHeaders: { Referer: 'https://www.bili-fun.com/' },
   network: { mode: 'auto', origin: 'https://www.bili-fun.com', vpnHint: true },
-  media: { mode: 'native', origin: 'https://www.bili-fun.com', domains: ['hwzcfz.com'] },
+  media: { mode: 'native', scope: 'session', origin: 'https://www.bili-fun.com' },
   linkPatterns: ['(?:www\.)?bili-fun\.com/video/(\\d+)'],
   defaultFeed: 'latest',
   feeds: [{ key: 'latest', label: '最新' }],

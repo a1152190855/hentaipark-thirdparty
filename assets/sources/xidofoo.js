@@ -4,7 +4,7 @@
  *   它自己开了个同域代理 POST /api/gql，把请求转给 api.scrolller.com，所以这里只打自己域。
  * - 频道是 subreddit：/r/tiktokthots（有声精选）、/r/nsfw_gifs（无声）、/r/tiktokporn（合集）、/r/aww。
  *   排序 NEW / TOP / HOT。
- * - 翻页是游标（children.iterator），不是页码，所以按页缓存游标链路，逐页往下走。
+ * - 翻页使用 children.iterator，下一页由宿主回传。
  * - 条目里 mediaSources 直接给 zepto.scrolller.com 的 mp4 直链，可以原生播放。
  */
 (function () {
@@ -14,14 +14,13 @@
   const GQL = ORIGIN + '/api/gql';
   const FALLBACK_GQL = 'https://api.scrolller.com/admin';
   const DOMAINS = ['xido.foo', 'scrolller.com'];
-  const CACHE_TTL = 60000;
   const PER_PAGE = 24;
 
   const FEEDS = {
-    latest: { sub: '/r/nsfw_gifs', sort: 'TOP', label: '最新' },
+    latest: { sub: '/r/tiktokthots', sort: 'NEW', label: '最新' },
     hot: { sub: '/r/tiktokthots', sort: 'TOP', label: '热门' },
     rising: { sub: '/r/tiktokthots', sort: 'HOT', label: '上升' },
-    gifs: { sub: '/r/nsfw_gifs', sort: 'NEW', label: '无声精选' },
+    gifs: { sub: '/r/nsfw_gifs', sort: 'HOT', label: '无声精选' },
     collection: { sub: '/r/tiktokporn', sort: 'NEW', label: '合集' },
   };
 
@@ -40,9 +39,7 @@
 }`;
 
   const cache = new Map();
-  // 每个栏目的游标链：cursors[feed][n] 是第 n 页要用的游标，cursors[feed][1] 恒为 null。
-  const cursors = {};
-  const pageCache = new Map();
+  const CACHE_TTL = 60000;
 
   async function gql(source, query, variables) {
     const endpoints = [
@@ -126,7 +123,7 @@
     push(item.redgifsSource);
     const sources = Array.isArray(item.mediaSources) ? item.mediaSources : [];
     for (const s of sources.slice().sort((a, b) => (Number(b.width) || 0) - (Number(a.width) || 0))) {
-      if (s && /\.mp4/i.test(s.url || '')) push(s.url);
+      if (s) push(s.url);
     }
     return urls;
   }
@@ -145,27 +142,23 @@
     };
   }
 
-  async function listPage(source, feedKey, pageNo) {
+  async function listPage(source, feedKey, pageNo, cursor) {
     const feed = FEEDS[feedKey];
     if (!feed) throw Park.error('UNSUPPORTED', '作品编号无效');
-    const cacheKey = feedKey + ':' + pageNo;
-    const hit = pageCache.get(cacheKey);
-    if (hit && Date.now() - hit.at < CACHE_TTL) return hit.value;
-
-    const chain = cursors[feedKey] || (cursors[feedKey] = { 1: null });
-    if (chain[pageNo] === undefined) {
-      // 应用是顺序翻页的；没有这一页的游标说明前面还没走到。
-      throw Park.error('UNSUPPORTED', '内容不存在');
+    // 翻页状态由宿主携带，刷新第一页不复用上次的游标或结果。
+    if (pageNo > 1 && (typeof cursor !== 'string' || !cursor.trim())) {
+      throw Park.error('CONFIG', '请按顺序加载');
     }
+    const iterator = pageNo === 1 ? null : cursor;
     const data = await gql(source, LIST_QUERY, {
-      url: feed.sub, iterator: chain[pageNo], sortBy: feed.sort, limit: PER_PAGE,
+      url: feed.sub, iterator, sortBy: feed.sort, limit: PER_PAGE,
     });
-    const children = (data && data.getSubreddit && data.getSubreddit.children) || {};
-    if (children.iterator) chain[pageNo + 1] = children.iterator;
-    const items = (children.items || []).map(itemOf).filter(Boolean);
-    const value = { items, page: pageNo, hasNext: !!children.iterator };
-    pageCache.set(cacheKey, { at: Date.now(), value });
-    return value;
+    const children = data.getSubreddit?.children;
+    if (!Array.isArray(children?.items)) throw Park.error('PARSE', '加载失败');
+    const items = children.items.filter(post => post && videoUrls(post).length).map(itemOf).filter(Boolean);
+    const next = children.iterator;
+    const hasNext = typeof next === 'string' && !!next.trim() && next !== iterator;
+    return { items, page: pageNo, hasNext, cursor: hasNext ? next : undefined };
   }
 
   async function loadPost(source, id) {
@@ -184,22 +177,17 @@
   Park.register({
     key: 'xidofoo',
     name: 'x豆视频',
-    version: '0.0.4',
+    version: '0.0.5',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'shortvideo',
-      language: 'zh',
+    language: 'zh',
     color: '#002FA7',
     description: 'Reddit 竖屏短视频，最新/热门/上升与多个频道，原生 MP4 播放',
     homepage: ORIGIN,
     domains: DOMAINS,
     network: { mode: 'auto' },
-    // 短视频播放要求声明媒体权限：原画和缩略图都在 scrolller 的媒体主机上。
-    media: {
-      mode: 'native',
-      origin: 'https://zepto.scrolller.com',
-      domains: ['zepto.scrolller.com', 'images.scrolller.com', 'scrolller.com'],
-    },
+    media: { mode: 'native', scope: 'session', origin: ORIGIN },
     imageHeaders: { Referer: ORIGIN + '/' },
     browseLayout: 'grid',
     defaultFeed: 'latest',
@@ -241,7 +229,7 @@
 
     async feed(key, request = {}) {
       const pageNo = Math.max(1, Math.floor(Number(request.page)) || 1);
-      return listPage(this, key, pageNo);
+      return listPage(this, key, pageNo, request.cursor);
     },
 
     async detail(id) {
@@ -268,9 +256,8 @@
       if (!urls.length) throw Park.error('UNSUPPORTED', '没有可播放的地址');
       return urls.map((url, index) => ({
         url,
-        quality: index === 0 ? 1080 : 720,
         label: index === 0 ? '原画' : ('备用 ' + (index + 1)),
-        format: 'mp4',
+        format: /\.m3u8(?:[?#]|$)/i.test(url) ? 'hls' : 'mp4',
         preferred: index === 0,
       }));
     },

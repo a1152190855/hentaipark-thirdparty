@@ -3,7 +3,7 @@ const CONFIG = {
   "manifest": {
     "key": "kbj",
     "name": "KBJ.im",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "minAppVersion": "0.1.0",
     "type": "video",
     "category": "recording",
@@ -23,10 +23,8 @@ const CONFIG = {
     },
     "media": {
       "mode": "native",
-      "origin": "https://kbj.im",
-      "domains": [
-        "kbj.im"
-      ]
+      "scope": "session",
+      "origin": "https://kbj.im"
     },
     "linkPatterns": [
       "kbj\\.im/((?:video|watch|hentai|20)[a-zA-Z0-9/_-]+)"

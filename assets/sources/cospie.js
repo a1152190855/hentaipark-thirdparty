@@ -128,7 +128,7 @@
   Park.register({
     key: 'cospie',
     name: 'Cospie',
-    version: '0.0.2',
+    version: '0.0.3',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'adult',
@@ -138,7 +138,7 @@
     homepage: ORIGIN,
     domains: DOMAINS,
     network: { mode: 'auto' },
-    media: { mode: 'native', origin: 'https://cospie.xyz', domains: ['cospie.xyz'] },
+    media: { mode: 'native', scope: 'session', origin: 'https://cospie.xyz' },
     imageHeaders: { Referer: ORIGIN + '/' },
     browseLayout: 'grid',
     defaultFeed: 'latest',

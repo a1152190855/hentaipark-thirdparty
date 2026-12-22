@@ -3,7 +3,7 @@ const COVER = 'https://p0.meituan.net/csc/110f77c6bc49bf4ad480823d50cca2e44115.p
 Park.register({
   key: 'jinricp',
   name: 'JinriCP',
-  version: '0.0.3',
+  version: '0.0.4',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'recording',
@@ -13,7 +13,7 @@ Park.register({
   homepage: 'https://5721004.xyz',
   domains: ['5721004.xyz'],
   network: { mode: 'auto', origin: 'https://5721004.xyz', vpnHint: true },
-  media: { mode: 'native', origin: 'https://5721004.xyz', domains: ['5721004.xyz'] },
+  media: { mode: 'native', scope: 'session', origin: 'https://5721004.xyz' },
   linkPatterns: ['5721004\\.xyz/(.+\\.m3u8)'],
   defaultFeed: 'latest',
   feeds: [{ key: 'latest', label: '最新' }],
