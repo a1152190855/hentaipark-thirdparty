@@ -84,7 +84,7 @@ function parseJsonLdVideo(html) {
 Park.register({
   key: 'erorank',
   name: 'EroRank',
-  version: '0.0.3',
+  version: '0.0.4',
   minAppVersion: '0.13.6',
   type: 'video',
   category: 'shortvideo',
@@ -94,7 +94,7 @@ Park.register({
   homepage: BASE,
   domains: ['twitter-ero-video-ranking.com'],
   imageHeaders: { Referer: BASE + '/' },
-  network: { mode: 'auto', origin: BASE, vpnHint: true },
+  network: { mode: 'browser', origin: BASE, vpnHint: true },
   media: { mode: 'native', scope: 'session', origin: BASE, referrerDomains: ['x.com'] },
   linkPatterns: ['twitter-ero-video-ranking\\.com/movie/([A-Za-z0-9_-]+)'],
   defaultFeed: 'latest',

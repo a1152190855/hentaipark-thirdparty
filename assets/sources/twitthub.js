@@ -1,7 +1,7 @@
 Park.register({
   key: 'twitthub',
   name: 'TwitHub',
-  version: '0.0.3',
+  version: '0.0.5',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
@@ -51,7 +51,8 @@ Park.register({
   async videos(id) {
     const data = await this.http.json('https://media.twitthub.com/token', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json', Referer: `https://www.twitthub.com/v/${id}` },
+      readOnly: true,
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: 'https://www.twitthub.com', Referer: `https://www.twitthub.com/v/${id}` },
       body: JSON.stringify({ tweetId: id, variantId: '1', purpose: 'playback' }),
     });
     let url;

@@ -4145,7 +4145,7 @@
     {
       "key": "erorank",
       "name": "EroRank",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "minAppVersion": "0.13.6",
       "type": "video",
       "category": "shortvideo",
@@ -4155,7 +4155,7 @@
     {
       "key": "twitthub",
       "name": "TwitHub",
-      "version": "0.0.3",
+      "version": "0.0.5",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4175,7 +4175,7 @@
     {
       "key": "xiaohuangniao",
       "name": "小黄鸟",
-      "version": "0.0.4",
+      "version": "0.0.5",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",

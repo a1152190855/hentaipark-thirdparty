@@ -5,7 +5,7 @@ const xhnBase = 'https://xiaohuangniao.me';
 Park.register({
   key: 'xiaohuangniao',
   name: '小黄鸟',
-  version: '0.0.4',
+  version: '0.0.5',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
@@ -67,7 +67,12 @@ function xhnEntry(tweet) {
   const urls = variants.filter(v => v.content_type === 'video/mp4' && xhnMedia(v.url))
     .sort((a, b) => (b.bitrate || 0) - (a.bitrate || 0)).map(v => v.url);
   if (first) urls.unshift(first.url);
-  if (!urls.length) return null;
+  // 部分原帖的 MP4 线路被源站拒绝，HLS 仍可播放和下载，作为备用线路附在后面。
+  for (const variant of variants) {
+    if (variant.content_type === 'application/x-mpegURL' && xhnMedia(variant.url)) urls.push(variant.url);
+  }
+  const unique = [...new Set(urls)];
+  if (!unique.length) return null;
   const size = poster?.sizes?.medium || poster?.sizes?.large;
   const width = size?.w || first?.width, height = size?.h || first?.height;
   const author = tweet.author || {};
@@ -81,7 +86,7 @@ function xhnEntry(tweet) {
     likes: Number(tweet.likeCount || tweet.likes_count || 0), views: Number(tweet.viewCount || tweet.views_count || 0),
     url: `https://x.com/i/status/${tweetId}`, mediaKind: 'video', contentDomain: 'shortvideo',
   };
-  return { work, urls: [...new Set(urls)] };
+  return { work, urls: unique };
 }
 
 function xhnMedia(url) {
