@@ -5,8 +5,8 @@ const xhnBase = 'https://xiaohuangniao.me';
 Park.register({
   key: 'xiaohuangniao',
   name: '小黄鸟',
-  version: '0.1.0',
-  minAppVersion: '0.13.6',
+  version: '0.1.1',
+  minAppVersion: '0.1.0',
   postShortVideos: true,
   type: 'video',
   category: 'other',
