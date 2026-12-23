@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const official = path.resolve(here, '..', '..', 'Hentai-Park');
+const official = path.resolve(here, '..', '..', 'Hentai-Park-alicesw');
 process.env.PARK_RUNTIME_ROOT = official;
 process.env.PARK_SOURCES_ROOT = path.resolve(here, '..', 'assets', 'sources');
 process.env.PARK_TEST_PROXY = process.env.PARK_TEST_PROXY || process.env.HTTPS_PROXY || '';

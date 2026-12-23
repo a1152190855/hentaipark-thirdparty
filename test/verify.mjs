@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import fs from 'node:fs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const official = path.resolve(here, '..', '..', 'Hentai-Park');
+const official = path.resolve(here, '..', '..', 'Hentai-Park-alicesw');
 const sourcesRoot = path.resolve(here, '..', 'assets', 'sources');
 
 process.env.PARK_RUNTIME_ROOT = official;
