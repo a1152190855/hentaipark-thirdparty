@@ -57,6 +57,7 @@
             Referer: ep.referer,
           },
           body: JSON.stringify({ query, variables, authorization: null }),
+          readOnly: true,
           timeout: 12000,
         });
         if (candidate && candidate.status >= 200 && candidate.status < 300 && /"data"\s*:/.test(String(candidate.body || ''))) {
@@ -97,13 +98,13 @@
     return String(value == null ? '' : value).replace(/\s+/g, ' ').trim();
   }
 
-  // 封面优先取列表条目的高清 webp 缩略图；没有再退回静态站徽。
+  // 封面优先取仍存活的较小缩略图；较大缩略图已被上游清理时仍可加载。
   function coverOf(item) {
     const sources = Array.isArray(item?.mediaSources) ? item.mediaSources : [];
-    const webps = sources.filter(s => s && /\.(?:webp|jpe?g|png)(?:[?#]|$)/i.test(String(s.url || '')));
-    if (webps.length) {
-      const best = webps.slice().sort((a, b) => (Number(b.width) || 0) - (Number(a.width) || 0))[0];
-      const u = publicUrl(best && best.url);
+    const webps = sources.filter(s => s && /\.(?:webp|jpe?g|png)(?:[?#]|$)/i.test(String(s.url || '')))
+      .slice().sort((a, b) => (Number(a.width) || 0) - (Number(b.width) || 0));
+    for (const source of webps) {
+      const u = publicUrl(source && source.url);
       if (u) return u;
     }
     return ORIGIN + '/og.png';
@@ -177,7 +178,7 @@
   Park.register({
     key: 'xidofoo',
     name: 'x豆视频',
-    version: '0.0.5',
+    version: '0.0.6',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'shortvideo',
@@ -186,7 +187,8 @@
     description: 'Reddit 竖屏短视频，最新/热门/上升与多个频道，原生 MP4 播放',
     homepage: ORIGIN,
     domains: DOMAINS,
-    network: { mode: 'auto' },
+    network: { mode: 'browser', origin: ORIGIN, vpnHint: true },
+    imageNetwork: { mode: 'browser', origin: ORIGIN, domains: ['images.scrolller.com', 'scrolller.com'] },
     media: { mode: 'native', scope: 'session', origin: ORIGIN },
     imageHeaders: { Referer: ORIGIN + '/' },
     browseLayout: 'grid',

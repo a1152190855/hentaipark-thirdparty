@@ -4143,19 +4143,9 @@
       "description": "CosXive 公开 Cosplay 短视频排行、趋势与新着。"
     },
     {
-      "key": "erorank",
-      "name": "EroRank",
-      "version": "0.0.4",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "shortvideo",
-      "file": "erorank.js",
-      "description": "Twitter 短视频排行榜（日本内容），支持日榜、周榜、月榜与原生 MP4 播放"
-    },
-    {
       "key": "twitthub",
       "name": "TwitHub",
-      "version": "0.0.5",
+      "version": "0.0.6",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4175,7 +4165,7 @@
     {
       "key": "xiaohuangniao",
       "name": "小黄鸟",
-      "version": "0.0.5",
+      "version": "0.1.0",
       "minAppVersion": "0.1.0",
       "type": "video",
       "category": "shortvideo",
@@ -4185,7 +4175,7 @@
     {
       "key": "xidofoo",
       "name": "x豆视频",
-      "version": "0.0.5",
+      "version": "0.0.6",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "shortvideo",

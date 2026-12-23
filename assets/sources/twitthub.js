@@ -1,7 +1,7 @@
 Park.register({
   key: 'twitthub',
   name: 'TwitHub',
-  version: '0.0.5',
+  version: '0.0.6',
   minAppVersion: '0.1.0',
   type: 'video',
   category: 'shortvideo',
@@ -22,12 +22,12 @@ Park.register({
   feeds: [{ key: 'latest', label: '最新' }],
 
   async feed(key, { page }) {
-    const html = await this.http.text(`https://www.twitthub.com/?page=${page}`);
+    const html = await twitthubPage(this, `https://www.twitthub.com/?page=${page}`);
     return twitthubList(html, page);
   },
 
   async search({ keyword = '', page = 1 } = {}) {
-    const html = await this.http.text(`https://www.twitthub.com/?q=${encodeURIComponent(keyword)}&page=${page}`);
+    const html = await twitthubPage(this, `https://www.twitthub.com/?q=${encodeURIComponent(keyword)}&page=${page}`);
     return twitthubList(html, page);
   },
 
@@ -52,7 +52,11 @@ Park.register({
     const data = await this.http.json('https://media.twitthub.com/token', {
       method: 'POST',
       readOnly: true,
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: 'https://www.twitthub.com', Referer: `https://www.twitthub.com/v/${id}` },
+      headers: {
+        'Content-Type': 'application/json', Accept: 'application/json',
+        Origin: 'https://www.twitthub.com', Referer: `https://www.twitthub.com/v/${id}`,
+        'Sec-Fetch-Site': 'same-site', 'Sec-Fetch-Mode': 'cors', 'Sec-Fetch-Dest': 'empty',
+      },
       body: JSON.stringify({ tweetId: id, variantId: '1', purpose: 'playback' }),
     });
     let url;
@@ -71,6 +75,26 @@ Park.register({
     };
   },
 });
+
+function twitthubPage(source, url) {
+  return source.http.request({ url }).then(response => {
+    if (vercelChallenge(response)) {
+      throw Park.error('CONFIRM_REQUIRED', '站点验证暂未完成', { url: 'https://www.twitthub.com/' });
+    }
+    source.http.ensureOk(response);
+    return response.body;
+  });
+}
+
+function vercelChallenge(response) {
+  const status = Number(response?.status);
+  if (status !== 429 && status !== 403 && status !== 503) return false;
+  const headers = response.headers || {};
+  for (const key of Object.keys(headers)) {
+    if (key.toLowerCase() === 'x-vercel-mitigated' && /challenge/i.test(String(headers[key]))) return true;
+  }
+  return /Vercel Security Checkpoint|verifying your browser/i.test(String(response.body || '').slice(0, 65536));
+}
 
 function twitthubList(html, page) {
   const doc = Park.html.parse(html);
