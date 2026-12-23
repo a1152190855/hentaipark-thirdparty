@@ -116,6 +116,11 @@ async function main() {
     const mismatches = [];
     if (def.version !== entry.version) mismatches.push(`version 脚本=${def.version} 清单=${entry.version}`);
     if (def.minAppVersion !== entry.minAppVersion) mismatches.push(`minAppVersion 脚本=${def.minAppVersion} 清单=${entry.minAppVersion}`);
+    for (const field of ['type', 'category']) {
+      if (typeof def[field] === 'string' && def[field] !== entry[field]) {
+        mismatches.push(`${field} 脚本=${def[field]} 清单=${entry[field]}`);
+      }
+    }
     if (mismatches.length) {
       fail(`${label}: ${mismatches.join('; ')} —— 应用更新校验会拒绝该插件`);
       failures += 1;

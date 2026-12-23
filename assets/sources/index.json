@@ -4168,9 +4168,9 @@
       "version": "0.1.2",
       "minAppVersion": "0.1.0",
       "type": "video",
-      "category": "shortvideo",
+      "category": "other",
       "file": "xiaohuangniao.js",
-      "description": "小黄鸟公开 Twitter 短视频，支持热门、最新和关键词搜索。"
+      "description": "小黄鸟公开 Twitter 帖子，支持图文与视频；站点页可切换短视频模式。"
     },
     {
       "key": "xidofoo",
