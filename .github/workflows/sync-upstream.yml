@@ -1,0 +1,30 @@
+name: Sync Fork with Upstream
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 每天 UTC 时间 0 点运行，可按需调整
+  workflow_dispatch: # 允许你手动在 Actions 页面触发
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Forked Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # 拉取完整历史，便于合并
+
+      - name: Add Upstream Remote
+        run: |
+          git remote add upstream https://github.com/sucipnoto5-bit/hentaipark-thirdparty.git
+
+      - name: Fetch Upstream Changes
+        run: git fetch upstream
+
+      - name: Merge Upstream Changes
+        run: |
+          git checkout main # 如果你的默认分支是 master，请修改
+          git merge upstream/main --no-edit
+
+      - name: Push to Fork
+        run: git push origin main
