@@ -2,17 +2,31 @@ name: Sync Fork with Upstream
 
 on:
   schedule:
-    - cron: '0 0 * * *' # 每天 UTC 时间 0 点运行，可按需调整
-  workflow_dispatch: # 允许你手动在 Actions 页面触发
+    - cron: '0 0 * * *' # 每天 UTC 0 点运行
+  workflow_dispatch:
+
+# 关键：显式授予 GITHUB_TOKEN 写入仓库内容的权限
+permissions:
+  contents: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Forked Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5   # 升级到 v5，消除 Node 20 弃用警告
         with:
-          fetch-depth: 0 # 拉取完整历史，便于合并
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Configure Git identity
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Set remote URL with token
+        run: |
+          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
 
       - name: Add Upstream Remote
         run: |
@@ -23,7 +37,7 @@ jobs:
 
       - name: Merge Upstream Changes
         run: |
-          git checkout main # 如果你的默认分支是 master，请修改
+          git checkout main
           git merge upstream/main --no-edit
 
       - name: Push to Fork
