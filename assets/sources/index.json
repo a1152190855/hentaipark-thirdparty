@@ -3745,12 +3745,12 @@
     {
       "key": "voratoonco",
       "name": "VoraToon",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "minAppVersion": "0.15.6",
       "type": "comic",
       "category": "doujin",
       "file": "voratoonco.js",
-      "description": "印尼文漫画站，支持最新、热门与搜索"
+      "description": "印尼文漫画站，支持更新、排行、新上架分页与搜索"
     },
     {
       "key": "eighteen_av",

@@ -430,7 +430,7 @@
 | `toonizycom` | Toonizy | 英文漫画站 | 欧美 | 9294 ms | — | D | 最新/分类、搜索、整套原图 |
 | `topcomicpornocom` | TopComicPorno | 西文漫画站 | 欧美 | 5298 ms | — | B | 最新/分类、搜索、整套原图 |
 | `tophentaicomics` | TopHentaiComics | 成人漫画合集 | 欧美 | 3809 ms | — | A | 最新、搜索、整套原图 |
-| `voratoonco` | VoraToon | 印尼文漫画站 | 印尼 | — | — | D | 最新/分类、搜索、整套原图 |
+| `voratoonco` | VoraToon | 印尼文漫画站 | 印尼 | — | — | D | 更新、排行、新上架分页、搜索、整套原图 |
 
 ### JAV（jav，11 个）
 

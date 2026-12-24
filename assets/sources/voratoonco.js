@@ -38,7 +38,7 @@ const MP_STATUS = /^(?:en curso|on[\s-]?going|ongoing|completed|completo|finaliz
 const MP_BAD = /^(?:top|new|hot|up|novo|18\+|adult|mature|smut|ecchi|nuevo|nouveau)$/i;
 
 Park.register(Object.assign({}, CFG, {
-  version: '0.2.1',
+  version: '0.2.2',
   minAppVersion: '0.15.6',
   type: 'comic',
   category: 'doujin',
@@ -220,19 +220,25 @@ Park.register(Object.assign({}, CFG, {
     return merged;
   },
 
-  async listing(req, query) {
+  async listing(req, query, route) {
     const page = Math.max(1, Math.floor(Number(req.page) || 1));
-    const base = this.mangaPath || '/manga/';
     const q = query || '';
-    const tail = q ? q.replace(/^\?/, '&') : '';
-    const urls = page > 1
-      ? [this.BASE + base + 'page/' + page + '/' + q, this.BASE + '/page/' + page + '/' + q,
-         this.BASE + base + '?page=' + page + tail, this.BASE + '/?page=' + page + tail]
-      : [this.BASE + base + 'page/1/' + q, this.BASE + base + q, this.BASE + base + '?page=1' + tail];
+    let urls;
+    if (route) {
+      const join = route.includes('?') ? '&' : '?';
+      urls = [route + (page > 1 ? `${join}page=${page}` : '')];
+    } else {
+      const base = this.mangaPath || '/';
+      const tail = q ? q.replace(/^\?/, '&') : '';
+      urls = page > 1
+        ? [this.BASE + base + 'page/' + page + '/' + q, this.BASE + '/page/' + page + '/' + q,
+           this.BASE + base + '?page=' + page + tail, this.BASE + '/?page=' + page + tail]
+        : [this.BASE + base + 'page/1/' + q, this.BASE + base + q, this.BASE + base + '?page=1' + tail];
+    }
     let items = [];
-    for (const url of urls) {
+    for (const target of urls) {
       try {
-        const {doc} = await this.page(url);
+        const {doc} = await this.page(target.startsWith('https://') ? target : this.BASE + target);
         items = this.cards(doc);
       } catch (_) { continue; }
       if (items.length) break;
@@ -241,9 +247,9 @@ Park.register(Object.assign({}, CFG, {
   },
 
   async feed(key, req) {
-    if (key === 'popular') return this.listing(req, '?m_orderby=views');
-    if (key === 'new') return this.listing(req, '?m_orderby=new-manga');
-    return this.listing(req, '?m_orderby=latest');
+    if (key === 'popular') return this.listing(req, '', '/ranking?period=daily');
+    if (key === 'new') return this.listing(req, '', '/browse?sort=newseries');
+    return this.listing(req, '', '/updates');
   },
 
   async search(req) {
