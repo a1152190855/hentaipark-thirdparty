@@ -2883,16 +2883,6 @@
       "description": "AI 成人动漫与工具目录（欧美内容）"
     },
     {
-      "key": "allporncomicio",
-      "name": "Allporncomic",
-      "version": "0.0.2",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "doujin",
-      "file": "allporncomicio.js",
-      "description": "英文漫画站，欧美内容"
-    },
-    {
       "key": "apollcomicses",
       "name": "Apoll Comics",
       "version": "0.0.2",
@@ -4175,7 +4165,7 @@
     {
       "key": "xidofoo",
       "name": "x豆视频",
-      "version": "0.0.6",
+      "version": "0.0.7",
       "minAppVersion": "0.14.0",
       "type": "video",
       "category": "shortvideo",

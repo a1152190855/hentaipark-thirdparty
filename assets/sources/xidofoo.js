@@ -156,7 +156,18 @@
     });
     const children = data.getSubreddit?.children;
     if (!Array.isArray(children?.items)) throw Park.error('PARSE', '加载失败');
-    const items = children.items.filter(post => post && videoUrls(post).length).map(itemOf).filter(Boolean);
+    const seenKey = `seen:${feedKey}`;
+    const seen = new Set(pageNo === 1 ? [] : source.store.get(seenKey, []));
+    const items = [];
+    for (const post of children.items) {
+      if (!post || !post.url || seen.has(String(post.url).replace(/^\//, '')) || !videoUrls(post).length) continue;
+      const item = itemOf(post);
+      if (!item) continue;
+      seen.add(item.id);
+      items.push(item);
+    }
+    // Keep a bounded window: enough to suppress adjacent-page overlap without storing unbounded IDs.
+    source.store.set(seenKey, [...seen].slice(-1000));
     const next = children.iterator;
     const hasNext = typeof next === 'string' && !!next.trim() && next !== iterator;
     return { items, page: pageNo, hasNext, cursor: hasNext ? next : undefined };
@@ -178,7 +189,7 @@
   Park.register({
     key: 'xidofoo',
     name: 'x豆视频',
-    version: '0.0.6',
+    version: '0.0.7',
     minAppVersion: '0.14.0',
     type: 'video',
     category: 'shortvideo',
