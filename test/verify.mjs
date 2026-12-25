@@ -51,10 +51,11 @@ for (const key of keys) {
     if (page1.hasNext) {
       const page2 = await call('feed', manifest.defaultFeed, { page: 2, cursor: page1.cursor, options: {} });
       const overlap = page2.items.filter(item => page1.items.some(first => first.id === item.id)).length;
-      // 原站列表随时可能插入新条目，只要求第二页不是第一页的完整副本。
-      const identical = overlap === page2.items.length && overlap === page1.items.length;
-      record(key, 'feed page2', page2.items.length > 0 && !identical,
-        `${page2.items.length} 条 与第1页重复=${overlap}`);
+      // 原站列表随时可能插入新条目；X豆自己在会话内稳定去重，应严格无重叠。
+      const acceptableOverlap = key === 'xidofoo' ? overlap === 0
+        : !(overlap === page2.items.length && overlap === page1.items.length);
+      record(key, 'feed page2', page2.items.length > 0 && acceptableOverlap,
+        `${page2.items.length} 条 与第1页重复=${overlap}${key === 'xidofoo' ? '（要求零重复）' : ''}`);
     } else {
       record(key, 'feed page2', true, '跳过 hasNext=false');
     }
