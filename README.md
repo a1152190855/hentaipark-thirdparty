@@ -2,16 +2,16 @@
 
 给 [HentaiPark（twobirdsfly/Hentai-Park）](https://github.com/twobirdsfly/Hentai-Park) 用的第三方站点插件仓库。插件按官方插件协议编写，安装方式和官方源一样：在应用里粘贴一个 HTTPS 地址。
 
-- 官方源内置 101 个站点，本仓库提供另外 418 个，key 零重合，安装后与官方站点并存。
+- 官方源内置 102 个站点，本仓库提供另外 412 个，key 零重合，安装后与官方站点并存。
 - 安装地址：`https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/sources/index.json`
 
 ## 支持的站点
 
-共 418 个站点，按官方分类归组。验证覆盖列表、第二页、搜索、详情、封面解码、章节图片或视频媒体；受 Cloudflare 验证、地区限制或原站下线的站点，插件按原站回放或浏览器模式处理。
+共 412 个站点，按官方分类归组。验证覆盖列表、第二页、搜索、详情、封面解码、章节图片或视频媒体；受 Cloudflare 验证、地区限制或原站下线的站点，插件按原站回放或浏览器模式处理。
 
 ## 站点测评
 
-418 个站点全部在同一出口下实测：当前代理节点是美国 Linode（弗利蒙特），没有切换过其他地区。每站取一次首页完整耗时，连接失败时重试一次，记录 TLS 握手 + 首字节 + 传输。换出口后绝对数值会变，站点之间的相对快慢基本稳定。
+412 个站点全部在同一出口下实测：当前代理节点是美国 Linode（弗利蒙特），没有切换过其他地区。每站取一次首页完整耗时，连接失败时重试一次，记录 TLS 握手 + 首字节 + 传输。换出口后绝对数值会变，站点之间的相对快慢基本稳定。
 
 **怎么读这张表**
 
@@ -21,13 +21,13 @@
 - **打开耗时**：这次实测的单次完整耗时。美国出口下链路本身约 0.9～2 秒，剩下是站点自己的处理时间；超过 9 秒的多是站点服务器慢或图片托管在外站，不是插件的问题。
 - **推荐**：以实测速度为主，有流量排名的加分。S 是又快又有量的，A 是主力可用，B 一般，C 偏慢，D 是本次很慢或打不开的。
 
-**等级分布**：S 23 个、A 218 个、B 77 个、C 64 个、D 38 个。
+**等级分布**：S 21 个、A 215 个、B 77 个、C 61 个、D 38 个。
 
-**内容归属分布**：欧美 301 个、日本/亚洲 59 个、中国 34 个、巴西/葡语 19 个、非洲 4 个、阿拉伯 3 个。
+**内容归属分布**：欧美 296 个、日本/亚洲 55 个、中国 33 个、巴西/葡语 21 个、非洲 4 个、阿拉伯 3 个。
 
 **按需求选站**
 
-- 日本 / 亚洲：`javfree`、`javdb`、`tokyomotion`、`kissjav`、`japanwhores`、`bigtitstokyo`、`asmrone`（同人音声）。
+- 日本 / 亚洲：`javfree`、`tokyomotion`、`kissjav`、`japanwhores`、`bigtitstokyo`、`asmrone`（同人音声）。
 - 二次元 / 本子：`multporn`、`hentaiera`、`e621`、`hentai4free`、`azporncomics`。
 - 中文内容：`acgyxjvip`（Galgame 网盘下载）、`javhdtv`（中文字幕 AV）、`alicesw`（中文小说）。
 - 欧美主流：`3movs`、`xozilla`、`pornhat`、`bemyhole`、`sunporno`。
@@ -42,7 +42,7 @@
 
 下面的表按分类分组。
 
-### 成人视频（adult，122 个）
+### 成人视频（adult，121 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -95,7 +95,6 @@
 | `javbangers` | JavBangers | 日本 JAV 视频 | 日本 | 4071 ms | #807,292 | A | 最新、搜索、MP4 |
 | `javsiri` | Javsiri | 日本 JAV 视频 | 日本 | 3500 ms | — | A | 最新、搜索、MP4 |
 | `justporn` | JustPorn | 综合成人视频 | 欧美 | 8533 ms | #631,529 | C | 最新、搜索、MP4 |
-| `kissjavcom` | Kissjav | 韩日成人视频 | 韩国/日本 | 2626 ms | #580,666 | S | 最新、搜索、MP4 |
 | `lesbian8` | Lesbian8 | 女同成人视频 | 欧美 | 5650 ms | — | B | 最新、搜索、MP4 |
 | `lesbianporn8` | LesbianPorn8 | 女同成人视频 | 欧美 | 4517 ms | — | B | 最新、搜索、MP4 |
 | `lipovonche` | Lipovonche | 偷拍成人视频 | 欧美 | 3524 ms | — | A | 最新、搜索、MP4 |
@@ -431,13 +430,11 @@
 | `tophentaicomics` | TopHentaiComics | 成人漫画合集 | 欧美 | 3809 ms | — | A | 最新、搜索、整套原图 |
 | `voratoonco` | VoraToon | 印尼文漫画站 | 印尼 | — | — | D | 更新、排行、新上架分页、搜索、整套原图 |
 
-### JAV（jav，11 个）
+### JAV（jav，9 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `eighteen_av` | 18AV | 中文JAV视频站 | 中国 | 4246 ms | — | A | 最新/分类、搜索、网页播放 |
-| `jablevip` | Jable | 日本 JAV 视频 | 日本 | 3629 ms | — | A | 最新/分类、搜索、MP4/HLS |
-| `javdb` | JavDB | 日本 JAV 数据库与样本图集 | 日本 | 3501 ms | #838,776 | A | 最新/有码/欧美、搜索、番号样本图集 |
 | `javfc2` | JAVFC2 | 日本 JAV 视频（英文字幕） | 日本 | 6189 ms | — | C | 最新、搜索、MP4/HLS |
 | `javgg` | JAVGG | 日本 JAV 视频 | 日本 | — | — | D | 最新、搜索、网页播放 |
 | `javhdtv` | javhd高清影院 | 中文字幕日本 AV 在线站 | 日本 | 4188 ms | — | A | 最新、搜索、HLS 中文字幕 |
@@ -447,7 +444,7 @@
 | `pornavhd` | PornAVHD | 日本 JAV 视频 | 日本 | — | — | D | 最新、搜索、网页播放 |
 | `vlxx` | VLXX | 越南文JAV视频站 | 东南亚 | 2736 ms | — | A | 最新/分类、搜索、网页播放 |
 
-### 录播（recording，12 个）
+### 录播（recording，11 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -458,7 +455,6 @@
 | `jinricp` | JinriCP | 中文录播站 | 中国 | 4595 ms | — | B | 最新、搜索、MP4/HLS |
 | `kbj` | KBJ.im | 韩国 BJ 录播 | 韩国 | 3823 ms | — | A | 最新、搜索、网页播放 |
 | `kbjfree` | KBJFree | 韩国 BJ 录播 | 韩国 | — | — | D | 最新/分类、搜索 |
-| `koreanbj_org` | KoreanBJ | 韩国 BJ 录播 | 韩国 | 6386 ms | — | C | 最新、搜索、MP4/HLS |
 | `sexbjcam` | sexbjcam | 韩国 BJ 录播 | 韩国 | — | — | D | 最新/分类、搜索、网页播放 |
 | `sexkbj` | SexKBJ | 韩国 BJ 录播 | 韩国 | 3767 ms | — | A | 最新/分类、搜索、MP4/HLS |
 | `thebjav` | thebjav | 韩国 BJ 录播 | 韩国 | 2074 ms | — | S | 最新/分类、搜索、网页播放 |
@@ -506,21 +502,14 @@
 | `twixive` | Twixive | 英文短视频站 | 欧美 | 7042 ms | — | C | 最新/分类、MP4/HLS |
 | `xidofoo` | x豆视频 | 中文短视频站 | 中国 | 3280 ms | — | A | 最新/分类、MP4/HLS |
 
-### 里番（anime，5 个）
+### 里番（anime，4 个）
 
 | key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `avbebeorg` | avbebe.org | 中文里番视频 | 日本 | — | — | D | 最新、搜索、MP4/HLS |
 | `cartoonpornpro` | Cartoon Porn | 英文里番视频站 | 欧美 | 4635 ms | — | B | 最新/分类、搜索、MP4/HLS |
-| `hentaihavenclub` | Hentai Haven | 英文里番视频站 | 欧美 | 7702 ms | — | C | 最新/分类、搜索、网页播放 |
 | `hentaiz2` | HentaiZ | 越南文里番视频站 | 东南亚 | — | — | D | 最新/分类、搜索、MP4/HLS |
 | `hstream` | HStream | 英文里番视频站 | 欧美 | 4303 ms | — | A | 最新、搜索、MP4/HLS |
-
-### 吃瓜（feed，1 个）
-
-| key | 站点 | 内容 | 国家/地区 | 打开耗时 | 流量排名 | 推荐 | 能力 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| `heiliao_jnvglmyp` | 黑料网 (jnvglmyp) | 吃瓜图文站 | 中国 | 6135 ms | — | C | 最新/分类、搜索、MP4/HLS |
 
 ### 其他（other，1 个）
 

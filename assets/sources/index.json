@@ -493,16 +493,6 @@
       "description": "综合成人视频（欧美内容）"
     },
     {
-      "key": "kissjavcom",
-      "name": "Kissjav",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "video",
-      "category": "adult",
-      "file": "kissjavcom.js",
-      "description": "韩日成人视频（韩国/日本内容）"
-    },
-    {
       "key": "lesbian8",
       "name": "Lesbian8",
       "version": "0.0.3",
@@ -3753,26 +3743,6 @@
       "description": "繁中AV目录，中文字幕、无码、素人与里番；播放走应用内网页"
     },
     {
-      "key": "jablevip",
-      "name": "Jable",
-      "version": "0.0.3",
-      "minAppVersion": "0.9.2",
-      "type": "video",
-      "category": "jav",
-      "file": "jablevip.js",
-      "description": "Jable 成人影片，支持最新、热门与搜索"
-    },
-    {
-      "key": "javdb",
-      "name": "JavDB",
-      "version": "0.0.3",
-      "minAppVersion": "0.13.6",
-      "type": "comic",
-      "category": "jav",
-      "file": "javdb.js",
-      "description": "日本 JAV 数据库与样本图集（日本内容）"
-    },
-    {
       "key": "javfc2",
       "name": "JAVFC2",
       "version": "0.0.7",
@@ -3921,16 +3891,6 @@
       "category": "recording",
       "file": "kbjfree.js",
       "description": "KBJFree 韩国 BJ 直播录像，支持最新、热门、分类与搜索（正片需会员，请在原站播放）"
-    },
-    {
-      "key": "koreanbj_org",
-      "name": "KoreanBJ",
-      "version": "0.0.2",
-      "minAppVersion": "0.1.0",
-      "type": "video",
-      "category": "recording",
-      "file": "koreanbj_org.js",
-      "description": "KoreanBJ.org 主播录播，使用 WordPress 公开接口浏览和搜索。"
     },
     {
       "key": "sexbjcam",
@@ -4093,16 +4053,6 @@
       "description": "英文视频站，欧美内容"
     },
     {
-      "key": "hentaihavenclub",
-      "name": "Hentai Haven",
-      "version": "0.2.1",
-      "minAppVersion": "0.15.6",
-      "type": "video",
-      "category": "anime",
-      "file": "hentaihavenclub.js",
-      "description": "里番视频，支持最新、热门与搜索"
-    },
-    {
       "key": "hentaiz2",
       "name": "HentaiZ",
       "version": "0.1.18",
@@ -4171,16 +4121,6 @@
       "category": "shortvideo",
       "file": "xidofoo.js",
       "description": "Reddit 竖屏短视频，最新/热门/上升与多个频道，原生 MP4 播放"
-    },
-    {
-      "key": "heiliao_jnvglmyp",
-      "name": "黑料网 (jnvglmyp)",
-      "version": "0.1.0",
-      "minAppVersion": "0.13.6",
-      "type": "article",
-      "category": "feed",
-      "file": "heiliao_jnvglmyp.js",
-      "description": "黑料网 jnvglmyp.cc 独立镜像线路，支持分类、标签、搜索、加密图解码与视频"
     }
   ]
 }
