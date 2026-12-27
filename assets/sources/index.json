@@ -1613,6 +1613,16 @@
       "description": "日本美少女裸照图集（日本内容）"
     },
     {
+      "key": "cup2d",
+      "name": "Cup2D",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "file": "cup2d.js",
+      "description": "越南、泰国成人写真与 Cosplay 图集"
+    },
+    {
       "key": "cupidescorts",
       "name": "Cupidescorts",
       "version": "0.0.4",
@@ -3653,6 +3663,16 @@
       "description": "英文漫画站，欧美内容"
     },
     {
+      "key": "svscomics",
+      "name": "SVSComics",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "svscomics.js",
+      "description": "欧美成人漫画、Hentai 与 3D 图集"
+    },
+    {
       "key": "shirodoujincom",
       "name": "ShiroDoujin",
       "version": "0.2.1",
@@ -3731,6 +3751,16 @@
       "category": "doujin",
       "file": "voratoonco.js",
       "description": "印尼文漫画站，支持更新、排行、新上架分页与搜索"
+    },
+    {
+      "key": "xlecx",
+      "name": "Xlecx",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "xlecx.js",
+      "description": "欧美成人漫画、Hentai 与同人图集"
     },
     {
       "key": "eighteen_av",
@@ -4031,6 +4061,16 @@
       "category": "novel",
       "file": "biqu100.js",
       "description": "中文小说站，支持最新、搜索与正文阅读"
+    },
+    {
+      "key": "po18m",
+      "name": "PO18全本",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "novel",
+      "category": "novel",
+      "file": "po18m.js",
+      "description": "中文成人小说，支持最新、搜索、目录和分章阅读（中国内容）"
     },
     {
       "key": "avbebeorg",

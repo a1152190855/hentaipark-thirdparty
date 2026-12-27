@@ -1,5 +1,6 @@
 // 并发全量验证：所有插件同时跑，结果写入 test/full_verify_result.json。
 import fs from 'node:fs';
+import { verifyNovel } from './runner/novel.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -62,7 +63,10 @@ async function verify(key) {
       }
     }
 
-    if (m.capabilities.videos) {
+    if (m.type === 'novel') {
+      const result = await verifyNovel(call, first.id, detail);
+      record('textChapter', result.ok, result.detail);
+    } else if (m.capabilities.videos) {
       const media = await call('videos', first.id, '_');
       record('videos', Array.isArray(media) && media.length > 0 && !!media[0].url,
         `${Array.isArray(media) ? media.length : 0} 路`);

@@ -3,6 +3,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import fs from 'node:fs';
+import { verifyNovel } from './runner/novel.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const official = path.resolve(here, '..', '..', 'Hentai-Park-alicesw');
@@ -92,11 +93,16 @@ for (const key of keys) {
         const ok = probe.status === 200 && isImageProbe(probe, cover) && probe.bytes > 1000;
         record(key, 'cover', ok, `${probe.status} ${probe.type} ${probe.bytes}B`);
       }
+    } else if (manifest.type === 'novel') {
+      record(key, 'cover', true, '使用文字封面');
     } else {
       record(key, 'cover', false, '无封面地址');
     }
 
-    if (manifest.capabilities.videos) {
+    if (manifest.type === 'novel') {
+      const result = await verifyNovel(call, first.id, detail);
+      record(key, 'textChapter', result.ok, result.detail);
+    } else if (manifest.capabilities.videos) {
       const media = await call('videos', first.id, '_');
       const firstMedia = Array.isArray(media) ? media[0] : null;
       record(key, 'videos', !!firstMedia?.url,
