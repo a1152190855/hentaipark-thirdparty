@@ -4161,6 +4161,16 @@
       "category": "shortvideo",
       "file": "xidofoo.js",
       "description": "Reddit 竖屏短视频，最新/热门/上升与多个频道，原生 MP4 播放"
+    },
+    {
+      "key": "languodrama",
+      "name": "蓝果短剧",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "aiDrama",
+      "file": "languodrama.js",
+      "description": "中文男同 AI 短剧与 GV，中国内容"
     }
   ]
 }
