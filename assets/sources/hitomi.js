@@ -185,15 +185,16 @@
       }
     }
     let cover = '';
-    const source = doc.querySelector('.dj-img1 source[data-srcset]');
-    if (source) {
-      const raw = String(source.getAttribute('data-srcset') || '').trim().split(/\s+/)[0];
+    // galleryblock 同时给 avifbigtn（.avif）和 webpbigtn（.webp）两种封面；
+    // 应用端图片管线不含 AVIF 解码，必须取 webp 版本，AVIF 地址一律替换掉。
+    const img = doc.querySelector('.dj-img1 img[data-src]') || doc.querySelector('.dj-img1 img[src]');
+    cover = img ? absolute(img.getAttribute('data-src') || img.getAttribute('src')) : '';
+    if (!cover) {
+      const source = doc.querySelector('.dj-img1 source[data-srcset]');
+      const raw = source ? String(source.getAttribute('data-srcset') || '').trim().split(/\s+/)[0] : '';
       cover = absolute(raw);
     }
-    if (!cover) {
-      const img = doc.querySelector('.dj-img1 img[data-src]') || doc.querySelector('.dj-img1 img[src]');
-      cover = img ? absolute(img.getAttribute('data-src') || img.getAttribute('src')) : '';
-    }
+    cover = cover.replace(/avifbigtn\//, 'webpbigtn/').replace(/\.avif(\?|$)/, '.webp$1');
     let uploaded = '';
     const date = textOf(doc.querySelector('.acg-date'));
     const dateMatch = /^(\d{4}-\d{2}-\d{2})/.exec(date);
@@ -480,7 +481,7 @@
   Park.register({
     key: 'hitomi',
     name: 'Hitomi',
-    version: '0.0.3',
+    version: '0.0.4',
     minAppVersion: '0.9.2',
     type: 'comic',
     category: 'doujin',
