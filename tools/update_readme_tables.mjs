@@ -18,10 +18,10 @@ const index = JSON.parse(await readFile(path.join(root, 'assets', 'sources', 'in
 const CAT_TITLE = {
   adult: '成人视频', gallery: '三次元图集', doujin: '本子 / 漫画', jav: 'JAV',
   recording: '录播', shortvideo: '短视频', illustration: '二次元图集', anime: '里番',
-  game: '游戏', asmr: '音声', novel: '小说', live: '直播', feed: '吃瓜',
+  game: '游戏', asmr: '音声', novel: '小说', live: '直播', feed: '吃瓜', aiDrama: 'AI 短剧',
 };
 const CAT_ORDER = ['adult', 'gallery', 'doujin', 'jav', 'recording', 'shortvideo',
-  'illustration', 'anime', 'game', 'asmr', 'novel', 'live', 'feed'];
+  'illustration', 'anime', 'aiDrama', 'game', 'asmr', 'novel', 'live', 'feed'];
 
 const countOf = category => index.sources.filter(s => s.category === category).length;
 const cell = value => String(value ?? '').replace(/\|/g, '｜').replace(/\r?\n/g, ' ').trim();
