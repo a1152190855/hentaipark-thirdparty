@@ -5,7 +5,7 @@ const xhnBase = 'https://xiaohuangniao.me';
 Park.register({
   key: 'xiaohuangniao',
   name: '小黄鸟',
-  version: '0.1.2',
+  version: '0.1.3',
   minAppVersion: '0.1.0',
   postShortVideos: true,
   type: 'video',
@@ -72,7 +72,8 @@ Park.register({
   async webVideo(id) {
     const entry = await xhnFind(this, id);
     if (!entry?.work.url) throw Park.error('NOT_FOUND', '帖子不存在');
-    return { url: entry.work.url, navigationDomains: ['x.com', 'twitter.com'], frameDomains: [] };
+    // 只作为站内网页播放入口：不跳转推特原帖，图文帖子保持在本站查看。
+    return { url: xhnBase + '/tweets', navigationDomains: ['xiaohuangniao.me'], frameDomains: [] };
   },
 });
 
@@ -89,6 +90,8 @@ function xhnEntry(tweet) {
   if (!id) return null;
   const ext = Array.isArray(tweet.extendedEntities?.media) ? tweet.extendedEntities.media : [];
   const rawMedia = Array.isArray(tweet.mediaUrls) && tweet.mediaUrls.length ? tweet.mediaUrls : ext;
+  // GIF（animated_gif）是动图不是视频：不进播放流，只作为图片展示；避免
+  // “看起来是图片的帖子出现在播放列表里”，且直链失效时播放会回退跳转推特。
   const firstVideo = rawMedia.find(m => m?.type === 'video' && xhnMedia(m.url)) ||
     ext.find(m => m?.type === 'video' && xhnMedia(m.url));
   const poster = ext.find(m => m?.video_info?.variants?.some(v => v.url === firstVideo?.url)) ||
@@ -105,13 +108,13 @@ function xhnEntry(tweet) {
   let videoAdded = false;
   for (const item of rawMedia) {
     if (!item) continue;
-    if (item.type === 'photo') {
+    if (item.type === 'photo' || item.type === 'animated_gif') {
       const url = xhnImage(item.url || item.media_url_https);
       if (url && !photos.has(url)) {
         photos.add(url);
         media.push({ type: 'image', url, preview: url });
       }
-    } else if ((item.type === 'video' || item.type === 'animated_gif') && urls.length && !videoAdded) {
+    } else if (item.type === 'video' && urls.length && !videoAdded) {
       videoAdded = true;
       media.push(xhnVideoMedia(orderedMp4[0] || hls[0] || '', poster));
     }
