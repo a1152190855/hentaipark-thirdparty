@@ -211,7 +211,7 @@
   Park.register({
     key: 'sexbjcam',
     name: 'sexbjcam',
-    version: '0.0.3',
+    version: '0.0.4',
     minAppVersion: '0.9.2',
     type: 'video',
     category: 'recording',
@@ -311,9 +311,13 @@
     async webVideo(id) {
       const key = String(id || '').trim().replace(/^\/+|\/+$/g, '');
       if (!/^\d{4}\/\d{2}\/\d{2}\/[^/?#]+$/.test(key)) throw Park.error('NOT_FOUND', '作品不存在');
+      // 站点视频全部走外链播放器 iframe，无站内直链。直接把 iframe 播放器页
+      // 作为网页播放入口，避免先落文章页再让用户手动找播放框（体验=跳外部网页）。
+      const entry = await loadDetail(this, key);
+      if (!entry.embed) throw Park.error('UNSUPPORTED', '该作品没有可用播放器');
       return {
-        url: BASE + '/' + key + '/',
-        navigationDomains: ['sexbjcam.com'],
+        url: entry.embed,
+        navigationDomains: ['sexbjcam.com', 'video.playerrecord.cfd'],
         frameDomains: ['video.playerrecord.cfd'],
       };
     },
