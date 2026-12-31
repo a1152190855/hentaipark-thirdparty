@@ -3,7 +3,7 @@ const CONFIG = {
   "manifest": {
     "key": "pornavhd",
     "name": "PornAVHD",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "minAppVersion": "0.1.0",
     "type": "video",
     "category": "jav",
@@ -82,7 +82,8 @@ Park.register({
     return {
       url: genericVideoDetailUrl(id),
       navigationDomains: CONFIG.navigationDomains,
-      frameDomains: CONFIG.frameDomains,
+      // 视频是外链 iframe 播放器（video.playerrecord.cfd/e/...），不放行会被宿主拦截。
+      frameDomains: [...CONFIG.frameDomains, 'video.playerrecord.cfd'],
     };
   },
 });
