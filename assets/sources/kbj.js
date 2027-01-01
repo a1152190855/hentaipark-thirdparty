@@ -3,7 +3,7 @@ const CONFIG = {
   "manifest": {
     "key": "kbj",
     "name": "KBJ.im",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "minAppVersion": "0.1.0",
     "type": "video",
     "category": "recording",
@@ -92,7 +92,8 @@ Park.register({
     return {
       url: genericVideoDetailUrl(id),
       navigationDomains: CONFIG.navigationDomains,
-      frameDomains: CONFIG.frameDomains,
+      // 视频是外链 iframe 播放器（bysetayico.com/e/...），不放行会被宿主拦截导致内部打不开。
+      frameDomains: [...CONFIG.frameDomains, 'bysetayico.com'],
     };
   },
 });
